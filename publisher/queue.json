@@ -14068,9 +14068,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261128-2245-1.png",
     "caption": "يترقب الهلال نتائج فحوصات مهاجمه الهولندي سامرفيل بعد إصابة في العضلة الخلفية خلال الفوز على الاتفاق بثلاثة أهداف مقابل هدف.\n\nسقط اللاعب متألمًا في الدقيقة الثانية والسبعين، وتوجه مباشرة إلى غرفة الملابس، ودخل سلطان مندش بدلًا منه.\n\nولم يصدر تشخيص رسمي حتى الآن، والجهاز الطبي ينتظر نتائج الفحوصات لتحديد حجم الإصابة.\n\nوبهذا الفوز رفع الهلال رصيده إلى ثلاث وثلاثين نقطة في صدارة دوري روشن.\n\nكيف سيؤثر غياب سامرفيل المحتمل على تشكيلة الهلال؟\n\n#الهلال #دوري_روشن #سامرفيل",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال ينتظر فحوصات سامرفيل بعد إصابة في العضلة الخلفية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508473"
+    "quelle_url": "https://www.sportksa.net/main/archives/508473",
+    "meta_id": "122114571747541897",
+    "published_at": "2026-11-28T21:49:48.182155+00:00"
   },
   {
     "id": "20261128-2245-1-ig-reel",
@@ -14090,9 +14092,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261128-2245-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال ينتظر فحوصات سامرفيل بعد إصابة في العضلة الخلفية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508473"
+    "quelle_url": "https://www.sportksa.net/main/archives/508473",
+    "meta_id": "18099354335672406",
+    "published_at": "2026-11-28T21:49:48.182155+00:00"
   },
   {
     "id": "20261128-2245-1-fb-reel",
