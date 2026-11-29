@@ -14089,10 +14089,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261128-2245-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261128-2245-1.jpg",
     "caption": "لحظة قلق في معسكر الهلال 🩺\n\nسقط سامرفيل متألمًا ممسكًا بساقه في الدقيقة الثانية والسبعين، ثم غادر مباشرة إلى غرفة الملابس ⚽\n\nالجهاز الطبي ينتظر نتائج الفحوصات لمعرفة حجم الإصابة، ولا يوجد تشخيص رسمي بعد 🔎\n\nوالهلال خرج فائزًا على الاتفاق بثلاثة أهداف مقابل هدف 💙\n\n#الهلال #سامرفيل #دوري_روشن #الاتفاق #الدوري_السعودي",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T01:49:17+01:00",
     "titel": "الهلال ينتظر فحوصات سامرفيل بعد إصابة في العضلة الخلفية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508473"
+    "quelle_url": "https://www.sportksa.net/main/archives/508473",
+    "meta_id": "17891491257485354",
+    "published_at": "2026-11-29T01:11:41.454905+00:00"
   },
   {
     "id": "20261128-2245-1-ig-story",
@@ -14113,9 +14115,11 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261128-2245-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261128-2245-1.jpg",
     "caption": "يترقب الهلال نتائج فحوصات مهاجمه الهولندي سامرفيل بعد إصابة في العضلة الخلفية خلال الفوز على الاتفاق.\n\nكيف سيؤثر غياب سامرفيل المحتمل على تشكيلة الهلال؟\n\n#الهلال #دوري_روشن #سامرفيل",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T01:49:17+01:00",
     "titel": "الهلال ينتظر فحوصات سامرفيل بعد إصابة في العضلة الخلفية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508473"
+    "quelle_url": "https://www.sportksa.net/main/archives/508473",
+    "meta_id": "3443077929324011",
+    "published_at": "2026-11-29T01:11:41.454905+00:00"
   }
 ]
