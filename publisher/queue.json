@@ -14128,9 +14128,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261129-0650-1.png",
     "caption": "كشف ساديو ماني سر تفوق النصر في الفوز على الحزم بهدف دون رد ضمن الجولة الثالثة عشرة من دوري روشن.\n\nوقال إن المباراة كانت صعبة أمام فريق منظم في الدفاع، وإن النصر تعامل معها بالتحرك المستمر بحثًا عن المساحات.\n\nوأكد أن الفريق استحق الفوز بحسب مجريات اللعب، وشدد على أن الطريق ما زال طويلًا في سباق الدوري، وطالب زملاءه بزيادة الجهد والحفاظ على روح القتال.\n\nهل يملك النصر ما يكفي للبقاء في سباق الصدارة؟\n\n#النصر #دوري_روشن #ماني",
-    "status": "now",
+    "status": "published",
     "titel": "ماني يكشف سر تفوق النصر على الحزم",
-    "quelle_url": "https://www.sportksa.net/main/archives/508470"
+    "quelle_url": "https://www.sportksa.net/main/archives/508470",
+    "meta_id": "122114677731541897",
+    "published_at": "2026-11-29T05:50:45.103332+00:00"
   },
   {
     "id": "20261129-0650-1-ig-reel",
@@ -14150,9 +14152,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261129-0650-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ماني يكشف سر تفوق النصر على الحزم",
-    "quelle_url": "https://www.sportksa.net/main/archives/508470"
+    "quelle_url": "https://www.sportksa.net/main/archives/508470",
+    "meta_id": "18022961321737159",
+    "published_at": "2026-11-29T05:50:45.103332+00:00"
   },
   {
     "id": "20261129-0650-1-fb-reel",
@@ -14172,9 +14176,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261129-0650-2.png",
     "caption": "تنطلق الجولة الثالثة عشرة من دوري يلو يوم الأحد، ويلتقي ضمك مع الجيل ويستضيف الصقر العروبة في افتتاح الجولة.\n\nويوم الاثنين يواجه الأنوار الزلفي وهجر الأخدود، كما يستقبل الوحدة النجمة في قمة الجولة بمكة.\n\nويوم الثلاثاء يحل العلا متصدر الدوري ضيفًا على البكيرية، وتشهد الجولة ديربي حائل بين الطائي والجبلين.\n\nأي مباراة تتوقعون أن تكون الأبرز في الجولة؟\n\n#دوري_يلو #الوحدة #الطائي",
-    "status": "now",
+    "status": "published",
     "titel": "الجولة 13 من دوري يلو تنطلق الأحد بديربي حائل وقمة مكة",
-    "quelle_url": "https://www.sportksa.net/main/archives/508456"
+    "quelle_url": "https://www.sportksa.net/main/archives/508456",
+    "meta_id": "122114677935541897",
+    "published_at": "2026-11-29T05:50:45.103332+00:00"
   },
   {
     "id": "20261129-0650-2-ig-reel",
@@ -14194,9 +14200,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261129-0650-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الجولة 13 من دوري يلو تنطلق الأحد بديربي حائل وقمة مكة",
-    "quelle_url": "https://www.sportksa.net/main/archives/508456"
+    "quelle_url": "https://www.sportksa.net/main/archives/508456",
+    "meta_id": "18116992730590848",
+    "published_at": "2026-11-29T05:50:45.103332+00:00"
   },
   {
     "id": "20261129-0650-2-fb-reel",
