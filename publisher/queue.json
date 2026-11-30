@@ -15679,9 +15679,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261130-2045-1.png",
     "caption": "الوحدة يتعادل مع النجمة في دوري يلو\n\nانتهت المواجهة بهدف لكل فريق في الجولة الثالثة عشرة.\n\nسجل ماركوس أندريه هدف النجمة في الدقيقة الثالثة، وأدرك يحيى خراني التعادل للوحدة في الدقيقة السادسة والخمسين.\n\nرفع الوحدة رصيده إلى خمس وعشرين نقطة وبقي بلا خسارة، وبقي النجمة خامسًا برصيد إحدى وعشرين نقطة.\n\nهل يواصل الوحدة سلسلته بلا خسارة في الجولات المقبلة؟\n\n#الوحدة #النجمة #دوري_يلو",
-    "status": "now",
+    "status": "published",
     "titel": "الوحدة يتعادل مع النجمة ويحافظ على سجله بلا خسارة",
-    "quelle_url": "https://ajel.sa/sports/sgpk9xia3"
+    "quelle_url": "https://ajel.sa/sports/sgpk9xia3",
+    "meta_id": "122115269109541897",
+    "published_at": "2026-11-30T19:52:46.162643+00:00"
   },
   {
     "id": "20261130-2045-1-ig-reel",
@@ -15701,9 +15703,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261130-2045-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الوحدة يتعادل مع النجمة ويحافظ على سجله بلا خسارة",
-    "quelle_url": "https://ajel.sa/sports/sgpk9xia3"
+    "quelle_url": "https://ajel.sa/sports/sgpk9xia3",
+    "meta_id": "18046265018835900",
+    "published_at": "2026-11-30T19:52:46.162643+00:00"
   },
   {
     "id": "20261130-2045-1-fb-reel",
@@ -15723,9 +15727,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261130-2045-2.png",
     "caption": "ما الذي ينتظر دوري روشن في الجولة الرابعة عشرة؟\n\nيلتقي النصر مع القادسية، ولكل منهما إحدى وثلاثون نقطة. لم يخسر النصر في آخر ست مباريات على أرضه، ولم يخسر القادسية في آخر ست مباريات خارج أرضه.\n\nويستقبل الهلال الدرعية، وقد فاز في كل مباراة سجل فيها أولًا. ويواجه داروين نونيز فريقه السابق الهلال بقميص الدرعية المعار إليه.\n\nمن تتوقعون أن يحقق الفوز في قمة النصر والقادسية؟\n\n#دوري_روشن #النصر #القادسية",
-    "status": "now",
+    "status": "published",
     "titel": "ما الذي ينتظر دوري روشن في الجولة 14",
-    "quelle_url": "https://www.spl.com.sa/ar/news/rsl-mw-14-preview-key-stats"
+    "quelle_url": "https://www.spl.com.sa/ar/news/rsl-mw-14-preview-key-stats",
+    "meta_id": "122115269235541897",
+    "published_at": "2026-11-30T19:52:46.162643+00:00"
   },
   {
     "id": "20261130-2045-2-ig-reel",
@@ -15745,9 +15751,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261130-2045-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ما الذي ينتظر دوري روشن في الجولة 14",
-    "quelle_url": "https://www.spl.com.sa/ar/news/rsl-mw-14-preview-key-stats"
+    "quelle_url": "https://www.spl.com.sa/ar/news/rsl-mw-14-preview-key-stats",
+    "meta_id": "18224734186356262",
+    "published_at": "2026-11-30T19:52:46.162643+00:00"
   },
   {
     "id": "20261130-2045-2-fb-reel",
