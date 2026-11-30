@@ -14952,5 +14952,93 @@
     "titel": "إنذار واحد يهدد أربعة لاعبين قبل ديربي جدة",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%AC%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%B5%D9%81%D9%8A%D8%AD-%D8%B3%D8%A7%D8%AE%D9%86--%D8%A7%D9%95%D9%86%D8%B0%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AF-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%BA%D9%8A%D8%A7%D8%A8-4-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86-%D8%B9%D9%86-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A/blt70ffeeaeb0a716da",
     "error": "Meta-Upload HTTP 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 429 [Raindrop] Ratelimit by OnRequestRateLimitFilter, on_request_ratelimiter_handle_global_default_hostname_policy\"}}"
+  },
+  {
+    "id": "20261130-0700-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261130-0700-1.png",
+    "caption": "ضمك والجيل يتعادلان بهدفين لكل فريق\n\nجاءت المباراة ضمن الجولة الثالثة عشرة من دوري يلو.\n\nتقدم الجيل بهدف أبلاي مبيغ في الدقيقة الثانية والثلاثين، وعادل مورلاي سيلا لضمك مع بداية الشوط الثاني.\n\nوسجل مبيغ هدفه الثاني من ركلة جزاء في الدقيقة الثانية والثمانين، وأنقذ فريج الجيزاني ضمك بهدف التعادل في الوقت بدل الضائع.\n\nيحتل ضمك المركز الرابع برصيد ثلاث وعشرين نقطة، ويبقى الجيل في المركز السادس عشر بتسع نقاط.\n\nكيف تقيّمون مستوى ضمك في هذا الموسم؟\n\n#دوري_يلو #ضمك #الجيل",
+    "status": "now",
+    "titel": "ضمك والجيل يتعادلان بهدفين لكل فريق",
+    "quelle_url": "https://ajel.sa/sports/g62y9l5ee"
+  },
+  {
+    "id": "20261130-0700-1-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261130-0700-1-reel-text.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261130-0700-1.jpg",
+    "caption": "هدف في اللحظات الأخيرة ينقذ ضمك من الخسارة 🔥\n\nمباراة مثيرة في دوري يلو انتهت بالتعادل بهدفين لكل فريق ⚽\n\nالجيل سجل مرتين عبر أبلاي مبيغ، وضمك ردّ بهدفي مورلاي سيلا وفريج الجيزاني في الدقيقة الأخيرة 👏\n\nضمك رابع الترتيب بثلاث وعشرين نقطة، والجيل في المركز السادس عشر 📊\n\n#دوري_يلو #ضمك #الجيل #كرة_القدم_السعودية #دوري_الدرجة_الأولى",
+    "status": "scheduled",
+    "publish_at": "2026-11-30T09:51:38+01:00",
+    "titel": "ضمك والجيل يتعادلان بهدفين لكل فريق",
+    "quelle_url": "https://ajel.sa/sports/g62y9l5ee"
+  },
+  {
+    "id": "20261130-0700-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261130-0700-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "ضمك والجيل يتعادلان بهدفين لكل فريق",
+    "quelle_url": "https://ajel.sa/sports/g62y9l5ee"
+  },
+  {
+    "id": "20261130-0700-1-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261130-0700-1-reel-text.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261130-0700-1.jpg",
+    "caption": "ضمك والجيل يتعادلان بهدفين لكل فريق\n\nجاءت المباراة ضمن الجولة الثالثة عشرة من دوري يلو.\n\nتقدم الجيل بهدف أبلاي مبيغ في الدقيقة الثانية والثلاثين، وعادل مورلاي سيلا لضمك مع بداية الشوط الثاني.\n\nوسجل مبيغ هدفه الثاني من ركلة جزاء في الدقيقة الثانية والثمانين، وأنقذ فريج الجيزاني ضمك بهدف التعادل في الوقت بدل الضائع.\n\nيحتل ضمك المركز الرابع برصيد ثلاث وعشرين نقطة، ويبقى الجيل في المركز السادس عشر بتسع نقاط.\n\nكيف تقيّمون مستوى ضمك في هذا الموسم؟\n\n#دوري_يلو #ضمك #الجيل",
+    "status": "scheduled",
+    "publish_at": "2026-11-30T09:51:38+01:00",
+    "titel": "ضمك والجيل يتعادلان بهدفين لكل فريق",
+    "quelle_url": "https://ajel.sa/sports/g62y9l5ee"
+  },
+  {
+    "id": "20261130-0700-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261130-0700-2.png",
+    "caption": "كوياتي والصحافي وجهًا لوجه في مواجهة الخليج والاتحاد\n\nيواجه المالي كيكي كوياتي مدافع الخليج جناح الاتحاد مروان الصحافي، وجمعهما في السابق فريق رويال أنتويرب البلجيكي.\n\nلعب كوياتي تسع مباريات مع الخليج في الدوري، وخاض الصحافي اثنتي عشرة مباراة مع الاتحاد.\n\nتقام المواجهة في الرابع من ديسمبر ضمن دوري روشن.\n\nمن سيكون صاحب الكلمة الأخيرة في هذا اللقاء؟\n\n#دوري_روشن #الخليج #الاتحاد",
+    "status": "now",
+    "titel": "كوياتي والصحافي وجهًا لوجه في مواجهة الخليج والاتحاد",
+    "quelle_url": "https://www.spl.com.sa/ar/news/kouyate-al-sahafi-antwerp-teammates-face-off-khaleej-ittihad"
+  },
+  {
+    "id": "20261130-0700-2-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261130-0700-2-reel-text.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261130-0700-2.jpg",
+    "caption": "زميلان سابقان يلتقيان على أرض الملعب 🤝\n\nفي الرابع من ديسمبر يواجه مدافع الخليج المالي كيكي كوياتي جناح الاتحاد مروان الصحافي ⚽\n\nالثنائي لعب معًا في رويال أنتويرب البلجيكي، والآن كل واحد في صف مختلف 🔥\n\nمن سيفوز بالمواجهة الشخصية؟ 👀\n\n#دوري_روشن #الخليج #الاتحاد #الصحافي #كوياتي",
+    "status": "scheduled",
+    "publish_at": "2026-11-30T09:51:38+01:00",
+    "titel": "كوياتي والصحافي وجهًا لوجه في مواجهة الخليج والاتحاد",
+    "quelle_url": "https://www.spl.com.sa/ar/news/kouyate-al-sahafi-antwerp-teammates-face-off-khaleej-ittihad"
+  },
+  {
+    "id": "20261130-0700-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261130-0700-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "كوياتي والصحافي وجهًا لوجه في مواجهة الخليج والاتحاد",
+    "quelle_url": "https://www.spl.com.sa/ar/news/kouyate-al-sahafi-antwerp-teammates-face-off-khaleej-ittihad"
+  },
+  {
+    "id": "20261130-0700-2-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261130-0700-2-reel-text.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261130-0700-2.jpg",
+    "caption": "كوياتي والصحافي وجهًا لوجه في مواجهة الخليج والاتحاد\n\nيواجه المالي كيكي كوياتي مدافع الخليج جناح الاتحاد مروان الصحافي، وجمعهما في السابق فريق رويال أنتويرب البلجيكي.\n\nلعب كوياتي تسع مباريات مع الخليج في الدوري، وخاض الصحافي اثنتي عشرة مباراة مع الاتحاد.\n\nتقام المواجهة في الرابع من ديسمبر ضمن دوري روشن.\n\nمن سيكون صاحب الكلمة الأخيرة في هذا اللقاء؟\n\n#دوري_روشن #الخليج #الاتحاد",
+    "status": "scheduled",
+    "publish_at": "2026-11-30T09:51:38+01:00",
+    "titel": "كوياتي والصحافي وجهًا لوجه في مواجهة الخليج والاتحاد",
+    "quelle_url": "https://www.spl.com.sa/ar/news/kouyate-al-sahafi-antwerp-teammates-face-off-khaleej-ittihad"
   }
 ]
