@@ -2778,3 +2778,8 @@
 {"zeit": "30.11.2026 00:13:18", "aktion": "veröffentlicht", "beitrag": "20261129-2050-2-ig-reel", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18477073204141117"}
 {"zeit": "30.11.2026 00:13:46", "aktion": "veröffentlicht", "beitrag": "20261129-2050-2-fb-reel", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 1454416002973270"}
 {"zeit": "30.11.2026 00:13:46", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1153 Einträge geprüft"}
+{"zeit": "30.11.2026 02:11:55", "aktion": "veröffentlicht", "beitrag": "20261129-2250-1-ig-reel", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18078219809599069"}
+{"zeit": "30.11.2026 02:12:23", "aktion": "veröffentlicht", "beitrag": "20261129-2250-1-fb-reel", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 1023251217487389"}
+{"zeit": "30.11.2026 02:13:12", "aktion": "veröffentlicht", "beitrag": "20261129-2250-2-ig-reel", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17991310203095246"}
+{"zeit": "30.11.2026 02:13:13", "aktion": "fehlgeschlagen", "beitrag": "20261129-2250-2-fb-reel", "plattform": "facebook", "ergebnis": "fehler", "details": "Meta-Upload HTTP 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 429 [Raindrop] Ratelimit by OnRequestRateLimitFilter, on_request_ratelimiter_handle_global_default_hostname_policy\"}}"}
+{"zeit": "30.11.2026 02:13:13", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1153 Einträge geprüft"}
