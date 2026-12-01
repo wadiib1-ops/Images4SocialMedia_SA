@@ -2914,3 +2914,8 @@
 {"zeit": "01.12.2026 14:11:31", "aktion": "übersprungen", "beitrag": "20261201-1100-1-ig-reel", "plattform": "instagram", "ergebnis": "fehler", "details": "Quelle bereits am 2026-11-30T17:11:20.980567+00:00 veröffentlicht"}
 {"zeit": "01.12.2026 14:11:31", "aktion": "übersprungen", "beitrag": "20261201-1100-1-fb-reel", "plattform": "facebook", "ergebnis": "fehler", "details": "Quelle bereits am 2026-11-30T17:11:20.980567+00:00 veröffentlicht"}
 {"zeit": "01.12.2026 14:11:31", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1245 Einträge geprüft"}
+{"zeit": "01.12.2026 16:52:45", "aktion": "veröffentlicht", "beitrag": "20261201-1650-1-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122115568257541897"}
+{"zeit": "01.12.2026 16:53:24", "aktion": "veröffentlicht", "beitrag": "20261201-1650-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17965472855999005"}
+{"zeit": "01.12.2026 16:53:29", "aktion": "veröffentlicht", "beitrag": "20261201-1650-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122115568617541897"}
+{"zeit": "01.12.2026 16:54:22", "aktion": "veröffentlicht", "beitrag": "20261201-1650-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18115456652162863"}
+{"zeit": "01.12.2026 16:54:22", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1253 Einträge geprüft"}
