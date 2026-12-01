@@ -16247,9 +16247,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261201-1850-1.png",
     "caption": "محزري يوجّه رسالة إلى جماهير الهلال\n\nنشر لاعب الهلال رسالة عبر خاصية «ستوري» في إنستجرام.\n\nدعا فيها إلى التواضع ومواصلة العمل.\n\nجاءت بعد تمريرتين حاسمتين في فوز الهلال على الاتفاق.\n\nوحصد اللاعب جائزة أفضل لاعب في المباراة خمس مرات هذا الموسم.\n\nويلتقي الهلال الدرعية الخميس في الجولة الرابعة عشرة.\n\nهل يواصل محزري تألقه مع الهلال في الجولات المقبلة؟\n\n#الهلال #محزري #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "محزري يوجّه رسالة إلى جماهير الهلال",
-    "quelle_url": "https://www.sportksa.net/main/archives/508543"
+    "quelle_url": "https://www.sportksa.net/main/archives/508543",
+    "meta_id": "122115598191541897",
+    "published_at": "2026-12-01T17:53:07.136657+00:00"
   },
   {
     "id": "20261201-1850-1-ig-reel",
@@ -16269,9 +16271,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261201-1850-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "محزري يوجّه رسالة إلى جماهير الهلال",
-    "quelle_url": "https://www.sportksa.net/main/archives/508543"
+    "quelle_url": "https://www.sportksa.net/main/archives/508543",
+    "meta_id": "17876039304648099",
+    "published_at": "2026-12-01T17:53:07.136657+00:00"
   },
   {
     "id": "20261201-1850-1-fb-reel",
@@ -16291,9 +16295,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261201-1850-2.png",
     "caption": "الخليج يحتج على الحكم الهويش\n\nرفع نادي الخليج خطابًا رسميًا إلى لجنة الحكام.\n\nاعترض على عدم احتساب ركلة جزاء في الدقيقة الستين أمام الخلود.\n\nوانتقد عدم تدخل تقنية الفيديو في اللقطة.\n\nكما سجّل تحفظات على الجاهزية البدنية والفنية للحكم.\n\nوتتكرر هذه التحفظات للموسم الثالث على التوالي بحسب مصادر صحفية.\n\nوطلب النادي مراجعة آلية إسناد مبارياته إلى الحكم نفسه.\n\nهل ترون أن لجنة الحكام ستستجيب لطلب الخليج؟\n\n#الخليج #لجنة_الحكام #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الخليج يحتج على الحكم الهويش",
-    "quelle_url": "https://arriyadiyah.com/906060"
+    "quelle_url": "https://arriyadiyah.com/906060",
+    "meta_id": "122115598629541897",
+    "published_at": "2026-12-01T17:53:07.136657+00:00"
   },
   {
     "id": "20261201-1850-2-ig-reel",
@@ -16313,9 +16319,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261201-1850-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الخليج يحتج على الحكم الهويش",
-    "quelle_url": "https://arriyadiyah.com/906060"
+    "quelle_url": "https://arriyadiyah.com/906060",
+    "meta_id": "18085930586651366",
+    "published_at": "2026-12-01T17:53:07.136657+00:00"
   },
   {
     "id": "20261201-1850-2-fb-reel",
