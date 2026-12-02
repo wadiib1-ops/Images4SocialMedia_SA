@@ -16767,9 +16767,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261202-1050-1.png",
     "caption": "14 نادياً يتابعون وضع كايو سيزار\n\nانتهت إعارة الجناح البرازيلي في كورينثيانز دون تفعيل خيار الشراء.\nويعود اللاعب إلى الهلال وسط اهتمام أندية من البرازيل وأوروبا.\n\nوسجل أربعة أهداف وصنع خمسة في 40 مباراة رسمية.\n\nهل ترى أن الهلال يجب أن يحتفظ به أم يبيع عقده؟\n\n#الهلال #دوري_روشن #كايو_سيزار",
-    "status": "now",
+    "status": "failed",
     "titel": "14 نادياً يتابعون وضع كايو سيزار",
-    "quelle_url": "https://www.sportksa.net/main/archives/508540"
+    "quelle_url": "https://www.sportksa.net/main/archives/508540",
+    "error": "Quelle bereits am 2026-12-01T15:52:39.088632+00:00 veröffentlicht"
   },
   {
     "id": "20261202-1050-1-ig-reel",
@@ -16789,9 +16790,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1050-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "failed",
     "titel": "14 نادياً يتابعون وضع كايو سيزار",
-    "quelle_url": "https://www.sportksa.net/main/archives/508540"
+    "quelle_url": "https://www.sportksa.net/main/archives/508540",
+    "error": "Quelle bereits am 2026-12-01T15:52:39.088632+00:00 veröffentlicht"
   },
   {
     "id": "20261202-1050-1-fb-reel",
@@ -16811,9 +16813,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261202-1050-2.png",
     "caption": "موسم 2027-2028 يبدأ في منتصف أغسطس\n\nبدأت الجهات المنظمة وضع تصور أولي لروزنامة الموسم المقبل.\nويُتوقع أن ينتهي دوري المحترفين في مايو 2028.\n\nويقام كأس السوبر السعودي في منتصف الموسم.\nويهدف الجدول إلى تفادي التضارب مع كأس آسيا في المملكة نهاية 2027.\n\nهل تعتقد أن إقامة السوبر في منتصف الموسم قرار مناسب؟\n\n#دوري_روشن #الكرة_السعودية #كأس_آسيا",
-    "status": "now",
+    "status": "published",
     "titel": "موسم 2027-2028 يبدأ في منتصف أغسطس",
-    "quelle_url": "https://www.sportksa.net/main/archives/508536"
+    "quelle_url": "https://www.sportksa.net/main/archives/508536",
+    "meta_id": "122115784119541897",
+    "published_at": "2026-12-02T09:51:02.409276+00:00"
   },
   {
     "id": "20261202-1050-2-ig-reel",
@@ -16833,9 +16837,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1050-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "موسم 2027-2028 يبدأ في منتصف أغسطس",
-    "quelle_url": "https://www.sportksa.net/main/archives/508536"
+    "quelle_url": "https://www.sportksa.net/main/archives/508536",
+    "meta_id": "18166774810433704",
+    "published_at": "2026-12-02T09:51:02.409276+00:00"
   },
   {
     "id": "20261202-1050-2-fb-reel",
