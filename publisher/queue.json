@@ -16787,10 +16787,11 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1050-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1050-1.jpg",
     "caption": "جناح الهلال تحت المجهر 👀\n\nكايو سيزار يعود من كورينثيانز، وعلى بابه 14 نادياً من البرازيل وأوروبا ⚽\n\nالإعارة انتهت دون شراء، واللاعب سجل أربعة أهداف وصنع خمسة في 40 مباراة رسمية 📊\n\nفما القرار الأنسب للهلال في الشتاء؟ 🤔\n\n#الهلال #دوري_روشن #كايو_سيزار #الدوري_السعودي #الانتقالات",
-    "status": "scheduled",
+    "status": "failed",
     "publish_at": "2026-12-02T13:50:19+01:00",
     "titel": "14 نادياً يتابعون وضع كايو سيزار",
-    "quelle_url": "https://www.sportksa.net/main/archives/508540"
+    "quelle_url": "https://www.sportksa.net/main/archives/508540",
+    "error": "Quelle bereits am 2026-12-01T19:11:45.510867+00:00 veröffentlicht"
   },
   {
     "id": "20261202-1050-1-ig-story",
@@ -16810,10 +16811,11 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1050-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1050-1.jpg",
     "caption": "14 نادياً يتابعون وضع كايو سيزار\n\nانتهت إعارة الجناح البرازيلي في كورينثيانز دون تفعيل خيار الشراء.\nويعود اللاعب إلى الهلال وسط اهتمام أندية من البرازيل وأوروبا.\n\nوسجل أربعة أهداف وصنع خمسة في 40 مباراة رسمية.\n\nهل ترى أن الهلال يجب أن يحتفظ به أم يبيع عقده؟\n\n#الهلال #دوري_روشن #كايو_سيزار",
-    "status": "scheduled",
+    "status": "failed",
     "publish_at": "2026-12-02T13:50:19+01:00",
     "titel": "14 نادياً يتابعون وضع كايو سيزار",
-    "quelle_url": "https://www.sportksa.net/main/archives/508540"
+    "quelle_url": "https://www.sportksa.net/main/archives/508540",
+    "error": "Quelle bereits am 2026-12-01T19:11:45.510867+00:00 veröffentlicht"
   },
   {
     "id": "20261202-1050-2-fb-feed",
@@ -16834,10 +16836,11 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1050-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1050-2.jpg",
     "caption": "روزنامة الموسم المقبل تتشكل 📅\n\nالتصور الأولي: انطلاق الدوري منتصف أغسطس 2027 ونهايته في مايو 2028 ⚽\n\nوالسوبر السعودي في قلب الموسم 🏆، مع حساب دقيق لكأس آسيا في المملكة نهاية 2027 🌍\n\nكيف ترى هذا الجدول؟\n\n#دوري_روشن #الكرة_السعودية #كأس_آسيا #السوبر_السعودي #الدوري_السعودي",
-    "status": "scheduled",
+    "status": "failed",
     "publish_at": "2026-12-02T13:50:19+01:00",
     "titel": "موسم 2027-2028 يبدأ في منتصف أغسطس",
-    "quelle_url": "https://www.sportksa.net/main/archives/508536"
+    "quelle_url": "https://www.sportksa.net/main/archives/508536",
+    "error": "Meta-Fehler HTTP 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A3xN9T4-7pIVl4MSgfehR9q\"}}"
   },
   {
     "id": "20261202-1050-2-ig-story",
@@ -16858,10 +16861,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1050-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1050-2.jpg",
     "caption": "موسم 2027-2028 يبدأ في منتصف أغسطس\n\nبدأت الجهات المنظمة وضع تصور أولي لروزنامة الموسم المقبل.\nويُتوقع أن ينتهي دوري المحترفين في مايو 2028.\n\nويقام كأس السوبر السعودي في منتصف الموسم.\nويهدف الجدول إلى تفادي التضارب مع كأس آسيا في المملكة نهاية 2027.\n\nهل تعتقد أن إقامة السوبر في منتصف الموسم قرار مناسب؟\n\n#دوري_روشن #الكرة_السعودية #كأس_آسيا",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T13:50:19+01:00",
     "titel": "موسم 2027-2028 يبدأ في منتصف أغسطس",
-    "quelle_url": "https://www.sportksa.net/main/archives/508536"
+    "quelle_url": "https://www.sportksa.net/main/archives/508536",
+    "meta_id": "1161883046424616",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1244-1-fb-feed",
@@ -16869,9 +16874,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261202-1244-1.png",
     "caption": "أصدر نادي النصر تقريرًا طبيًا عن حالة لاعبي الفريق الأول.\n\nيغيب الفرنسي كينجسلي كومان نحو أربعة أسابيع بسبب إصابة في العضلة الخلفية.\n\nويحتاج الإسباني إينييجو مارتينيز إلى أسبوع أو أسبوعين بعد كدمة في الركبة اليسرى.\n\nوتضم قائمة المصابين سبعة لاعبين، بينهم من يواصل التأهيل بعد جراحة في الرباط الصليبي.\n\nما أكثر مركز يحتاج إلى دعم في النصر خلال فترة الانتقالات الشتوية؟\n\n#النصر #دوري_روشن #الكرة_السعودية",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يكشف مدة غياب كومان ومارتينيز",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D8%AF%D8%A9-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%83%D9%88%D9%85%D8%A7%D9%86-%D9%88%D9%85%D8%A7%D8%B1%D8%AA%D9%8A%D9%86%D9%8A%D8%B2/blt7eca99bc0cbe1e17"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D8%AF%D8%A9-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%83%D9%88%D9%85%D8%A7%D9%86-%D9%88%D9%85%D8%A7%D8%B1%D8%AA%D9%8A%D9%86%D9%8A%D8%B2/blt7eca99bc0cbe1e17",
+    "meta_id": "122115901947541897",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1244-1-ig-reel",
@@ -16880,10 +16887,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1244-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1244-1.jpg",
     "caption": "🚨 النصر يضع جماهيره في الصورة طبيًا\n\nكومان خارج الحسابات نحو أربعة أسابيع بعد إصابة في العضلة الخلفية 🤕\nومارتينيز يغيب أسبوعًا أو أسبوعين بسبب كدمة في الركبة اليسرى ⏳\nوالقائمة الطبية تضم سبعة لاعبين في الفريق الأول 🏥\n\nهل يجد المدرب الحلول قبل المباريات المقبلة؟ ⚽\n\n#النصر #دوري_روشن #الكرة_السعودية #كومان #العالمي",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T15:52:00+01:00",
     "titel": "النصر يكشف مدة غياب كومان ومارتينيز",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D8%AF%D8%A9-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%83%D9%88%D9%85%D8%A7%D9%86-%D9%88%D9%85%D8%A7%D8%B1%D8%AA%D9%8A%D9%86%D9%8A%D8%B2/blt7eca99bc0cbe1e17"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D8%AF%D8%A9-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%83%D9%88%D9%85%D8%A7%D9%86-%D9%88%D9%85%D8%A7%D8%B1%D8%AA%D9%8A%D9%86%D9%8A%D8%B2/blt7eca99bc0cbe1e17",
+    "meta_id": "17932209156425781",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1244-1-ig-story",
@@ -16891,9 +16900,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1244-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يكشف مدة غياب كومان ومارتينيز",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D8%AF%D8%A9-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%83%D9%88%D9%85%D8%A7%D9%86-%D9%88%D9%85%D8%A7%D8%B1%D8%AA%D9%8A%D9%86%D9%8A%D8%B2/blt7eca99bc0cbe1e17"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D8%AF%D8%A9-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%83%D9%88%D9%85%D8%A7%D9%86-%D9%88%D9%85%D8%A7%D8%B1%D8%AA%D9%8A%D9%86%D9%8A%D8%B2/blt7eca99bc0cbe1e17",
+    "meta_id": "18137958664738994",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1244-1-fb-reel",
@@ -16902,10 +16913,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1244-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1244-1.jpg",
     "caption": "أصدر نادي النصر تقريرًا طبيًا عن حالة لاعبي الفريق الأول.\n\nيغيب الفرنسي كينجسلي كومان نحو أربعة أسابيع بسبب إصابة في العضلة الخلفية.\n\nويحتاج الإسباني إينييجو مارتينيز إلى أسبوع أو أسبوعين بعد كدمة في الركبة اليسرى.\n\nوتضم قائمة المصابين سبعة لاعبين، بينهم من يواصل التأهيل بعد جراحة في الرباط الصليبي.\n\nما أكثر مركز يحتاج إلى دعم في النصر خلال فترة الانتقالات الشتوية؟\n\n#النصر #دوري_روشن #الكرة_السعودية",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T15:52:00+01:00",
     "titel": "النصر يكشف مدة غياب كومان ومارتينيز",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D8%AF%D8%A9-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%83%D9%88%D9%85%D8%A7%D9%86-%D9%88%D9%85%D8%A7%D8%B1%D8%AA%D9%8A%D9%86%D9%8A%D8%B2/blt7eca99bc0cbe1e17"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D8%AF%D8%A9-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%83%D9%88%D9%85%D8%A7%D9%86-%D9%88%D9%85%D8%A7%D8%B1%D8%AA%D9%8A%D9%86%D9%8A%D8%B2/blt7eca99bc0cbe1e17",
+    "meta_id": "1163894286572038",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1244-2-fb-feed",
@@ -16913,9 +16926,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261202-1244-2.png",
     "caption": "حسم الجبلين ديربي حائل بالفوز على الطائي بهدفين مقابل هدف.\n\nجاء ذلك في الجولة الثالثة عشرة من دوري الدرجة الأولى.\n\nافتتح عبدالإله بخاري التسجيل مبكرًا في الدقيقة الثالثة عشرة، وعزز الجبلين تقدمه في الشوط الثاني.\n\nوقلّص إدواردو هنريكي الفارق للطائي في الدقيقة التاسعة والسبعين.\n\nورفع الجبلين رصيده إلى ثلاثين نقطة في المركز الثاني بعد فوزه السابع تواليًا، بينما بقي الطائي عند أربع عشرة نقطة.\n\nهل يواصل الجبلين سلسلة انتصاراته في الجولات المقبلة؟\n\n#دوري_يلو #الجبلين #الكرة_السعودية",
-    "status": "now",
+    "status": "published",
     "titel": "الجبلين يتغلب على الطائي في ديربي حائل",
-    "quelle_url": "https://ahwal.sa/archives/289691"
+    "quelle_url": "https://ahwal.sa/archives/289691",
+    "meta_id": "122115902301541897",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1244-2-ig-reel",
@@ -16924,10 +16939,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1244-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1244-2.jpg",
     "caption": "🔥 الجبلين يحسم ديربي حائل!\n\nبهدفين مقابل هدف يتغلب الجبلين على الطائي وسط حضور جماهيري كبير 🏟️\nبخاري يفتتح التسجيل مبكرًا ⚡ وهنريكي يقلّص الفارق للطائي في الدقيقة التاسعة والسبعين.\nالفوز السابع تواليًا يرفع الجبلين إلى ثلاثين نقطة في المركز الثاني 📈\n\nمن يوقف قطار الجبلين في دوري يلو؟ 🚂\n\n#دوري_يلو #الجبلين #الطائي #ديربي_حائل #الكرة_السعودية",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T15:52:00+01:00",
     "titel": "الجبلين يتغلب على الطائي في ديربي حائل",
-    "quelle_url": "https://ahwal.sa/archives/289691"
+    "quelle_url": "https://ahwal.sa/archives/289691",
+    "meta_id": "17932740390426364",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1244-2-ig-story",
@@ -16935,9 +16952,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1244-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الجبلين يتغلب على الطائي في ديربي حائل",
-    "quelle_url": "https://ahwal.sa/archives/289691"
+    "quelle_url": "https://ahwal.sa/archives/289691",
+    "meta_id": "18147086740597855",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1244-2-fb-reel",
@@ -16946,10 +16965,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1244-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1244-2.jpg",
     "caption": "حسم الجبلين ديربي حائل بالفوز على الطائي بهدفين مقابل هدف.\n\nجاء ذلك في الجولة الثالثة عشرة من دوري الدرجة الأولى.\n\nافتتح عبدالإله بخاري التسجيل مبكرًا في الدقيقة الثالثة عشرة، وعزز الجبلين تقدمه في الشوط الثاني.\n\nوقلّص إدواردو هنريكي الفارق للطائي في الدقيقة التاسعة والسبعين.\n\nورفع الجبلين رصيده إلى ثلاثين نقطة في المركز الثاني بعد فوزه السابع تواليًا، بينما بقي الطائي عند أربع عشرة نقطة.\n\nهل يواصل الجبلين سلسلة انتصاراته في الجولات المقبلة؟\n\n#دوري_يلو #الجبلين #الكرة_السعودية",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T15:52:00+01:00",
     "titel": "الجبلين يتغلب على الطائي في ديربي حائل",
-    "quelle_url": "https://ahwal.sa/archives/289691"
+    "quelle_url": "https://ahwal.sa/archives/289691",
+    "meta_id": "1153585477413502",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1500-1-fb-feed",
@@ -16957,9 +16978,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261202-1500-1.png",
     "caption": "بوستيكوجلو: لن نكتفي بإيقاف القادسية\n\nيستضيف النصر القادسية مساء الجمعة في الجولة الرابعة عشرة من دوري روشن.\n\nوصف المدرب الأسترالي المنافس بالقوي، وأكد أهمية التفاصيل الصغيرة.\n\nوقال إن فريقه سيقدم أداءً هجوميًا، لكنه لن يكتفي بذلك.\n\nوأشار إلى أن النصر سجّل في مائة مباراة متتالية.\n\nكما أشاد براكان الغامدي وسعد حقوي وعواد أمان.\n\nويدخل النصر اللقاء ثالثًا برصيد واحد وثلاثين نقطة.\n\nبرأيكم، هل ينجح النصر في تقديم أفضل مستوياته أمام القادسية؟\n\n#النصر #القادسية #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوجلو: لن نكتفي بإيقاف القادسية",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%AF-%D9%81%D8%B9%D9%84-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D9%86-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88--%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%84%D9%86-%D9%86%D9%83%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%95%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9/blt5558f04ff1722a94"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%AF-%D9%81%D8%B9%D9%84-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D9%86-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88--%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%84%D9%86-%D9%86%D9%83%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%95%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9/blt5558f04ff1722a94",
+    "meta_id": "122115903057541897",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1500-1-ig-reel",
@@ -16968,10 +16991,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1500-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1500-1.jpg",
     "caption": "🔥 مدرب النصر يرسل رسالة واضحة قبل موقعة القادسية!\n\nأنجي بوستيكوجلو تحدث عن مباراة الجمعة وقال إن فريقه سيقدم كرة هجومية ولن يكتفي بإيقاف المنافس ⚽\n\n💛 أشاد أيضًا بالمواهب الشابة في الفريق، وتحدث عن سلسلة التسجيل في مائة مباراة متتالية 🔥\n\nمن سيكسب القمة برأيكم؟ 👇\n\n#النصر #القادسية #دوري_روشن #بوستيكوجلو #الكرة_السعودية",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T17:55:00+01:00",
     "titel": "بوستيكوجلو: لن نكتفي بإيقاف القادسية",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%AF-%D9%81%D8%B9%D9%84-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D9%86-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88--%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%84%D9%86-%D9%86%D9%83%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%95%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9/blt5558f04ff1722a94"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%AF-%D9%81%D8%B9%D9%84-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D9%86-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88--%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%84%D9%86-%D9%86%D9%83%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%95%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9/blt5558f04ff1722a94",
+    "meta_id": "18038138510671318",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1500-1-ig-story",
@@ -16979,9 +17004,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1500-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوجلو: لن نكتفي بإيقاف القادسية",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%AF-%D9%81%D8%B9%D9%84-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D9%86-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88--%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%84%D9%86-%D9%86%D9%83%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%95%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9/blt5558f04ff1722a94"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%AF-%D9%81%D8%B9%D9%84-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D9%86-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88--%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%84%D9%86-%D9%86%D9%83%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%95%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9/blt5558f04ff1722a94",
+    "meta_id": "18108680606001101",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1500-1-fb-reel",
@@ -16990,10 +17017,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1500-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1500-1.jpg",
     "caption": "بوستيكوجلو: لن نكتفي بإيقاف القادسية\n\nيستضيف النصر القادسية مساء الجمعة في الجولة الرابعة عشرة من دوري روشن.\n\nوصف المدرب الأسترالي المنافس بالقوي، وأكد أهمية التفاصيل الصغيرة.\n\nوقال إن فريقه سيقدم أداءً هجوميًا، لكنه لن يكتفي بذلك.\n\nبرأيكم، هل ينجح النصر في تقديم أفضل مستوياته أمام القادسية؟\n\n#النصر #القادسية #دوري_روشن",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T17:55:00+01:00",
     "titel": "بوستيكوجلو: لن نكتفي بإيقاف القادسية",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%AF-%D9%81%D8%B9%D9%84-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D9%86-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88--%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%84%D9%86-%D9%86%D9%83%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%95%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9/blt5558f04ff1722a94"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%AF-%D9%81%D8%B9%D9%84-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D9%86-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88--%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%84%D9%86-%D9%86%D9%83%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%95%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9/blt5558f04ff1722a94",
+    "meta_id": "2049689549024972",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1500-2-fb-feed",
@@ -17001,9 +17030,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261202-1500-2.png",
     "caption": "ماني ينافس على جائزة أفضل لاعب في أفريقيا\n\nيقام الليلة في لاغوس النيجيرية حفل جوائز الاتحاد الأفريقي لكرة القدم.\n\nويحضر نجم النصر ساديو ماني الحفل بعد وصوله إلى القائمة النهائية.\n\nويضم السباق خمسة مرشحين، منهم أشرف حكيمي حامل اللقب.\n\nوسبق لماني الفوز بالجائزة مرتين، في عامي ألفين وتسعة عشر وألفين واثنين وعشرين.\n\nوإن توج هذه المرة فسيصبح أول سنغالي يحرزها ثلاث مرات.\n\nمن تتوقعون أن يفوز بالجائزة هذا العام؟\n\n#ماني #النصر #الكاف",
-    "status": "now",
+    "status": "published",
     "titel": "ماني ينافس على جائزة أفضل لاعب في أفريقيا",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%94%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%A7%D9%84%D9%83%D8%A7%D9%81/blt8a19a0e75bb4f71c"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%94%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%A7%D9%84%D9%83%D8%A7%D9%81/blt8a19a0e75bb4f71c",
+    "meta_id": "122115903627541897",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1500-2-ig-reel",
@@ -17012,10 +17043,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1500-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1500-2.jpg",
     "caption": "🏆 ليلة أفريقية كبيرة في لاغوس، ونجم النصر في قلب المنافسة!\n\nساديو ماني بين خمسة مرشحين لجائزة أفضل لاعب في أفريقيا، والحفل يقام الليلة ⚽\n\n✨ فاز بها مرتين من قبل، وقد يصبح أول سنغالي يحرزها للمرة الثالثة 🔥\n\nمن يستحق اللقب برأيكم؟ 👇\n\n#ماني #النصر #الكاف #الكرة_السعودية #دوري_روشن",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T17:55:00+01:00",
     "titel": "ماني ينافس على جائزة أفضل لاعب في أفريقيا",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%94%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%A7%D9%84%D9%83%D8%A7%D9%81/blt8a19a0e75bb4f71c"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%94%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%A7%D9%84%D9%83%D8%A7%D9%81/blt8a19a0e75bb4f71c",
+    "meta_id": "18182876863472342",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1500-2-ig-story",
@@ -17023,9 +17056,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1500-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ماني ينافس على جائزة أفضل لاعب في أفريقيا",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%94%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%A7%D9%84%D9%83%D8%A7%D9%81/blt8a19a0e75bb4f71c"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%94%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%A7%D9%84%D9%83%D8%A7%D9%81/blt8a19a0e75bb4f71c",
+    "meta_id": "18156230140527135",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1500-2-fb-reel",
@@ -17034,10 +17069,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1500-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261202-1500-2.jpg",
     "caption": "ماني ينافس على جائزة أفضل لاعب في أفريقيا\n\nيقام الليلة في لاغوس النيجيرية حفل جوائز الاتحاد الأفريقي لكرة القدم.\n\nويحضر نجم النصر ساديو ماني الحفل بعد وصوله إلى القائمة النهائية.\n\nمن تتوقعون أن يفوز بالجائزة هذا العام؟\n\n#ماني #النصر #الكاف",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T17:55:00+01:00",
     "titel": "ماني ينافس على جائزة أفضل لاعب في أفريقيا",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%94%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%A7%D9%84%D9%83%D8%A7%D9%81/blt8a19a0e75bb4f71c"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%94%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%A7%D9%84%D9%83%D8%A7%D9%81/blt8a19a0e75bb4f71c",
+    "meta_id": "1127016723439872",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1650-1-fb-feed",
@@ -17045,9 +17082,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261202-1645-1.png",
     "caption": "الهلال يطلب طاقمًا أجنبيًا لديربي النصر\n\nتقدمت إدارة نادي الهلال بطلب رسمي لاستقدام طاقم تحكيم أجنبي كامل من ستة حكام لإدارة مواجهة الديربي أمام النصر.\n\nرُفع الطلب عبر نظام «MySAFF» قبل الموعد بأكثر من واحد وعشرين يومًا، مع إرفاق إيصال سداد الرسوم.\n\nتقام المباراة مطلع يناير المقبل على ملعب «الأول بارك» في الرياض ضمن الجولة السابعة عشرة من دوري روشن.\n\nيتصدر الهلال الترتيب برصيد ثلاث وثلاثين نقطة، ويحتل النصر المركز الثالث برصيد إحدى وثلاثين نقطة.\n\nهل يرفع الحكم الأجنبي مستوى العدالة التحكيمية في مباراة بهذا الحجم؟\n\n#الهلال #النصر #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال يطلب طاقمًا أجنبيًا لديربي النصر",
-    "quelle_url": "https://arriyadiyah.com/906120"
+    "quelle_url": "https://arriyadiyah.com/906120",
+    "meta_id": "122115904695541897",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1650-1-ig-reel",
@@ -17067,9 +17106,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1645-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال يطلب طاقمًا أجنبيًا لديربي النصر",
-    "quelle_url": "https://arriyadiyah.com/906120"
+    "quelle_url": "https://arriyadiyah.com/906120",
+    "meta_id": "18134574350511811",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1650-1-fb-reel",
@@ -17089,9 +17130,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261202-1645-2.png",
     "caption": "النصر يترقب عودة الحارس راغد النجار\n\nاقترب راغد النجار، حارس مرمى النصر، من العودة بعدما بدأ التدريب بالكرة يوم الثلاثاء ضمن برنامجه التأهيلي.\n\nيواصل الحارس البرنامج الذي وضعه الجهاز الطبي، على أن تكون مشاركته في التدريبات تدريجية ليكون جاهزًا قبل مواجهة الخلود في نصف نهائي كأس السوبر السعودي.\n\nتقام المباراة في العشرين من ديسمبر الجاري على ملعب جابر الدولي في الكويت.\n\nغاب النجار عن الملاعب بعد عملية في الرباط الصليبي أجراها في مارس الماضي.\n\nهل يستعيد النجار مكانه سريعًا في حراسة مرمى النصر؟\n\n#النصر #كأس_السوبر_السعودي #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يترقب عودة الحارس راغد النجار",
-    "quelle_url": "https://arriyadiyah.com/906113"
+    "quelle_url": "https://arriyadiyah.com/906113",
+    "meta_id": "122115904971541897",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1650-2-ig-reel",
@@ -17111,9 +17154,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261202-1645-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يترقب عودة الحارس راغد النجار",
-    "quelle_url": "https://arriyadiyah.com/906113"
+    "quelle_url": "https://arriyadiyah.com/906113",
+    "meta_id": "18083686493549386",
+    "published_at": "2026-12-02T18:11:54.399808+00:00"
   },
   {
     "id": "20261202-1650-2-fb-reel",
