@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:11:24+01:00",
+  "updated_at": "2026-12-02T14:11:58+01:00",
   "facebook": {
     "followers": 167,
     "likes": 167,
@@ -10,5 +10,7 @@
     "username": "saudifootballfutsal",
     "at": "2026-12-02T12:11:24+01:00"
   },
-  "errors": {}
+  "errors": {
+    "token": "Meta HTTP 400: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons (Code 190)"
+  }
 }
