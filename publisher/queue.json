@@ -18322,9 +18322,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261203-2245-1.png",
     "caption": "كاراسكو يمنح الشباب فوزًا في الدقيقة الأخيرة\n\nفاز الشباب على الاتفاق بهدف دون رد في الجولة الرابعة عشرة من دوري روشن. سجل البلجيكي يانيك كاراسكو الهدف من ركلة جزاء في الدقيقة التسعين.\n\nسدد الشباب سبعًا وعشرين تسديدة، ثلاث عشرة منها على المرمى، وتصدى حارس الاتفاق ماريك روداك لاثنتي عشرة كرة قبل ركلة الجزاء. وهذا الفوز الثالث على التوالي للشباب، وارتفع رصيده إلى عشرين نقطة.\n\nهل ينجح الشباب في مواصلة سلسلة الانتصارات؟\n\n#دوري_روشن #الشباب #الاتفاق",
-    "status": "now",
+    "status": "published",
     "titel": "كاراسكو يمنح الشباب فوزًا في الدقيقة الأخيرة",
-    "quelle_url": "https://ajel.sa/sports/tyjte89w6"
+    "quelle_url": "https://ajel.sa/sports/tyjte89w6",
+    "meta_id": "122116267995541897",
+    "published_at": "2026-12-03T21:49:59.342073+00:00"
   },
   {
     "id": "20261203-2245-1-ig-reel",
@@ -18344,9 +18346,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261203-2245-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "كاراسكو يمنح الشباب فوزًا في الدقيقة الأخيرة",
-    "quelle_url": "https://ajel.sa/sports/tyjte89w6"
+    "quelle_url": "https://ajel.sa/sports/tyjte89w6",
+    "meta_id": "18087209018338821",
+    "published_at": "2026-12-03T21:49:59.342073+00:00"
   },
   {
     "id": "20261203-2245-1-fb-reel",
