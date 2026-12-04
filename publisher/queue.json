@@ -19102,9 +19102,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261204-2245-1.png",
     "caption": "حكم أوزبكي يدير مواجهة الهلال والعين\n\nأُسندت المباراة إلى طاقم تحكيم أوزبكي بقيادة إلجيز تنتاشيف.\n\nتقام يوم الإثنين ضمن الجولة السادسة من دوري أبطال آسيا للنخبة.\n\nيساعده أندريه تسابينكو وتيمور جاينولين، والحكم الرابع أكوبيرخوجا شكورولاييف.\n\nأدار تنتاشيف أربع مباريات في البطولة هذا الموسم، ثلاث منها لفرق سعودية.\n\nكيف تتوقع أن يؤثر طاقم التحكيم على مجريات مباراة الهلال والعين؟\n\n#الهلال #العين #دوري_أبطال_آسيا_للنخبة",
-    "status": "now",
+    "status": "published",
     "titel": "حكم أوزبكي يدير مواجهة الهلال والعين",
-    "quelle_url": "https://arriyadiyah.com/906321/"
+    "quelle_url": "https://arriyadiyah.com/906321/",
+    "meta_id": "122116569981541897",
+    "published_at": "2026-12-04T21:51:33.168851+00:00"
   },
   {
     "id": "20261204-2245-1-ig-story",
@@ -19112,9 +19114,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261204-2245-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "حكم أوزبكي يدير مواجهة الهلال والعين",
-    "quelle_url": "https://arriyadiyah.com/906321/"
+    "quelle_url": "https://arriyadiyah.com/906321/",
+    "meta_id": "18125643719469203",
+    "published_at": "2026-12-04T21:51:33.168851+00:00"
   },
   {
     "id": "20261204-2245-2-fb-feed",
@@ -19122,9 +19126,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261204-2245-2.png",
     "caption": "ضربة موجعة لشباب الأهلي الإماراتي قبل مواجهة الأهلي\n\nتعرض يوري سيزار لإصابة قوية في الركبة خلال ديربي الدوري الإماراتي.\n\nسجل هدف الفوز لفريقه قبل أن يغادر الملعب متألمًا.\n\nوهو ثالث لاعب في الفريق يُصاب خلال أقل من أسبوع.\n\nتقام مواجهة الأهلي الثلاثاء في جدة ضمن الجولة السادسة من نخبة آسيا.\n\nهل تؤثر إصابة سيزار على حظوظ شباب الأهلي أمام الأهلي؟\n\n#الأهلي #دوري_أبطال_آسيا_للنخبة",
-    "status": "now",
+    "status": "published",
     "titel": "ضربة موجعة لشباب الأهلي الإماراتي قبل مواجهة الأهلي",
-    "quelle_url": "https://arriyadiyah.com/906330/"
+    "quelle_url": "https://arriyadiyah.com/906330/",
+    "meta_id": "122116570209541897",
+    "published_at": "2026-12-04T21:51:33.168851+00:00"
   },
   {
     "id": "20261204-2245-2-ig-story",
@@ -19132,8 +19138,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261204-2245-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ضربة موجعة لشباب الأهلي الإماراتي قبل مواجهة الأهلي",
-    "quelle_url": "https://arriyadiyah.com/906330/"
+    "quelle_url": "https://arriyadiyah.com/906330/",
+    "meta_id": "18081870242429717",
+    "published_at": "2026-12-04T21:51:33.168851+00:00"
   }
 ]
