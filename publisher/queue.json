@@ -19375,5 +19375,45 @@
     ],
     "meta_id": "18146152969611685",
     "published_at": "2026-12-05T13:15:20.200918+00:00"
+  },
+  {
+    "id": "20261205-1445-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261205-1445-1.png",
+    "caption": "عبّر ينس فيسينج، مدرب الاتحاد، عن إحباطه بعد التعادل مع الخليج بهدفين لكل فريق في الجولة الرابعة عشرة.\n\nوقال إن فريقه صنع فرصًا كثيرة، لكنه ارتكب أخطاءً فردية.\n\nوأشار إلى وجود جوانب إيجابية رغم بعض السلبيات.\n\nوكان الاتحاد قد تأخر في النتيجة مرتين قبل أن يتفادى الخسارة.\n\nهل تكفي الجوانب الإيجابية لتعويض النقاط المهدرة؟\n\n#الاتحاد #فيسينج #دوري_روشن",
+    "status": "now",
+    "titel": "فيسينج: التعادل مع الخليج محبط",
+    "quelle_url": "https://arriyadiyah.com/906303"
+  },
+  {
+    "id": "20261205-1445-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261205-1445-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "فيسينج: التعادل مع الخليج محبط",
+    "quelle_url": "https://arriyadiyah.com/906303"
+  },
+  {
+    "id": "20261205-1445-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261205-1445-2.png",
+    "caption": "يجري سعيد باعطية، ظهير أيمن الأهلي، فحصًا بالأشعة مساء السبت.\n\nوذلك بسبب كدمة فوق الركبة تعرض لها أمام الفيصلي.\n\nوقد استبدله المدرب بوسيتش في الدقيقة الثامنة والأربعين.\n\nويرجح غيابه عن مواجهة شباب الأهلي الإماراتي يوم الثلاثاء ضمن الجولة السادسة من دوري أبطال آسيا للنخبة.\n\nهل يملك الأهلي بديلًا مناسبًا في مركز الظهير الأيمن؟\n\n#الأهلي #باعطية #دوري_روشن",
+    "status": "now",
+    "titel": "الأشعة تحدد مصير باعطية في الأهلي",
+    "quelle_url": "https://arriyadiyah.com/906366"
+  },
+  {
+    "id": "20261205-1445-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261205-1445-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الأشعة تحدد مصير باعطية في الأهلي",
+    "quelle_url": "https://arriyadiyah.com/906366"
   }
 ]
