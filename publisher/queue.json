@@ -19683,7 +19683,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261205-sammel-2300-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261205-sammel-2300.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-05T22:03:18Z",
     "titel": "الحزم يكتسح الرياض بسداسية، والعين يصل لمواجهة الهلال، ودولاك يصف الخسارة بالعار",
     "quelle_url": "https://www.aljazeera.net/sport/2026/12/5/بولولو-لاعب-الحزم-يدخل-تاريخ-الدوري",
@@ -19694,7 +19694,9 @@
       "20261205-2245-2-fb-feed",
       "20261205-1845-2-fb-feed",
       "20261205-2245-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1536533645244920",
+    "published_at": "2026-12-05T22:03:32.524058+00:00"
   },
   {
     "id": "20261205-sammel-2300-ig-reel",
@@ -19703,7 +19705,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261205-sammel-2300-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261205-sammel-2300.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-05T22:03:18Z",
     "titel": "الحزم يكتسح الرياض بسداسية، والعين يصل لمواجهة الهلال، ودولاك يصف الخسارة بالعار",
     "quelle_url": "https://www.aljazeera.net/sport/2026/12/5/بولولو-لاعب-الحزم-يدخل-تاريخ-الدوري",
@@ -19714,6 +19716,8 @@
       "20261205-2245-2-fb-feed",
       "20261205-1845-2-fb-feed",
       "20261205-2245-1-fb-feed"
-    ]
+    ],
+    "meta_id": "17949799056379646",
+    "published_at": "2026-12-05T22:03:32.524058+00:00"
   }
 ]
