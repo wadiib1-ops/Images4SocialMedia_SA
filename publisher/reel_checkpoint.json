@@ -1,0 +1,4 @@
+{
+  "letzter_feed_id": "20261204-1655-2-fb-feed",
+  "hinweis": "Routine SAUDI__Reels: Reel-Kandidaten sind Bild-Feeds (-fb-feed mit image_url) mit größerer ID, die noch in keinem veröffentlichten Reel stecken. Nach jedem Lauf auf die größte verarbeitete ID setzen."
+}

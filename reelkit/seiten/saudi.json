@@ -1,0 +1,30 @@
+{
+  "_hinweis": "Einstellungen der Seite fuer die Reels. Farben als #RRGGBB, Pfade relativ zum Repo. Sprechtexte mit Vokalzeichen.",
+  "seitenname": "أخبار الكرة السعودية",
+  "instagram": "@saudifootballfutsal",
+  "facebook_seiten_id": "1330304383510660",
+  "repo_raw": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/",
+  "video_branch_raw": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/",
+  "logo": "images/logo-saudi.png",
+  "musik": "Video/vadim_makes_sound-atlas-saudi-arabia-561485.mp3",
+  "stimme": "ar-SA-HamedNeural",
+  "sprechtempo": "-2%",
+  "farben": {
+    "gruen": "#0B3D26",
+    "dunkel": "#05241A",
+    "hell": "#FFFFFF",
+    "grau": "#B8C4BD",
+    "akzent": "#C9A227",
+    "signal": "#C9A227",
+    "etikett_grund": "#F4EFE2",
+    "etikett_text": "#0B3D26"
+  },
+  "intro_untertitel": "اليوم في الكرة السعودية",
+  "abspann_stil": "saudi",
+  "abspann_folgen": "تابعونا على فيسبوك وإنستغرام",
+  "abspann_kommentar": "شاركونا رأيكم في التعليقات",
+  "abspann_button": "متابعة",
+  "abspann_sprechtext": "لَا تَنْسَوْا الْمُتَابَعَةَ عَلَى فِيسْبُوك وَإِنْسِتَغْرَام، لِتَصِلَكُمْ آخِرُ أَخْبَارِ الْكُرَةِ السُّعُودِيَّةِ",
+  "feedbild": {"foto_hoehe": 672, "masken": [[880, 10, 1070, 200]]},
+  "etiketten": ["دوري روشن", "المنتخب السعودي", "الأندية السعودية", "دوري أبطال آسيا", "المحترفون السعوديون", "كأس الملك"]
+}
