@@ -19246,9 +19246,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261205-1100-1.png",
     "caption": "بوستيكوجلو: استمتعت بأداء النصر أمام القادسية\n\nأبدى مدرب النصر سعادته بالفوز في الجولة الرابعة عشرة من دوري روشن، ووصف ما قدمه الفريق بالعرض الرائع.\n\nوأكد أن إشراك الشباب مثل راكان الغامدي وعواد أمان ليس مخاطرة، لأنهم يتدربون جيدًا ويستحقون الفرصة.\n\nوبهذا الفوز انفرد النصر بالمركز الثاني برصيد أربع وثلاثين نقطة، وتقلص الفارق مع الهلال المتصدر إلى نقطتين.\n\nهل ترى أن منح الشباب الفرصة في المباريات الكبرى يخدم النصر؟\n\n#النصر #دوري_روشن #بوستيكوجلو",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوجلو: استمتعت بأداء النصر أمام القادسية",
-    "quelle_url": "https://arriyadiyah.com/906337/"
+    "quelle_url": "https://arriyadiyah.com/906337/",
+    "meta_id": "122116692237541897",
+    "published_at": "2026-12-05T09:51:05.361092+00:00"
   },
   {
     "id": "20261205-1100-1-ig-story",
@@ -19256,9 +19258,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261205-1100-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوجلو: استمتعت بأداء النصر أمام القادسية",
-    "quelle_url": "https://arriyadiyah.com/906337/"
+    "quelle_url": "https://arriyadiyah.com/906337/",
+    "meta_id": "18049381472835602",
+    "published_at": "2026-12-05T09:51:05.361092+00:00"
   },
   {
     "id": "20261205-1100-2-fb-feed",
@@ -19266,9 +19270,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261205-1100-2.png",
     "caption": "محلل تحكيمي: فيليكس كان يستحق الطرد أمام القادسية\n\nرأى المحلل محمد كمال ريشة أن مهاجم النصر ارتكب سلوكًا مشينًا، فقد سدد الكرة بقوة في جسد لاعب القادسية بعد توقف اللعب.\n\nوأشعل ذلك مشادات بين اللاعبين في نهاية المباراة، واكتفى الحكم ببطاقة صفراء لكل من فيليكس والجوير.\n\nوأيد المحلل قرار التراجع عن ركلة جزاء للقادسية بعد تقنية الفيديو.\n\nهل ترى أن البطاقة الصفراء كانت كافية في هذه الحالة؟\n\n#النصر #القادسية #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "محلل تحكيمي: فيليكس كان يستحق الطرد أمام القادسية",
-    "quelle_url": "https://arriyadiyah.com/906341/"
+    "quelle_url": "https://arriyadiyah.com/906341/",
+    "meta_id": "122116692549541897",
+    "published_at": "2026-12-05T09:51:05.361092+00:00"
   },
   {
     "id": "20261205-1100-2-ig-story",
@@ -19276,8 +19282,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261205-1100-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "محلل تحكيمي: فيليكس كان يستحق الطرد أمام القادسية",
-    "quelle_url": "https://arriyadiyah.com/906341/"
+    "quelle_url": "https://arriyadiyah.com/906341/",
+    "meta_id": "18137277598800729",
+    "published_at": "2026-12-05T09:51:05.361092+00:00"
   }
 ]
