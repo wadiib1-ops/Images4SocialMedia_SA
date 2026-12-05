@@ -19287,5 +19287,45 @@
     "quelle_url": "https://arriyadiyah.com/906341/",
     "meta_id": "18137277598800729",
     "published_at": "2026-12-05T09:51:05.361092+00:00"
+  },
+  {
+    "id": "20261205-1245-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261205-1245-1.png",
+    "caption": "اتفق الاتحادان السعودي والكويتي على تقديم موعد انطلاق مباريات كأس السوبر السعودي في الكويت.\n\nوأصبحت المباريات تبدأ في الساعة السابعة مساءً بدلًا من الثامنة.\n\nجاء القرار بعد اجتماع تنسيقي عبر الاتصال المرئي لمتابعة الاستعدادات في استاد جابر الأحمد الدولي.\n\nهل يناسبك الموعد الجديد لمتابعة المباريات؟\n\n#السوبر_السعودي #الكرة_السعودية #الكويت",
+    "status": "now",
+    "titel": "تقديم موعد انطلاق مباريات السوبر السعودي في الكويت",
+    "quelle_url": "https://www.saff.com.sa/news.php?id=4506"
+  },
+  {
+    "id": "20261205-1245-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261205-1245-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "تقديم موعد انطلاق مباريات السوبر السعودي في الكويت",
+    "quelle_url": "https://www.saff.com.sa/news.php?id=4506"
+  },
+  {
+    "id": "20261205-1245-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261205-1245-2.png",
+    "caption": "كرر مارينو بوسيتش، مدرب الأهلي، استياءه من الهتافات المطالبة برحيله.\n\nجاء ذلك بعد الفوز على الفيصلي بهدفين مقابل هدف في الجولة الرابعة عشرة.\n\nوقال إن الاستهجان يشعره بمرارة، وإنه طموح وسيقاتل ويتمنى دعم الجماهير.\n\nورفع الأهلي رصيده إلى ثلاثين نقطة وبقي في المركز الرابع.\n\nهل تؤثر هتافات الجماهير على أداء المدرب والفريق؟\n\n#الأهلي #بوسيتش #دوري_روشن",
+    "status": "now",
+    "titel": "بوسيتش: هتافات الجماهير تشعرني بمرارة",
+    "quelle_url": "https://arriyadiyah.com/906316"
+  },
+  {
+    "id": "20261205-1245-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261205-1245-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "بوسيتش: هتافات الجماهير تشعرني بمرارة",
+    "quelle_url": "https://arriyadiyah.com/906316"
   }
 ]
