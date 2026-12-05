@@ -10,4 +10,4 @@
 
 - Beitragsumfang pro Meldung (Nutzerwunsch, dauerhaft, ab 26.10.2026; Instagram-Feed entfällt dauerhaft seit 27.10.2026): je 1x Facebook-Feed (höchstens 3 Hashtags), Facebook-Reel (höchstens 3), Instagram-Reel (höchstens 5), Instagram-Story (Text im Video, Begleittext leer). Facebook-Story entfällt dauerhaft seit 13.11.2026.
 
-- Keine Reels mehr (Nutzerwunsch, dauerhaft ab 04.12.2026, geht dem Beitragsumfang oben vor): weder Facebook-Reel noch Instagram-Reel erstellen. Pro Meldung nur Facebook-Feed und Instagram-Story.
+- Keine Reels mehr (Nutzerwunsch, dauerhaft ab 04.12.2026, NUR für die Routine "SAUDI__Fußball FB+Insta"; geht dort dem Beitragsumfang oben vor): in dieser Routine weder Facebook-Reel noch Instagram-Reel erstellen. Pro Meldung nur Facebook-Feed und Instagram-Story. Die Routine "SAUDI__Reels" darf Reels erstellen, in die Queue legen und posten.

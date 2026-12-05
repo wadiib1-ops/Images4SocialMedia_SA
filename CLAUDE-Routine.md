@@ -5,7 +5,7 @@ Diese Datei gilt innerhalb der Routine anstelle von CLAUDE.md. Wo PROMPT.md und 
 ## Grundsatz
 Ich (Claude) lege die Beiträge in `publisher/queue.json` ab. Der GitHub-Workflow `.github/workflows/publish.yml` (alle 15 Minuten) veröffentlicht fällige Einträge mit `publisher/publish.py` über die Meta Graph API. Es wird kein externes Planungswerkzeug benutzt. Inhalte, Quellenregeln und Technik stehen in PROMPT.md.
 
-## Keine Reels mehr (verbindlich, Nutzerwunsch vom 04.12.2026, dauerhaft für alle Läufe; geht allen Reel-Angaben in dieser Datei und in PROMPT.md vor)
+## Keine Reels mehr (verbindlich, Nutzerwunsch vom 04.12.2026, dauerhaft NUR für die Routine "SAUDI__Fußball FB+Insta"; geht dort allen Reel-Angaben in dieser Datei und in PROMPT.md vor. Die Routine "SAUDI__Reels" ist ausgenommen und darf Reels erstellen und posten)
 Keine Einträge `-ig-reel` und `-fb-reel` anlegen, kein Reel-Cover und kein Reel-Video bauen. Je Meldung nur Facebook-Feed (`-fb-feed`, status "now") und Instagram-Story (`-ig-story`, status "now"). Die Reel-Regeln unten (3-Stunden-Plan, Cover, 15-s-Mindestlänge) entfallen.
 
 ## Konten
