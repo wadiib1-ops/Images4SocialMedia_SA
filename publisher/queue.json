@@ -19335,5 +19335,41 @@
     "quelle_url": "https://arriyadiyah.com/906316",
     "meta_id": "17920794423513362",
     "published_at": "2026-12-05T11:49:06.671563+00:00"
+  },
+  {
+    "id": "20261205-sammel-1245-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261205-sammel-1245-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261205-sammel-1245.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-05T13:15:08+00:00",
+    "titel": "السوبر السعودي في الكويت، وبوستيكوجلو يشيد بالنصر، وجدل طرد فيليكس، وبوسيتش يتحدث عن الهتافات",
+    "quelle_url": "https://www.saff.com.sa/news.php?id=4506",
+    "feed_ids": [
+      "20261205-1245-1-fb-feed",
+      "20261205-1100-1-fb-feed",
+      "20261205-1100-2-fb-feed",
+      "20261205-1245-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261205-sammel-1245-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261205-sammel-1245-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261205-sammel-1245.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-05T13:15:08+00:00",
+    "titel": "السوبر السعودي في الكويت، وبوستيكوجلو يشيد بالنصر، وجدل طرد فيليكس، وبوسيتش يتحدث عن الهتافات",
+    "quelle_url": "https://www.saff.com.sa/news.php?id=4506",
+    "feed_ids": [
+      "20261205-1245-1-fb-feed",
+      "20261205-1100-1-fb-feed",
+      "20261205-1100-2-fb-feed",
+      "20261205-1245-2-fb-feed"
+    ]
   }
 ]
