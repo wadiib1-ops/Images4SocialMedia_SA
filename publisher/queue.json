@@ -19538,9 +19538,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261205-1845-1.png",
     "caption": "الحزم يكتسح الرياض بستة أهداف مقابل هدفين\n\nسجل الكونغولي أفيميكو بولولو ثلاثية خلال أول ثلاثين دقيقة.\n\nجاء الفوز في ختام الجولة الرابعة عشرة من دوري روشن، وهي ثاني ثلاثية في تاريخ الحزم بدوري المحترفين، وأول مرة يسجل فيها الفريق ستة أهداف في مباراة واحدة بالمسابقة.\n\nواستعاد الحزم الفوز بعد سبع جولات متتالية دون انتصار، وتلقى الرياض هزيمته الثالثة توالياً.\n\nكيف ترون فرص الحزم في الابتعاد عن مناطق الخطر؟\n\n#دوري_روشن #الحزم #الرياض",
-    "status": "now",
+    "status": "published",
     "titel": "الحزم يكتسح الرياض بستة أهداف مقابل هدفين",
-    "quelle_url": "https://www.aljazeera.net/sport/2026/12/5/بولولو-لاعب-الحزم-يدخل-تاريخ-الدوري"
+    "quelle_url": "https://www.aljazeera.net/sport/2026/12/5/بولولو-لاعب-الحزم-يدخل-تاريخ-الدوري",
+    "meta_id": "122116799079541897",
+    "published_at": "2026-12-05T17:48:38.097761+00:00"
   },
   {
     "id": "20261205-1845-1-ig-story",
@@ -19548,9 +19550,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261205-1845-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الحزم يكتسح الرياض بستة أهداف مقابل هدفين",
-    "quelle_url": "https://www.aljazeera.net/sport/2026/12/5/بولولو-لاعب-الحزم-يدخل-تاريخ-الدوري"
+    "quelle_url": "https://www.aljazeera.net/sport/2026/12/5/بولولو-لاعب-الحزم-يدخل-تاريخ-الدوري",
+    "meta_id": "18439406701149491",
+    "published_at": "2026-12-05T17:48:38.097761+00:00"
   },
   {
     "id": "20261205-1845-2-fb-feed",
@@ -19558,9 +19562,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261205-1845-2.png",
     "caption": "بولبينة خارج حسابات الدرعية منذ التوقف الدولي\n\nغاب المهاجم الجزائري عادل بولبينة عن قائمتي الدرعية أمام الفيصلي والهلال، رغم جاهزيته وعدم إعلان النادي عن إصابته.\n\nوبحسب موقع جزائري، يعود استبعاده إلى توتر علاقته بالمدرب برونو لاجي، بعدما كان عنصراً أساسياً في التشكيلة قبل التوقف الدولي.\n\nوسجل اللاعب هدفين في تسع مباريات بالدوري دون أي تمريرة حاسمة.\n\nهل يعود بولبينة إلى تشكيلة الدرعية قريباً؟\n\n#دوري_روشن #الدرعية #بولبينة",
-    "status": "now",
+    "status": "published",
     "titel": "بولبينة خارج حسابات الدرعية منذ التوقف الدولي",
-    "quelle_url": "https://www.aljazeera.net/sport/2026/12/4/بولبينة-غياب-تشكيلة-الدرعية-سبب"
+    "quelle_url": "https://www.aljazeera.net/sport/2026/12/4/بولبينة-غياب-تشكيلة-الدرعية-سبب",
+    "meta_id": "122116799571541897",
+    "published_at": "2026-12-05T17:48:38.097761+00:00"
   },
   {
     "id": "20261205-1845-2-ig-story",
@@ -19568,8 +19574,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261205-1845-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بولبينة خارج حسابات الدرعية منذ التوقف الدولي",
-    "quelle_url": "https://www.aljazeera.net/sport/2026/12/4/بولبينة-غياب-تشكيلة-الدرعية-سبب"
+    "quelle_url": "https://www.aljazeera.net/sport/2026/12/4/بولبينة-غياب-تشكيلة-الدرعية-سبب",
+    "meta_id": "17914410201597306",
+    "published_at": "2026-12-05T17:48:38.097761+00:00"
   }
 ]
