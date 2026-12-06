@@ -20009,7 +20009,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261206-sammel-1700-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261206-sammel-1700.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-06T16:04:19Z",
     "titel": "النصر يستدعي النجار لرحلة الدوحة، وبلو فايف سدرة الأقرب لتملك الاتحاد، والمفرج ينفي علمه بمكان كأس خليجي 27",
     "quelle_url": "https://arriyadiyah.com/906438",
@@ -20019,7 +20019,9 @@
       "20261206-1700-1-fb-feed",
       "20261206-1445-1-fb-feed",
       "20261206-1245-1-fb-feed"
-    ]
+    ],
+    "meta_id": "4236759509793539",
+    "published_at": "2026-12-06T16:04:33.745216+00:00"
   },
   {
     "id": "20261206-sammel-1700-ig-reel",
@@ -20028,7 +20030,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261206-sammel-1700-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261206-sammel-1700.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-06T16:04:19Z",
     "titel": "النصر يستدعي النجار لرحلة الدوحة، وبلو فايف سدرة الأقرب لتملك الاتحاد، والمفرج ينفي علمه بمكان كأس خليجي 27",
     "quelle_url": "https://arriyadiyah.com/906438",
@@ -20038,6 +20040,8 @@
       "20261206-1700-1-fb-feed",
       "20261206-1445-1-fb-feed",
       "20261206-1245-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18206406883379071",
+    "published_at": "2026-12-06T16:04:33.745216+00:00"
   }
 ]
