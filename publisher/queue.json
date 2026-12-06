@@ -20098,9 +20098,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261206-2050-1.png",
     "caption": "شارك نجل قائد النصر في تدريبات الفريق الأول صباح الأحد للمرة الثانية.\n\nجاء ذلك بعد استدعائه من المدرب بوستيكوجلو.\n\nيبلغ اللاعب 16 عامًا ولا يحق له خوض المباريات الرسمية قبل توقيعه عقدًا احترافيًا.\n\nوتشير التقارير إلى بحث النادي توقيع عقد احترافي معه.\n\nهل يستحق كريستيانو جونيور فرصة مع الفريق الأول؟\n\n#النصر #كريستيانو_جونيور #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "كريستيانو جونيور يشارك في تدريبات النصر للمرة الثانية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508648"
+    "quelle_url": "https://www.sportksa.net/main/archives/508648",
+    "meta_id": "122117087007541897",
+    "published_at": "2026-12-06T19:51:08.502636+00:00"
   },
   {
     "id": "20261206-2050-1-ig-story",
@@ -20108,9 +20110,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261206-2050-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "كريستيانو جونيور يشارك في تدريبات النصر للمرة الثانية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508648"
+    "quelle_url": "https://www.sportksa.net/main/archives/508648",
+    "meta_id": "18404285551161994",
+    "published_at": "2026-12-06T19:51:08.502636+00:00"
   },
   {
     "id": "20261206-2050-2-fb-feed",
@@ -20118,9 +20122,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261206-2050-2.png",
     "caption": "أعلن المدرب إنزاجي غياب ثلاثة لاعبين عن الهلال أمام العين بسبب الإصابة.\n\nوالغائبون هم سايمون بوابري وكريسينسيو سامرفيل والحبشي.\n\nوأكد أن أولي واتكينز لا يعاني من إصابة وسيكون حاضرًا في المباراة.\n\nوسيحسم المدرب التشكيلة بعد المران الأخير.\n\nمن تتوقع أن يقود هجوم الهلال أمام العين؟\n\n#الهلال #دوري_أبطال_آسيا_للنخبة",
-    "status": "now",
+    "status": "published",
     "titel": "إنزاجي: ثلاثة غيابات تضرب الهلال قبل مواجهة العين",
-    "quelle_url": "https://www.sportksa.net/main/archives/508652"
+    "quelle_url": "https://www.sportksa.net/main/archives/508652",
+    "meta_id": "122117087169541897",
+    "published_at": "2026-12-06T19:51:08.502636+00:00"
   },
   {
     "id": "20261206-2050-2-ig-story",
@@ -20128,8 +20134,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261206-2050-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "إنزاجي: ثلاثة غيابات تضرب الهلال قبل مواجهة العين",
-    "quelle_url": "https://www.sportksa.net/main/archives/508652"
+    "quelle_url": "https://www.sportksa.net/main/archives/508652",
+    "meta_id": "18206152504379080",
+    "published_at": "2026-12-06T19:51:08.502636+00:00"
   }
 ]
