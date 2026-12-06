@@ -19936,9 +19936,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261206-1445-1.png",
     "caption": "يوفنتوس يراقب مهاجم القادسية ريتيجي\n\nتفيد تقارير إيطالية بأن يوفنتوس يضع ماتيو ريتيجي ضمن قائمة المرشحين لتعزيز هجومه، بتوصية من مدربه لوتشيانو سباليتي.\n\nويعرف ريتيجي أجواء الدوري الإيطالي بعد تألقه مع جنوى وأتالانتا.\n\nلكن المطالب المالية للقادسية قد تعقّد أي صفقة محتملة، إذ دفع النادي نحو 69 مليون يورو لضمه صيف 2025.\n\nهل يستطيع القادسية الاحتفاظ بمهاجمه في الفترة المقبلة؟\n\n#القادسية #دوري_روشن_السعودي #ريتيجي",
-    "status": "now",
+    "status": "published",
     "titel": "يوفنتوس يراقب مهاجم القادسية ريتيجي",
-    "quelle_url": "https://www.sportksa.net/main/archives/508638"
+    "quelle_url": "https://www.sportksa.net/main/archives/508638",
+    "meta_id": "122117008221541897",
+    "published_at": "2026-12-06T13:48:30.812476+00:00"
   },
   {
     "id": "20261206-1445-1-ig-story",
@@ -19946,9 +19948,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261206-1445-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "يوفنتوس يراقب مهاجم القادسية ريتيجي",
-    "quelle_url": "https://www.sportksa.net/main/archives/508638"
+    "quelle_url": "https://www.sportksa.net/main/archives/508638",
+    "meta_id": "18134460670847750",
+    "published_at": "2026-12-06T13:48:30.812476+00:00"
   },
   {
     "id": "20261206-1445-2-fb-feed",
@@ -19956,9 +19960,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261206-1445-2.png",
     "caption": "النصر يستدعي النجار ويضم الأجانب السبعة لرحلة الدوحة\n\nاستدعى مدرب النصر آنج بوستيكوجلو الحارس راغد النجار إلى رحلة الدوحة التي تغادر الإثنين استعداداً لمواجهة الغرافة في دوري أبطال آسيا للنخبة.\n\nوأنهى النجار مراحل العلاج بعد إصابته بالرباط الصليبي، وغاب 443 يوماً.\n\nوضمت القائمة الأجانب السبعة، ومنهم رونالدو وماني وجواو فيليكس، واستُبعد حيدر عبدالكريم وكومان وإنيجو مارتينيز بسبب الإصابة.\n\nويحتل النصر المركز الخامس في مجموعة الغرب برصيد تسع نقاط.\n\nهل تمنح عودة النجار النصر حلاً أفضل في حراسة المرمى؟\n\n#النصر #الغرافة #دوري_أبطال_آسيا_للنخبة",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يستدعي النجار ويضم الأجانب السبعة لرحلة الدوحة",
-    "quelle_url": "https://arriyadiyah.com/906438"
+    "quelle_url": "https://arriyadiyah.com/906438",
+    "meta_id": "122117008575541897",
+    "published_at": "2026-12-06T13:48:30.812476+00:00"
   },
   {
     "id": "20261206-1445-2-ig-story",
@@ -19966,8 +19972,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261206-1445-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يستدعي النجار ويضم الأجانب السبعة لرحلة الدوحة",
-    "quelle_url": "https://arriyadiyah.com/906438"
+    "quelle_url": "https://arriyadiyah.com/906438",
+    "meta_id": "18178120471492146",
+    "published_at": "2026-12-06T13:48:30.812476+00:00"
   }
 ]
