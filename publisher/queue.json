@@ -19798,9 +19798,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261206-1045-1.png",
     "caption": "كورينثيانز يفاوض الهلال على كايو سيزار\n\nبدأ نادي كورينثيانز البرازيلي مفاوضات رسمية مع الهلال لتفعيل بند الشراء في عقد جناحه كايو سيزار، الذي تنتهي إعارته نهاية ديسمبر الجاري.\n\nلكن مبلغ ستة ملايين يورو يمثل العقبة الأبرز، إذ لا يستطيع النادي البرازيلي توفيره حاليًا.\n\nوقد تنتقل المفاوضات إلى الإدارة الجديدة بعد انتهاء مهمة الإدارة الحالية نهاية الشهر.\n\nويرغب اللاعب في البقاء، ويتمسك به المدرب سيدورف بعدما سجل عشرة أهداف في مختلف البطولات.\n\nهل ينجح كورينثيانز في تأمين المبلغ وضم كايو نهائيًا؟\n\n#الهلال #كايو_سيزار #كورينثيانز",
-    "status": "now",
+    "status": "published",
     "titel": "كورينثيانز يفاوض الهلال على كايو سيزار",
-    "quelle_url": "https://arriyadiyah.com/906402"
+    "quelle_url": "https://arriyadiyah.com/906402",
+    "meta_id": "122116950357541897",
+    "published_at": "2026-12-06T09:48:49.455118+00:00"
   },
   {
     "id": "20261206-1045-1-ig-story",
@@ -19808,9 +19810,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261206-1045-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "كورينثيانز يفاوض الهلال على كايو سيزار",
-    "quelle_url": "https://arriyadiyah.com/906402"
+    "quelle_url": "https://arriyadiyah.com/906402",
+    "meta_id": "18121242968597281",
+    "published_at": "2026-12-06T09:48:49.455118+00:00"
   },
   {
     "id": "20261206-1045-2-fb-feed",
@@ -19818,9 +19822,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261206-1045-2.png",
     "caption": "جلسة علاجية تحدد سفر الناصر مع النصر إلى الدوحة\n\nكان من المقرر أن يخضع سعد الناصر، لاعب النصر، لجلسة علاجية مساء السبت لتحديد سفره مع البعثة إلى الدوحة، بعد شكواه من إصابة في مفصل القدم.\n\nوتغادر بعثة النصر إلى العاصمة القطرية يوم الإثنين على متن طائرة خاصة لمواجهة الغرافة في الجولة السادسة من دوري أبطال آسيا للنخبة.\n\nوتقام المباراة على ملعب ثاني بن جاسم يوم الثلاثاء، ويغيب كينجسلي كومان وإينيجو مارتينيز عن الرحلة لاستكمال برنامجهما العلاجي.\n\nويحتل النصر المركز الخامس في البطولة برصيد تسع نقاط.\n\nهل يكون الناصر جاهزًا لمواجهة الغرافة؟\n\n#النصر #دوري_أبطال_آسيا_للنخبة #سعد_الناصر",
-    "status": "now",
+    "status": "published",
     "titel": "جلسة علاجية تحدد سفر الناصر مع النصر إلى الدوحة",
-    "quelle_url": "https://arriyadiyah.com/906372"
+    "quelle_url": "https://arriyadiyah.com/906372",
+    "meta_id": "122116950651541897",
+    "published_at": "2026-12-06T09:48:49.455118+00:00"
   },
   {
     "id": "20261206-1045-2-ig-story",
@@ -19828,8 +19834,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261206-1045-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "جلسة علاجية تحدد سفر الناصر مع النصر إلى الدوحة",
-    "quelle_url": "https://arriyadiyah.com/906372"
+    "quelle_url": "https://arriyadiyah.com/906372",
+    "meta_id": "18118013309613155",
+    "published_at": "2026-12-06T09:48:49.455118+00:00"
   }
 ]
