@@ -20001,5 +20001,43 @@
     "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%87%D8%AF-%D8%A7%D9%84%D9%85%D9%81%D8%B1%D8%AC-%D8%A7%D9%84%D8%B1%D8%B2%D9%8A%D8%B2%D8%A7%D8%A1-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%AE%D9%84%D9%8A%D8%AC%D9%8A-27/blt1c656bda557390f2",
     "meta_id": "17889830382503559",
     "published_at": "2026-12-06T15:47:25.054695+00:00"
+  },
+  {
+    "id": "20261206-sammel-1700-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261206-sammel-1700-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261206-sammel-1700.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-06T16:04:19Z",
+    "titel": "النصر يستدعي النجار لرحلة الدوحة، وبلو فايف سدرة الأقرب لتملك الاتحاد، والمفرج ينفي علمه بمكان كأس خليجي 27",
+    "quelle_url": "https://arriyadiyah.com/906438",
+    "feed_ids": [
+      "20261206-1445-2-fb-feed",
+      "20261206-1245-2-fb-feed",
+      "20261206-1700-1-fb-feed",
+      "20261206-1445-1-fb-feed",
+      "20261206-1245-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261206-sammel-1700-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261206-sammel-1700-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261206-sammel-1700.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-06T16:04:19Z",
+    "titel": "النصر يستدعي النجار لرحلة الدوحة، وبلو فايف سدرة الأقرب لتملك الاتحاد، والمفرج ينفي علمه بمكان كأس خليجي 27",
+    "quelle_url": "https://arriyadiyah.com/906438",
+    "feed_ids": [
+      "20261206-1445-2-fb-feed",
+      "20261206-1245-2-fb-feed",
+      "20261206-1700-1-fb-feed",
+      "20261206-1445-1-fb-feed",
+      "20261206-1245-1-fb-feed"
+    ]
   }
 ]
