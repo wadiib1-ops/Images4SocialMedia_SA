@@ -20187,5 +20187,45 @@
     "quelle_url": "https://arriyadiyah.com/906467",
     "meta_id": "17916250563488023",
     "published_at": "2026-12-06T21:49:03.055349+00:00"
+  },
+  {
+    "id": "20261206-sammel-2300-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261206-sammel-2300-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261206-sammel-2300.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-06T22:04:03Z",
+    "titel": "غيابات تضرب الهلال قبل العين، وكريستيانو جونيور في تدريبات النصر، وفيسينج يتحدى الوصل",
+    "quelle_url": "https://www.sportksa.net/main/archives/508652",
+    "feed_ids": [
+      "20261206-2050-2-fb-feed",
+      "20261206-2050-1-fb-feed",
+      "20261206-2300-2-fb-feed",
+      "20261206-2300-1-fb-feed",
+      "20261206-1845-1-fb-feed",
+      "20261206-1845-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261206-sammel-2300-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261206-sammel-2300-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261206-sammel-2300.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-06T22:04:03Z",
+    "titel": "غيابات تضرب الهلال قبل العين، وكريستيانو جونيور في تدريبات النصر، وفيسينج يتحدى الوصل",
+    "quelle_url": "https://www.sportksa.net/main/archives/508652",
+    "feed_ids": [
+      "20261206-2050-2-fb-feed",
+      "20261206-2050-1-fb-feed",
+      "20261206-2300-2-fb-feed",
+      "20261206-2300-1-fb-feed",
+      "20261206-1845-1-fb-feed",
+      "20261206-1845-2-fb-feed"
+    ]
   }
 ]
