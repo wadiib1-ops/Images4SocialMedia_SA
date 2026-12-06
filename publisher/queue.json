@@ -19888,9 +19888,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261206-1245-1.png",
     "caption": "الحميدي يشرف على المسابقات بعد رحيل فلوريس\n\nودّع البرازيلي مانويل فلوريس رابطة دوري المحترفين السعودي يوم السبت بعد انتهاء عقده، وتولى محمد الكحل مهام إدارة المسابقات.\n\nوقضى فلوريس أكثر من عامين في الرابطة منذ صيف عام 2024، بعد عمله مديراً للمسابقات في الاتحاد البرازيلي لكرة القدم.\n\nوتتبع إدارة المسابقات قطاع العمليات برئاسة عبد العزيز الحميدي ضمن الهيكلة الإدارية الجديدة للرابطة.\n\nهل تنعكس هذه التغييرات على تنظيم المسابقات؟\n\n#دوري_روشن_السعودي #رابطة_الدوري_السعودي",
-    "status": "now",
+    "status": "published",
     "titel": "الحميدي يشرف على المسابقات بعد رحيل فلوريس",
-    "quelle_url": "https://arriyadiyah.com/906406"
+    "quelle_url": "https://arriyadiyah.com/906406",
+    "meta_id": "122116976271541897",
+    "published_at": "2026-12-06T11:48:20.681375+00:00"
   },
   {
     "id": "20261206-1245-1-ig-story",
@@ -19898,9 +19900,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261206-1245-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الحميدي يشرف على المسابقات بعد رحيل فلوريس",
-    "quelle_url": "https://arriyadiyah.com/906406"
+    "quelle_url": "https://arriyadiyah.com/906406",
+    "meta_id": "18142192705710709",
+    "published_at": "2026-12-06T11:48:20.681375+00:00"
   },
   {
     "id": "20261206-1245-2-fb-feed",
@@ -19908,9 +19912,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261206-1245-2.png",
     "caption": "بلو فايف سدرة الأقرب لتملك الاتحاد\n\nقطع تحالف بلو فايف سدرة شوطاً كبيراً نحو الاستحواذ على نادي الاتحاد، الذي تعود ملكيته إلى صندوق الاستثمارات العامة.\n\nويمثل التحالف عائلة بن محفوظ، وبات الأقرب إلى الاستحواذ بأعلى عرض مالي بحسب مصادر.\n\nويستوفي ملفه متطلبات التأهيل من حيث الملاءة المالية ومصادر التمويل والرؤية لتطوير النادي.\n\nوكانت ثلاثة تحالفات قد أبدت اهتمامها بالاستحواذ على النادي مطلع نوفمبر.\n\nهل يكون هذا التحالف المالك الجديد للاتحاد؟\n\n#الاتحاد #دوري_روشن_السعودي",
-    "status": "now",
+    "status": "published",
     "titel": "بلو فايف سدرة الأقرب لتملك الاتحاد",
-    "quelle_url": "https://arriyadiyah.com/906361"
+    "quelle_url": "https://arriyadiyah.com/906361",
+    "meta_id": "122116976475541897",
+    "published_at": "2026-12-06T11:48:20.681375+00:00"
   },
   {
     "id": "20261206-1245-2-ig-story",
@@ -19918,8 +19924,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261206-1245-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بلو فايف سدرة الأقرب لتملك الاتحاد",
-    "quelle_url": "https://arriyadiyah.com/906361"
+    "quelle_url": "https://arriyadiyah.com/906361",
+    "meta_id": "18060416486807539",
+    "published_at": "2026-12-06T11:48:20.681375+00:00"
   }
 ]
