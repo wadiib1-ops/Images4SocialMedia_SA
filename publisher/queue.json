@@ -19847,7 +19847,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261206-sammel-1100-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261206-sammel-1100.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-06T10:04:49Z",
     "titel": "رونالدو ونجله في نزالات يو إف سي بالرياض، وكورينثيانز يفاوض الهلال على كايو سيزار، والناصر ينتظر جلسة علاجية",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B1%D9%81%D9%82%D8%A9-%D9%86%D8%AC%D9%84%D9%87--%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%A7%D9%95%D9%86%D8%AC%D8%A7%D8%B2-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D9%8A%D9%88-%D8%A7%D9%95%D9%81-%D8%B3%D9%8A/blt9523190a1ad0e0f5",
@@ -19857,7 +19857,9 @@
       "20261206-1045-2-fb-feed",
       "20261206-0650-2-fb-feed",
       "20261206-0650-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1662427052292279",
+    "published_at": "2026-12-06T10:05:00.926097+00:00"
   },
   {
     "id": "20261206-sammel-1100-ig-reel",
@@ -19866,7 +19868,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261206-sammel-1100-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261206-sammel-1100.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-06T10:04:49Z",
     "titel": "رونالدو ونجله في نزالات يو إف سي بالرياض، وكورينثيانز يفاوض الهلال على كايو سيزار، والناصر ينتظر جلسة علاجية",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B1%D9%81%D9%82%D8%A9-%D9%86%D8%AC%D9%84%D9%87--%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%A7%D9%95%D9%86%D8%AC%D8%A7%D8%B2-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D9%8A%D9%88-%D8%A7%D9%95%D9%81-%D8%B3%D9%8A/blt9523190a1ad0e0f5",
@@ -19876,6 +19878,8 @@
       "20261206-1045-2-fb-feed",
       "20261206-0650-2-fb-feed",
       "20261206-0650-1-fb-feed"
-    ]
+    ],
+    "meta_id": "17993983053108883",
+    "published_at": "2026-12-06T10:05:00.926097+00:00"
   }
 ]
