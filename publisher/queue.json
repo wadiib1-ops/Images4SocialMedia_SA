@@ -20311,7 +20311,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261207-sammel-1059-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261207-sammel-1059.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T10:03:33Z",
     "titel": "الدوسري على أعتاب صدارة هدافي الهلال والعين، ونيوم يلاحق كانتي، وجستنيه يعتذر لحكم النصر",
     "quelle_url": "https://ajel.sa/sports/yckbuenst",
@@ -20319,7 +20319,9 @@
       "20261207-0850-2-fb-feed",
       "20261207-0850-1-fb-feed",
       "20261207-1100-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1088001417583454",
+    "published_at": "2026-12-07T10:03:56.643554+00:00"
   },
   {
     "id": "20261207-sammel-1059-ig-reel",
@@ -20328,7 +20330,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261207-sammel-1059-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261207-sammel-1059.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T10:03:33Z",
     "titel": "الدوسري على أعتاب صدارة هدافي الهلال والعين، ونيوم يلاحق كانتي، وجستنيه يعتذر لحكم النصر",
     "quelle_url": "https://ajel.sa/sports/yckbuenst",
@@ -20336,6 +20338,8 @@
       "20261207-0850-2-fb-feed",
       "20261207-0850-1-fb-feed",
       "20261207-1100-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18113762192257884",
+    "published_at": "2026-12-07T10:03:56.643554+00:00"
   }
 ]
