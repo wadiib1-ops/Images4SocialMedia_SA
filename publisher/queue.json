@@ -20238,9 +20238,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261207-0850-1.png",
     "caption": "نيوم يضع كانتي ضمن خياراته الشتوية\n\nتدرس إدارة النادي عرضًا بقيمة خمسة عشر مليون يورو سنويًا للاعب.\n\nويبلغ لاعب وسط فنربخشة الفرنسي خمسة وثلاثين عامًا، وسبق له اللعب في الدوري السعودي مع الاتحاد.\n\nلكن فنربخشة متمسك بخدماته ولا مؤشر على موافقته على رحيله في يناير.\n\nهل ينجح نيوم في إقناع كانتي بالعودة إلى دوري روشن؟\n\n#نيوم #كانتي #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "نيوم يضع كانتي ضمن خياراته الشتوية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508643"
+    "quelle_url": "https://www.sportksa.net/main/archives/508643",
+    "meta_id": "122117195961541897",
+    "published_at": "2026-12-07T07:48:46.010511+00:00"
   },
   {
     "id": "20261207-0850-1-ig-story",
@@ -20248,9 +20250,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261207-0850-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "نيوم يضع كانتي ضمن خياراته الشتوية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508643"
+    "quelle_url": "https://www.sportksa.net/main/archives/508643",
+    "meta_id": "17958950190036049",
+    "published_at": "2026-12-07T07:48:46.010511+00:00"
   },
   {
     "id": "20261207-0850-2-fb-feed",
@@ -20258,9 +20262,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261207-0850-2.png",
     "caption": "الدوسري يقترب من صدارة هدافي مواجهات الهلال والعين\n\nينتظر سالم الدوسري فرصة الانفراد بصدارة هدافي المواجهات المباشرة بين الفريقين.\n\nويملك مهاجم الهلال ستة أهداف، ويتساوى مع سفيان رحيمي لاعب العين.\n\nوإذا سجل أمام العين اليوم في دوري أبطال آسيا للنخبة، فسيصل إلى سبعة أهداف. وأعلن الجهاز الفني للعين غياب رحيمي عن المباراة.\n\nهل يحقق الدوسري الرقم المنفرد أمام العين؟\n\n#الهلال #الدوسري #دوري_أبطال_آسيا_للنخبة",
-    "status": "now",
+    "status": "published",
     "titel": "الدوسري يقترب من صدارة هدافي مواجهات الهلال والعين",
-    "quelle_url": "https://ajel.sa/sports/yckbuenst"
+    "quelle_url": "https://ajel.sa/sports/yckbuenst",
+    "meta_id": "122117196075541897",
+    "published_at": "2026-12-07T07:48:46.010511+00:00"
   },
   {
     "id": "20261207-0850-2-ig-story",
@@ -20268,8 +20274,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261207-0850-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الدوسري يقترب من صدارة هدافي مواجهات الهلال والعين",
-    "quelle_url": "https://ajel.sa/sports/yckbuenst"
+    "quelle_url": "https://ajel.sa/sports/yckbuenst",
+    "meta_id": "18172461934472228",
+    "published_at": "2026-12-07T07:48:46.010511+00:00"
   }
 ]
