@@ -20588,9 +20588,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261207-1900-1.png",
     "caption": "الخلود ينتزع التعادل أمام أبها في الدقيقة السابعة والثمانين\n\nانتهت مباراة أبها والخلود، المؤجلة من الجولة العاشرة في دوري روشن السعودي، بالتعادل بهدف لكل فريق على ملعب مدينة الأمير سلطان بن عبدالعزيز الرياضية.\n\nسجل ميتشي باتشوايي هدف أبها في الدقيقة السبعين، وأدرك جوليان دومينغيش التعادل للخلود في الدقيقة السابعة والثمانين.\n\nورفع الخلود رصيده إلى تسع عشرة نقطة في المركز التاسع، فيما بلغ أبها أربع نقاط في المركز الثامن عشر.\n\nهل ترى أن نقطة التعادل كافية للخلود في سباق المراكز المتقدمة؟\n\n#دوري_روشن #الخلود #أبها",
-    "status": "now",
+    "status": "published",
     "titel": "الخلود ينتزع التعادل أمام أبها في الدقيقة السابعة والثمانين",
-    "quelle_url": "https://ajel.sa/sports/oac0qd84s"
+    "quelle_url": "https://ajel.sa/sports/oac0qd84s",
+    "meta_id": "122117333655541897",
+    "published_at": "2026-12-07T17:46:57.701241+00:00"
   },
   {
     "id": "20261207-1900-1-ig-story",
@@ -20598,8 +20600,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261207-1900-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الخلود ينتزع التعادل أمام أبها في الدقيقة السابعة والثمانين",
-    "quelle_url": "https://ajel.sa/sports/oac0qd84s"
+    "quelle_url": "https://ajel.sa/sports/oac0qd84s",
+    "meta_id": "18127643803943605",
+    "published_at": "2026-12-07T17:46:57.701241+00:00"
   }
 ]
