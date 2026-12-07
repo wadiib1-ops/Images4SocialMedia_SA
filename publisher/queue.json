@@ -20537,5 +20537,45 @@
     "quelle_url": "https://arriyadiyah.com/906492",
     "meta_id": "18120953609008402",
     "published_at": "2026-12-07T15:49:50.916060+00:00"
+  },
+  {
+    "id": "20261207-sammel-1600-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261207-sammel-1600-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261207-sammel-1600.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-07T16:04:04Z",
+    "titel": "النصر في الدوحة لحسم التأهل وبوسيتش يريد البطاقة أولًا وعرض روسي للنصيري",
+    "quelle_url": "https://www.sportksa.net/main/archives/508659",
+    "feed_ids": [
+      "20261207-1445-2-fb-feed",
+      "20261207-1445-1-fb-feed",
+      "20261207-1245-1-fb-feed",
+      "20261207-1700-2-fb-feed",
+      "20261207-1700-1-fb-feed",
+      "20261207-1245-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261207-sammel-1600-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261207-sammel-1600-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261207-sammel-1600.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-07T16:04:04Z",
+    "titel": "النصر في الدوحة لحسم التأهل وبوسيتش يريد البطاقة أولًا وعرض روسي للنصيري",
+    "quelle_url": "https://www.sportksa.net/main/archives/508659",
+    "feed_ids": [
+      "20261207-1445-2-fb-feed",
+      "20261207-1445-1-fb-feed",
+      "20261207-1245-1-fb-feed",
+      "20261207-1700-2-fb-feed",
+      "20261207-1700-1-fb-feed",
+      "20261207-1245-2-fb-feed"
+    ]
   }
 ]
