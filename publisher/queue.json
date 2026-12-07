@@ -20437,5 +20437,45 @@
     "publish_at": "2026-12-07T16:20:00+01:00",
     "titel": "التعاون يحقق أول فوز له في الدوري على أبها",
     "quelle_url": "https://ajel.sa/sports/vli582145"
+  },
+  {
+    "id": "20261207-1445-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261207-1445-1.png",
+    "caption": "بوسيتش: هدفنا حسم التأهل أولًا\n\nأكد مدرب الأهلي مارينو بوسيتش جاهزية فريقه لمواجهة شباب الأهلي الإماراتي.\n\nويستضيف الأهلي منافسه الاثنين في جدة ضمن الجولة السادسة من مرحلة الدوري في دوري أبطال آسيا للنخبة.\n\nوشدد المدرب على أن ضمان التأهل إلى الدور المقبل هو الأولوية، وأبدى ثقته بقدرات الأرميني إدوارد سبيرتسيان.\n\nويدخل الأهلي اللقاء بعد خسارته أمام الشمال القطري، ورصيده ثماني نقاط.\n\nهل يعوض الأهلي خسارته الأخيرة ويقترب من الأدوار الإقصائية؟\n\n#دوري_أبطال_آسيا #الأهلي",
+    "status": "now",
+    "titel": "بوسيتش: هدفنا حسم التأهل أولًا قبل مواجهة شباب الأهلي",
+    "quelle_url": "https://www.sportksa.net/main/archives/508663"
+  },
+  {
+    "id": "20261207-1445-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261207-1445-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "بوسيتش: هدفنا حسم التأهل أولًا قبل مواجهة شباب الأهلي",
+    "quelle_url": "https://www.sportksa.net/main/archives/508663"
+  },
+  {
+    "id": "20261207-1445-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261207-1445-2.png",
+    "caption": "النصر يصل الدوحة ويقترب من حسم التأهل\n\nوصلت بعثة النصر إلى الدوحة استعدادًا لمواجهة الغرافة مساء الثلاثاء على ستاد ثاني بن جاسم.\n\nويملك النصر تسع نقاط من أربع مباريات بعد ثلاثة انتصارات متتالية، بينما يقبع الغرافة في القاع دون أي نقطة بعد خمس هزائم متتالية.\n\nوقد يضمن الفوز، مع نقاط مباراة الوصل المؤجلة، حجز مقعد في الدور التالي مبكرًا.\n\nهل يحسم النصر بطاقة التأهل أمام الغرافة؟\n\n#النصر #دوري_أبطال_آسيا",
+    "status": "now",
+    "titel": "النصر يصل الدوحة ويقترب من حسم التأهل أمام الغرافة",
+    "quelle_url": "https://www.sportksa.net/main/archives/508659"
+  },
+  {
+    "id": "20261207-1445-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261207-1445-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "النصر يصل الدوحة ويقترب من حسم التأهل أمام الغرافة",
+    "quelle_url": "https://www.sportksa.net/main/archives/508659"
   }
 ]
