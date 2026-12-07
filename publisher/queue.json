@@ -20303,5 +20303,39 @@
     "quelle_url": "https://www.goal.com/ar-sa/أخبار/عدنان-جستنيه-النصر-القادسية-تصريح-الحكم-صديق-كريستيانو-رونالدو-دوري-روشن-السعودي/blt03ed4769321fc9c9",
     "meta_id": "17959785465033316",
     "published_at": "2026-12-07T09:50:46.044192+00:00"
+  },
+  {
+    "id": "20261207-sammel-1059-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261207-sammel-1059-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261207-sammel-1059.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-07T10:03:33Z",
+    "titel": "الدوسري على أعتاب صدارة هدافي الهلال والعين، ونيوم يلاحق كانتي، وجستنيه يعتذر لحكم النصر",
+    "quelle_url": "https://ajel.sa/sports/yckbuenst",
+    "feed_ids": [
+      "20261207-0850-2-fb-feed",
+      "20261207-0850-1-fb-feed",
+      "20261207-1100-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261207-sammel-1059-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261207-sammel-1059-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261207-sammel-1059.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-07T10:03:33Z",
+    "titel": "الدوسري على أعتاب صدارة هدافي الهلال والعين، ونيوم يلاحق كانتي، وجستنيه يعتذر لحكم النصر",
+    "quelle_url": "https://ajel.sa/sports/yckbuenst",
+    "feed_ids": [
+      "20261207-0850-2-fb-feed",
+      "20261207-0850-1-fb-feed",
+      "20261207-1100-1-fb-feed"
+    ]
   }
 ]
