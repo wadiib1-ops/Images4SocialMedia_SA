@@ -20485,5 +20485,45 @@
     "quelle_url": "https://www.sportksa.net/main/archives/508659",
     "meta_id": "17995179182863152",
     "published_at": "2026-12-07T13:48:49.170635+00:00"
+  },
+  {
+    "id": "20261207-1700-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261207-1700-1.png",
+    "caption": "الخليج يستعيد الصقور والرشيدي\n\nعاد الظهير فواز الصقور والجناح فهد الرشيدي إلى التدريبات الجماعية للخليج بعد تماثلهما للشفاء من إصابتيهما الأخيرتين.\n\nويستعد الفريق لمواجهة الفيصلي الخميس في المجمعة ضمن الجولة الخامسة عشرة من دوري روشن، وجاء استئناف التدريبات بعد يوم راحة إثر التعادل مع الاتحاد.\n\nويحتل الخليج المركز العاشر برصيد ست عشرة نقطة، فيما يأتي الفيصلي في المركز الخامس عشر.\n\nهل تمنح عودة الصقور والرشيدي الخليج أفضلية أمام الفيصلي؟\n\n#دوري_روشن #الخليج #الفيصلي",
+    "status": "now",
+    "titel": "الخليج يستعيد الصقور والرشيدي قبل مواجهة الفيصلي",
+    "quelle_url": "https://arriyadiyah.com/906477"
+  },
+  {
+    "id": "20261207-1700-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261207-1700-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الخليج يستعيد الصقور والرشيدي قبل مواجهة الفيصلي",
+    "quelle_url": "https://arriyadiyah.com/906477"
+  },
+  {
+    "id": "20261207-1700-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261207-1700-2.png",
+    "caption": "الأخدود يهزم جدة بهدفين ويواصل صحوته\n\nتغلب الأخدود على مضيفه جدة بهدفين دون رد ضمن الجولة الرابعة عشرة من دوري الدرجة الأولى.\n\nسجل الغيني البيساوي زينيو جانو الهدفين في الدقيقتين الخامسة والأربعين والتسعين، وهذا الفوز الثاني تواليًا للأخدود بقيادة مدربه السعودي صالح المحمدي.\n\nورفع الأخدود رصيده إلى أربع عشرة نقطة، وبقي جدة عند إحدى عشرة نقطة.\n\nهل يواصل الأخدود انتصاراته مع المحمدي أمام الجيل؟\n\n#دوري_الدرجة_الأولى #الأخدود #جدة",
+    "status": "now",
+    "titel": "الأخدود يهزم جدة بهدفين ويواصل صحوته",
+    "quelle_url": "https://arriyadiyah.com/906492"
+  },
+  {
+    "id": "20261207-1700-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261207-1700-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الأخدود يهزم جدة بهدفين ويواصل صحوته",
+    "quelle_url": "https://arriyadiyah.com/906492"
   }
 ]
