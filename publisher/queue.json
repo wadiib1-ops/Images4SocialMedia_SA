@@ -20545,7 +20545,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261207-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261207-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T16:04:04Z",
     "titel": "النصر في الدوحة لحسم التأهل وبوسيتش يريد البطاقة أولًا وعرض روسي للنصيري",
     "quelle_url": "https://www.sportksa.net/main/archives/508659",
@@ -20556,7 +20556,9 @@
       "20261207-1700-2-fb-feed",
       "20261207-1700-1-fb-feed",
       "20261207-1245-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2286014965278614",
+    "published_at": "2026-12-07T16:04:27.700543+00:00"
   },
   {
     "id": "20261207-sammel-1600-ig-reel",
@@ -20565,7 +20567,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261207-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261207-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T16:04:04Z",
     "titel": "النصر في الدوحة لحسم التأهل وبوسيتش يريد البطاقة أولًا وعرض روسي للنصيري",
     "quelle_url": "https://www.sportksa.net/main/archives/508659",
@@ -20576,6 +20578,8 @@
       "20261207-1700-2-fb-feed",
       "20261207-1700-1-fb-feed",
       "20261207-1245-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17892808083477668",
+    "published_at": "2026-12-07T16:04:27.700543+00:00"
   }
 ]
