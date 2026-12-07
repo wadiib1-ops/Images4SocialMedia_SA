@@ -20709,7 +20709,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261207-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261207-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T22:03:54Z",
     "titel": "الهلال يحسم العين بهدف واتكينز والقادسية يتصدر الغرب وسقوط الاتحاد أمام الوصل",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%84%D8%AF%D8%BA%D8%A9-%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%AA%D9%81%D9%83-%D8%B4%D9%81%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D9%88%D8%AA%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%81%D9%88%D8%B2%D9%8B%D8%A7-%D9%82%D8%A7%D8%AA%D9%84%D9%8B%D8%A7-%D9%81%D9%8A-%D8%A7%D9%93%D8%B3%D9%8A%D8%A7/bltc248a9ae692e481d",
@@ -20719,7 +20719,9 @@
       "20261207-2042-2-fb-feed",
       "20261207-1900-1-fb-feed",
       "20261207-2300-2-fb-feed"
-    ]
+    ],
+    "meta_id": "29966420619715015",
+    "published_at": "2026-12-07T22:04:08.008985+00:00"
   },
   {
     "id": "20261207-sammel-2200-ig-reel",
@@ -20728,7 +20730,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261207-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261207-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T22:03:54Z",
     "titel": "الهلال يحسم العين بهدف واتكينز والقادسية يتصدر الغرب وسقوط الاتحاد أمام الوصل",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%84%D8%AF%D8%BA%D8%A9-%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%AA%D9%81%D9%83-%D8%B4%D9%81%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D9%88%D8%AA%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%81%D9%88%D8%B2%D9%8B%D8%A7-%D9%82%D8%A7%D8%AA%D9%84%D9%8B%D8%A7-%D9%81%D9%8A-%D8%A7%D9%93%D8%B3%D9%8A%D8%A7/bltc248a9ae692e481d",
@@ -20738,6 +20740,8 @@
       "20261207-2042-2-fb-feed",
       "20261207-1900-1-fb-feed",
       "20261207-2300-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17959494753314718",
+    "published_at": "2026-12-07T22:04:08.008985+00:00"
   }
 ]
