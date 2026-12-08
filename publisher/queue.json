@@ -20986,9 +20986,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261208-1450-1.png",
     "caption": "الاتحاد يحسم موقف الموسى قبل الديربي\n\nيحدد الجهاز الفني للاتحاد يوم الأربعاء إمكانية مشاركة سعد الموسى في مواجهة الأهلي المقبلة، ضمن الجولة الخامسة عشرة من دوري روشن.\n\nولم يسافر اللاعب مع البعثة إلى الإمارات لمواجهة الوصل، ويواصل برنامجه التأهيلي أملًا في اللحاق بقمة جدة.\n\nهل تتوقع أن يلحق الموسى بالديربي؟\n\n#الاتحاد #سعد_الموسى #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الاتحاد يحسم موقف الموسى قبل الديربي",
-    "quelle_url": "https://arriyadiyah.com/906542"
+    "quelle_url": "https://arriyadiyah.com/906542",
+    "meta_id": "122117556207541897",
+    "published_at": "2026-12-08T13:49:28.224997+00:00"
   },
   {
     "id": "20261208-1450-1-ig-story",
@@ -20996,9 +20998,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261208-1450-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الاتحاد يحسم موقف الموسى قبل الديربي",
-    "quelle_url": "https://arriyadiyah.com/906542"
+    "quelle_url": "https://arriyadiyah.com/906542",
+    "meta_id": "18010366935034699",
+    "published_at": "2026-12-08T13:49:28.224997+00:00"
   },
   {
     "id": "20261208-1450-2-fb-feed",
@@ -21006,9 +21010,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261208-1450-2.png",
     "caption": "الأهلي يقترب من ضم لورانس ستيوارت\n\nيقترب المدير الرياضي السابق لتشيلسي لورانس ستيوارت من الانضمام إلى الأهلي، بعد مفاوضات متقدمة مع النادي.\n\nومن المتوقع إعلان الاتفاق خلال الأيام القليلة المقبلة إذا لم تظهر عقبات في اللحظة الأخيرة.\n\nوكان اسمه مرتبطًا أيضًا بمنصب شاغر في مانشستر يونايتد.\n\nكيف ترى انضمام ستيوارت إلى الأهلي؟\n\n#الأهلي #دوري_روشن #ستيوارت",
-    "status": "now",
+    "status": "published",
     "titel": "الأهلي يقترب من ضم لورانس ستيوارت",
-    "quelle_url": "https://www.kooora.com/blt645200c5176d3bdc"
+    "quelle_url": "https://www.kooora.com/blt645200c5176d3bdc",
+    "meta_id": "122117556543541897",
+    "published_at": "2026-12-08T13:49:28.224997+00:00"
   },
   {
     "id": "20261208-1450-2-ig-story",
@@ -21016,8 +21022,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261208-1450-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الأهلي يقترب من ضم لورانس ستيوارت",
-    "quelle_url": "https://www.kooora.com/blt645200c5176d3bdc"
+    "quelle_url": "https://www.kooora.com/blt645200c5176d3bdc",
+    "meta_id": "18150343192569517",
+    "published_at": "2026-12-08T13:49:28.224997+00:00"
   }
 ]
