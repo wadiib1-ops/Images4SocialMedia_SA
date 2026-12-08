@@ -20846,9 +20846,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261208-1045-1.png",
     "caption": "باباس: مواجهة كاظمة صعبة والفوز هدف الاتفاق\n\nأكد الأسترالي آرثر باباس، مدرب الاتفاق، أن لقاء كاظمة الكويتي لن يكون سهلًا.\n\nوذلك قبل مواجهة الثلاثاء في الجولة الخامسة من دوري أبطال الخليج.\n\nوأوضح أن كاظمة قدم مستويات مميزة في مشاركته الأخيرة.\n\nوأنه يفضل دائمًا الدفع بأحد عشر لاعبًا يملكون الرغبة الحقيقية في الفوز.\n\nهل ينجح الاتفاق في تحقيق نتيجة إيجابية خارج ملعبه؟\n\n#الاتفاق #دوري_أبطال_الخليج #كاظمة",
-    "status": "now",
+    "status": "published",
     "titel": "باباس: مواجهة كاظمة صعبة والفوز هدف الاتفاق",
-    "quelle_url": "https://www.sportksa.net/main/archives/508668"
+    "quelle_url": "https://www.sportksa.net/main/archives/508668",
+    "meta_id": "122117497611541897",
+    "published_at": "2026-12-08T09:48:53.602513+00:00"
   },
   {
     "id": "20261208-1045-1-ig-story",
@@ -20856,9 +20858,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261208-1045-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "باباس: مواجهة كاظمة صعبة والفوز هدف الاتفاق",
-    "quelle_url": "https://www.sportksa.net/main/archives/508668"
+    "quelle_url": "https://www.sportksa.net/main/archives/508668",
+    "meta_id": "17995780826862061",
+    "published_at": "2026-12-08T09:48:53.602513+00:00"
   },
   {
     "id": "20261208-1045-2-fb-feed",
@@ -20866,9 +20870,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261208-1045-2.png",
     "caption": "محمد نور: الاتحاد فريق مفكك وقد يخسر بنتيجة ثقيلة\n\nوصف محمد نور، نجم الاتحاد السابق، أداء لاعبي فريقه بأنه مفكك،\n\nوقال إنهم فقدوا الروح والتركيز.\n\nجاءت تصريحاته في برنامج نادينا على قناة إم بي سي واحد،\n\nبعد خسارة الاتحاد أمام الوصل الإماراتي بأربعة أهداف مقابل هدفين.\n\nهل يستعيد الاتحاد توازنه في مبارياته المقبلة؟\n\n#الاتحاد #محمد_نور #دوري_أبطال_آسيا_للنخبة",
-    "status": "now",
+    "status": "published",
     "titel": "محمد نور: الاتحاد فريق مفكك وقد يخسر بنتيجة ثقيلة",
-    "quelle_url": "https://www.kooora.com/bltbc1e213b50d737ab"
+    "quelle_url": "https://www.kooora.com/bltbc1e213b50d737ab",
+    "meta_id": "122117498049541897",
+    "published_at": "2026-12-08T09:48:53.602513+00:00"
   },
   {
     "id": "20261208-1045-2-ig-story",
@@ -20876,8 +20882,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261208-1045-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "محمد نور: الاتحاد فريق مفكك وقد يخسر بنتيجة ثقيلة",
-    "quelle_url": "https://www.kooora.com/bltbc1e213b50d737ab"
+    "quelle_url": "https://www.kooora.com/bltbc1e213b50d737ab",
+    "meta_id": "17995769135859079",
+    "published_at": "2026-12-08T09:48:53.602513+00:00"
   }
 ]
