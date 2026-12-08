@@ -20798,9 +20798,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261208-0845-1.png",
     "caption": "الدرعية والتعاون يتنافسان على إعارة سعد الناصر\n\nدخل الناديان في تنافس على ضم لاعب النصر خلال الانتقالات الشتوية المقبلة.\n\nإدارة النصر لا تمانع رحيله بعد موافقة المدرب بوستيكوجلو، بشرط أن يتحمل النادي الجديد راتبه طوال فترة الإعارة.\n\nانضم الناصر إلى النصر قادمًا من التعاون في صيف العام الماضي، وشارك هذا الموسم في سبع مباريات فقط.\n\nأي الناديين أنسب لعودة اللاعب إلى المشاركة المنتظمة؟\n\n#النصر #سعد_الناصر #الانتقالات_الشتوية",
-    "status": "now",
+    "status": "published",
     "titel": "الدرعية والتعاون يتنافسان على إعارة سعد الناصر",
-    "quelle_url": "https://arriyadiyah.com/906530"
+    "quelle_url": "https://arriyadiyah.com/906530",
+    "meta_id": "122117473485541897",
+    "published_at": "2026-12-08T07:48:47.414970+00:00"
   },
   {
     "id": "20261208-0845-1-ig-story",
@@ -20808,9 +20810,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261208-0845-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الدرعية والتعاون يتنافسان على إعارة سعد الناصر",
-    "quelle_url": "https://arriyadiyah.com/906530"
+    "quelle_url": "https://arriyadiyah.com/906530",
+    "meta_id": "17964424305252997",
+    "published_at": "2026-12-08T07:48:47.414970+00:00"
   },
   {
     "id": "20261208-0845-2-fb-feed",
@@ -20818,9 +20822,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261208-0845-2.png",
     "caption": "الأهلي يتجه إلى الكويت قبل مواجهة القادسية في السوبر بيومين\n\nتغادر بعثة الأهلي في السابع عشر من ديسمبر إلى الكويت استعدادًا لكأس السوبر السعودي، قبل نصف النهائي بنحو يومين.\n\nويجري اللاعبون تدريبهم الأخير على ملعب جابر الدولي، وحددت الإدارة فندقًا يبعد نحو عشر دقائق عن الملعب.\n\nيلتقي الأهلي القادسية في التاسع عشر من ديسمبر.\n\nهل ينجح الأهلي في عبور القادسية نحو النهائي؟\n\n#الأهلي #كأس_السوبر_السعودي #القادسية",
-    "status": "now",
+    "status": "published",
     "titel": "الأهلي يتجه إلى الكويت قبل مواجهة القادسية في السوبر بيومين",
-    "quelle_url": "https://arriyadiyah.com/906538"
+    "quelle_url": "https://arriyadiyah.com/906538",
+    "meta_id": "122117473689541897",
+    "published_at": "2026-12-08T07:48:47.414970+00:00"
   },
   {
     "id": "20261208-0845-2-ig-story",
@@ -20828,8 +20834,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261208-0845-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الأهلي يتجه إلى الكويت قبل مواجهة القادسية في السوبر بيومين",
-    "quelle_url": "https://arriyadiyah.com/906538"
+    "quelle_url": "https://arriyadiyah.com/906538",
+    "meta_id": "18382346470213231",
+    "published_at": "2026-12-08T07:48:47.414970+00:00"
   }
 ]
