@@ -21174,9 +21174,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261208-2100-1.png",
     "caption": "النصر يتجاوز الغرافة بثلاثية في النخبة الآسيوية\n\nحقق النصر فوزًا مثيرًا على الغرافة القطري بثلاثة أهداف مقابل هدف في الجولة السادسة من دوري أبطال آسيا للنخبة.\n\nبدأ التسجيل بهدف عكسي بعد عرضية من رونالدو، ثم عدّل أيوب العلوي النتيجة للغرافة في الدقيقة الثالثة والسبعين.\n\nوحسم جواو فيليكس الفوز في الدقيقة التاسعة والثمانين، وأضاف الشاب راكان الغامدي الهدف الثالث في الوقت بدل الضائع.\n\nورفع النصر رصيده إلى اثنتي عشرة نقطة في المركز الرابع، بينما بقي الغرافة في المركز الأخير بلا نقاط.\n\nهل يحافظ النصر على هذا المستوى في الجولات المقبلة؟\n\n#النصر #دوري_أبطال_آسيا_للنخبة #الغرافة",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يتجاوز الغرافة بثلاثية في النخبة الآسيوية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508691"
+    "quelle_url": "https://www.sportksa.net/main/archives/508691",
+    "meta_id": "122117637153541897",
+    "published_at": "2026-12-08T19:49:18.017702+00:00"
   },
   {
     "id": "20261208-2100-1-ig-story",
@@ -21184,9 +21186,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261208-2100-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يتجاوز الغرافة بثلاثية في النخبة الآسيوية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508691"
+    "quelle_url": "https://www.sportksa.net/main/archives/508691",
+    "meta_id": "18398326669228788",
+    "published_at": "2026-12-08T19:49:18.017702+00:00"
   },
   {
     "id": "20261208-2100-2-fb-feed",
@@ -21194,9 +21198,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261208-2100-2.png",
     "caption": "فيسينج: محبط من الأخطاء السهلة أمام الوصل\n\nأبدى الألماني ينس فيسينج، مدرب الاتحاد، إحباطه بعد الخسارة أمام الوصل الإماراتي بأربعة أهداف مقابل هدفين في دوري أبطال آسيا للنخبة.\n\nوقال إن الأخطاء السهلة كلفت الفريق غاليًا، وإن الهدف الرابع صعّب المباراة على اللاعبين.\n\nوأكد أن الفرصة لا تزال قائمة، وأن الفريق سيتمسك بها حتى النهاية.\n\nوتراجع الاتحاد إلى المركز العاشر برصيد سبع نقاط، وتبقى له مباراتان أمام الغرافة والسد القطريين.\n\nهل يستطيع الاتحاد اللحاق بركب المتأهلين؟\n\n#الاتحاد #دوري_أبطال_آسيا_للنخبة #فيسينج",
-    "status": "now",
+    "status": "published",
     "titel": "فيسينج: محبط من الأخطاء السهلة أمام الوصل",
-    "quelle_url": "https://arriyadiyah.com/906581"
+    "quelle_url": "https://arriyadiyah.com/906581",
+    "meta_id": "122117637603541897",
+    "published_at": "2026-12-08T19:49:18.017702+00:00"
   },
   {
     "id": "20261208-2100-2-ig-story",
@@ -21204,8 +21210,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261208-2100-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "فيسينج: محبط من الأخطاء السهلة أمام الوصل",
-    "quelle_url": "https://arriyadiyah.com/906581"
+    "quelle_url": "https://arriyadiyah.com/906581",
+    "meta_id": "18138909421781316",
+    "published_at": "2026-12-08T19:49:18.017702+00:00"
   }
 ]
