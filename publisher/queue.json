@@ -21222,9 +21222,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261208-2300-1.png",
     "caption": "عبد الغني: الأهلي والاتحاد «كبيران تم العبث بهما»\n\nوصف قائد المنتخب السعودي السابق حسين عبد الغني وضع الناديين بالعبث.\n\nجاء ذلك في برنامج «نادينا» بعد خسارة الاتحاد أمام الوصل بأربعة أهداف مقابل هدفين.\n\nواستبعد وجود مؤامرة، وحمّل القرارات الإدارية مسؤولية الأزمة.\n\nوقال إن الفريقين كانا مستقرين، ثم تغيّر نجومهما وأجهزتهما الفنية.\n\nهل يعيد الاستقرار الفني الأهلي والاتحاد إلى المنافسة؟\n\n#الأهلي #الاتحاد #حسين_عبد_الغني",
-    "status": "now",
+    "status": "published",
     "titel": "عبد الغني: الأهلي والاتحاد «كبيران تم العبث بهما»",
-    "quelle_url": "https://www.sportksa.net/main/archives/508684"
+    "quelle_url": "https://www.sportksa.net/main/archives/508684",
+    "meta_id": "122117658525541897",
+    "published_at": "2026-12-08T21:48:12.923260+00:00"
   },
   {
     "id": "20261208-2300-1-ig-story",
@@ -21232,9 +21234,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261208-2300-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "عبد الغني: الأهلي والاتحاد «كبيران تم العبث بهما»",
-    "quelle_url": "https://www.sportksa.net/main/archives/508684"
+    "quelle_url": "https://www.sportksa.net/main/archives/508684",
+    "meta_id": "18129022790314074",
+    "published_at": "2026-12-08T21:48:12.923260+00:00"
   },
   {
     "id": "20261208-2300-2-fb-feed",
@@ -21242,9 +21246,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261208-2300-2.png",
     "caption": "قطر للاستثمارات الرياضية تدخل سباق حصة النصر\n\nتشير تقارير إلى اهتمام الشركة برئاسة ناصر الخليفي بحصة في النصر.\n\nالحصة حاليًا لدى صندوق الاستثمارات العامة، مالك أسهم الأندية الأربعة الكبرى.\n\nوسبق أن تقدم تحالف تقوده ريدبيرد كابيتال بعرض استثماري للنصر.\n\nولم يُعلن عرض رسمي من الشركة القطرية، ولم تُحسم أي صفقة.\n\nكيف ترون دخول مستثمرين جدد إلى الأندية السعودية؟\n\n#النصر #قطر_للاستثمارات_الرياضية #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "قطر للاستثمارات الرياضية تدخل سباق حصة النصر",
-    "quelle_url": "https://www.sportksa.net/main/archives/508687"
+    "quelle_url": "https://www.sportksa.net/main/archives/508687",
+    "meta_id": "122117658711541897",
+    "published_at": "2026-12-08T21:48:12.923260+00:00"
   },
   {
     "id": "20261208-2300-2-ig-story",
@@ -21252,8 +21258,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261208-2300-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "قطر للاستثمارات الرياضية تدخل سباق حصة النصر",
-    "quelle_url": "https://www.sportksa.net/main/archives/508687"
+    "quelle_url": "https://www.sportksa.net/main/archives/508687",
+    "meta_id": "17926527462452070",
+    "published_at": "2026-12-08T21:48:12.923260+00:00"
   }
 ]
