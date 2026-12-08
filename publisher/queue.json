@@ -21083,7 +21083,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261208-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261208-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-08T16:04:46Z",
     "titel": "واتكينز يتحدث عن ضغوط الهلال والأهلي يقترب من ستيوارت ورودجرز يرسم هدف القادسية",
     "quelle_url": "https://arriyadiyah.com/906597",
@@ -21094,7 +21094,9 @@
       "20261208-1245-2-fb-feed",
       "20261208-1450-1-fb-feed",
       "20261208-1245-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1505742851743335",
+    "published_at": "2026-12-08T16:05:07.078371+00:00"
   },
   {
     "id": "20261208-sammel-1600-ig-reel",
@@ -21103,7 +21105,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261208-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261208-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-08T16:04:46Z",
     "titel": "واتكينز يتحدث عن ضغوط الهلال والأهلي يقترب من ستيوارت ورودجرز يرسم هدف القادسية",
     "quelle_url": "https://arriyadiyah.com/906597",
@@ -21114,6 +21116,8 @@
       "20261208-1245-2-fb-feed",
       "20261208-1450-1-fb-feed",
       "20261208-1245-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18184534768442310",
+    "published_at": "2026-12-08T16:05:07.078371+00:00"
   }
 ]
