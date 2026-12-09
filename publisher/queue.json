@@ -21647,7 +21647,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261209-sammel-1559-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261209-sammel-1559.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-09T16:06:50Z",
     "titel": "خطة الفيصل لتطوير الكرة ومدير رياضي جديد للأهلي قبل ديربي جدة",
     "quelle_url": "https://arriyadiyah.com/906674/%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84-%D9%8A%D8%B9%D9%84%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
@@ -21658,7 +21658,9 @@
       "20261209-1650-1-fb-feed",
       "20261209-1300-2-fb-feed",
       "20261209-1650-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1207005061754032",
+    "published_at": "2026-12-09T16:07:07.240082+00:00"
   },
   {
     "id": "20261209-sammel-1559-ig-reel",
@@ -21667,7 +21669,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261209-sammel-1559-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261209-sammel-1559.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-09T16:06:50Z",
     "titel": "خطة الفيصل لتطوير الكرة ومدير رياضي جديد للأهلي قبل ديربي جدة",
     "quelle_url": "https://arriyadiyah.com/906674/%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84-%D9%8A%D8%B9%D9%84%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
@@ -21678,6 +21680,8 @@
       "20261209-1650-1-fb-feed",
       "20261209-1300-2-fb-feed",
       "20261209-1650-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17900481753654342",
+    "published_at": "2026-12-09T16:07:07.240082+00:00"
   }
 ]
