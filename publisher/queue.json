@@ -21314,9 +21314,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-0645-1.png",
     "caption": "أسفرت قرعة كأس آسيا تحت عشرين عامًا عن وقوع المنتخب السعودي في المجموعة الثانية.\n\nيضم المجموعة منتخبات أوزبكستان وإندونيسيا ولبنان.\n\nوأُقيمت مراسم القرعة في مدينة هانجتشو الصينية، وتنطلق البطولة في الرابع والعشرين من مارس وتستمر حتى العاشر من أبريل ألفين وسبعة وعشرين.\n\nبرأيك، هل ينجح الأخضر الشاب في تصدّر مجموعته؟\n\n#المنتخب_السعودي #كأس_آسيا #الأخضر",
-    "status": "now",
+    "status": "published",
     "titel": "قرعة كأس آسيا تحت 20 عامًا تضع الأخضر في المجموعة الثانية",
-    "quelle_url": "https://arriyadiyah.com/906643"
+    "quelle_url": "https://arriyadiyah.com/906643",
+    "meta_id": "122117726505541897",
+    "published_at": "2026-12-09T05:48:16.742201+00:00"
   },
   {
     "id": "20261209-0645-1-ig-story",
@@ -21324,9 +21326,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-0645-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "قرعة كأس آسيا تحت 20 عامًا تضع الأخضر في المجموعة الثانية",
-    "quelle_url": "https://arriyadiyah.com/906643"
+    "quelle_url": "https://arriyadiyah.com/906643",
+    "meta_id": "17976094767190187",
+    "published_at": "2026-12-09T05:48:16.742201+00:00"
   },
   {
     "id": "20261209-0645-2-fb-feed",
@@ -21334,9 +21338,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-0645-2.png",
     "caption": "قال البرتغالي جوزيه جوميز، مدرب الخليج، إن توجه الفريق في الانتقالات الشتوية هو تقليص عدد اللاعبين وعدم دخول سوق الانتقالات.\n\nوأوضح أن الهدف منح لاعبي فئة تحت واحد وعشرين عامًا فرصة مع الفريق الأول.\n\nونفى صحة الأنباء عن التعاقد مع مدافع الشباب محمد الشويرخ.\n\nويحتل الخليج المركز العاشر في دوري روشن برصيد ست عشرة نقطة.\n\nبرأيك، هل يحتاج الخليج إلى تدعيم في الشتاء؟\n\n#الخليج #دوري_روشن #جوزيه_جوميز",
-    "status": "now",
+    "status": "published",
     "titel": "جوميز: الخليج يتجه إلى تقليص القائمة في الشتاء",
-    "quelle_url": "https://arriyadiyah.com/906639"
+    "quelle_url": "https://arriyadiyah.com/906639",
+    "meta_id": "122117726817541897",
+    "published_at": "2026-12-09T05:48:16.742201+00:00"
   },
   {
     "id": "20261209-0645-2-ig-story",
@@ -21344,8 +21350,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-0645-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "جوميز: الخليج يتجه إلى تقليص القائمة في الشتاء",
-    "quelle_url": "https://arriyadiyah.com/906639"
+    "quelle_url": "https://arriyadiyah.com/906639",
+    "meta_id": "17908982415602347",
+    "published_at": "2026-12-09T05:48:16.742201+00:00"
   }
 ]
