@@ -21738,9 +21738,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-2100-1.png",
     "caption": "ملعب أرامكو يكتمل ويُسلَّم لشركة التشغيل\n\nأعلنت أرامكو الانتهاء من جميع الأعمال الإنشائية في ملعب أرامكو بالمنطقة الشرقية، وتسليمه إلى شركة ملعب أرامكو لتتولى إدارته وتشغيله وصيانته وتطويره.\n\nتبلغ سعة الملعب نحو سبعة وأربعين ألف متفرج، ويمتد على مساحة تتجاوز ثمانمائة ألف متر مربع.\n\nوسيكون المقر الرئيس لمباريات القادسية، كما يستضيف مباريات من كأس آسيا ألفين وسبعة وعشرين وكأس العالم ألفين وأربعة وثلاثين.\n\nما أبرز ما سيضيفه الملعب للمنطقة الشرقية برأيك؟\n\n#ملعب_أرامكو #القادسية #كرة_القدم_السعودية",
-    "status": "now",
+    "status": "published",
     "titel": "ملعب أرامكو يكتمل ويُسلَّم لشركة التشغيل",
-    "quelle_url": "https://www.sportksa.net/main/archives/508697"
+    "quelle_url": "https://www.sportksa.net/main/archives/508697",
+    "meta_id": "122117919747541897",
+    "published_at": "2026-12-09T19:48:09.559110+00:00"
   },
   {
     "id": "20261209-2100-1-ig-story",
@@ -21748,8 +21750,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-2100-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ملعب أرامكو يكتمل ويُسلَّم لشركة التشغيل",
-    "quelle_url": "https://www.sportksa.net/main/archives/508697"
+    "quelle_url": "https://www.sportksa.net/main/archives/508697",
+    "meta_id": "18138264835783345",
+    "published_at": "2026-12-09T19:48:09.559110+00:00"
   }
 ]
