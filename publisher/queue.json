@@ -21762,9 +21762,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-2245-1.png",
     "caption": "راكان الغامدي يسجل هدفه الأول مع النصر\n\nانضم لاعب الوسط الشاب راكان الغامدي، ابن الحادية والعشرين، إلى قائمة من افتتحوا أهدافهم بقميص النصر في دوري أبطال آسيا للنخبة.\n\nوجاء الهدف أمام الغرافة القطري يوم الثلاثاء في الجولة السادسة من مجموعة الغرب.\n\nوأصبح الغامدي اللاعب الرابع عشر الذي يسجل هدفه الأول في البطولة بألوان الفريق، وكان الأوروغوياني فابيان إستويانوف أول من فعل ذلك عام ألفين وخمسة عشر.\n\nمن تتوقعون أن يكون اللاعب التالي في هذه القائمة؟\n\n#النصر #دوري_أبطال_آسيا_للنخبة #راكان_الغامدي",
-    "status": "now",
+    "status": "published",
     "titel": "راكان الغامدي يفتتح أهدافه مع النصر آسيويًا",
-    "quelle_url": "https://arriyadiyah.com/906662"
+    "quelle_url": "https://arriyadiyah.com/906662",
+    "meta_id": "122117938263541897",
+    "published_at": "2026-12-09T21:52:13.806798+00:00"
   },
   {
     "id": "20261209-2245-1-ig-story",
@@ -21772,9 +21774,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-2245-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "راكان الغامدي يفتتح أهدافه مع النصر آسيويًا",
-    "quelle_url": "https://arriyadiyah.com/906662"
+    "quelle_url": "https://arriyadiyah.com/906662",
+    "meta_id": "18133048519883155",
+    "published_at": "2026-12-09T21:52:13.806798+00:00"
   },
   {
     "id": "20261209-2245-2-fb-feed",
@@ -21782,9 +21786,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-2245-2.png",
     "caption": "العفالق: حوافز للأندية لرفع الحضور الجماهيري\n\nكشف عبدالعزيز العفالق، رئيس مجلس إدارة رابطة الدوري السعودي للمحترفين، أن الرابطة تتجه إلى تقديم حوافز للأندية التي تشارك بفاعلية في مبادرات رفع الحضور الجماهيري.\n\nوأوضح خلال مؤتمر برنامج تطوير منظومة كرة القدم أن الرابطة تعمل على تحسين جدول المسابقة وتطوير تجربة المشجعين داخل الملاعب.\n\nوشدد على دور الأندية في جذب الجماهير بفعاليات وتجارب مميزة يوم المباراة.\n\nما الذي يجذبكم أكثر إلى حضور المباريات في الملعب؟\n\n#دوري_روشن #رابطة_الدوري_السعودي",
-    "status": "now",
+    "status": "published",
     "titel": "العفالق: حوافز للأندية لرفع الحضور الجماهيري",
-    "quelle_url": "https://www.sportksa.net/main/archives/508705"
+    "quelle_url": "https://www.sportksa.net/main/archives/508705",
+    "meta_id": "122117938767541897",
+    "published_at": "2026-12-09T21:52:13.806798+00:00"
   },
   {
     "id": "20261209-2245-2-ig-story",
@@ -21792,8 +21798,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-2245-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "العفالق: حوافز للأندية لرفع الحضور الجماهيري",
-    "quelle_url": "https://www.sportksa.net/main/archives/508705"
+    "quelle_url": "https://www.sportksa.net/main/archives/508705",
+    "meta_id": "18096524726226478",
+    "published_at": "2026-12-09T21:52:13.806798+00:00"
   }
 ]
