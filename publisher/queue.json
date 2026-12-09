@@ -21550,9 +21550,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-1445-1.png",
     "caption": "طاقم سعودي يدير ديربي جدة بين الاتحاد والأهلي\n\nتقرر إسناد قمة الجولة الخامسة عشرة من دوري روشن إلى الحكم خالد الطريس، على أن يتولى ممدوح آل شهدان إدارة تقنية الفيديو.\n\nتقام المواجهة على ملعب الإنماء مساء الجمعة. يحتل الأهلي المركز الرابع برصيد ثلاثين نقطة، بينما يأتي الاتحاد خامسًا برصيد ثمانٍ وعشرين نقطة.\n\nهل ترى أن الحكم السعودي هو الأنسب لهذه المباراة؟\n\n#الاتحاد #الأهلي #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "طاقم سعودي يدير ديربي جدة بين الاتحاد والأهلي",
-    "quelle_url": "https://www.alwafd.news/6020057"
+    "quelle_url": "https://www.alwafd.news/6020057",
+    "meta_id": "122117837787541897",
+    "published_at": "2026-12-09T13:49:30.697897+00:00"
   },
   {
     "id": "20261209-1445-1-ig-story",
@@ -21560,9 +21562,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-1445-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "طاقم سعودي يدير ديربي جدة بين الاتحاد والأهلي",
-    "quelle_url": "https://www.alwafd.news/6020057"
+    "quelle_url": "https://www.alwafd.news/6020057",
+    "meta_id": "18457284505132040",
+    "published_at": "2026-12-09T13:49:30.697897+00:00"
   },
   {
     "id": "20261209-1445-2-fb-feed",
@@ -21570,9 +21574,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-1445-2.png",
     "caption": "الأهلي يعلن تعيين لورانس ستيوارت مديرًا رياضيًا\n\nأعلنت شركة النادي الأهلي تعيين الإنجليزي لورانس ستيوارت مديرًا رياضيًا للنادي، ضمن جهودها لتعزيز المنظومة الكروية وتطوير عمليات كرة القدم في جميع الفرق والفئات السنية.\n\nينضم ستيوارت قادمًا من تشيلسي، حيث شغل منصب المدير الرياضي المشارك منذ عام ألفين وثلاثة وعشرين.\n\nهل يمثل هذا التعيين خطوة مهمة لمستقبل الأهلي؟\n\n#الأهلي #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الأهلي يعلن تعيين لورانس ستيوارت مديرًا رياضيًا",
-    "quelle_url": "https://aawsat.com/الرياضة/رياضة-عالمية/5350843-لورانس-ستيوارت-مديراً-رياضياً-للنادي-الأهلي"
+    "quelle_url": "https://aawsat.com/الرياضة/رياضة-عالمية/5350843-لورانس-ستيوارت-مديراً-رياضياً-للنادي-الأهلي",
+    "meta_id": "122117838249541897",
+    "published_at": "2026-12-09T13:49:30.697897+00:00"
   },
   {
     "id": "20261209-1445-2-ig-story",
@@ -21580,8 +21586,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-1445-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الأهلي يعلن تعيين لورانس ستيوارت مديرًا رياضيًا",
-    "quelle_url": "https://aawsat.com/الرياضة/رياضة-عالمية/5350843-لورانس-ستيوارت-مديراً-رياضياً-للنادي-الأهلي"
+    "quelle_url": "https://aawsat.com/الرياضة/رياضة-عالمية/5350843-لورانس-ستيوارت-مديراً-رياضياً-للنادي-الأهلي",
+    "meta_id": "18096501050230116",
+    "published_at": "2026-12-09T13:49:30.697897+00:00"
   }
 ]
