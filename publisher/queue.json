@@ -21683,5 +21683,45 @@
     ],
     "meta_id": "17900481753654342",
     "published_at": "2026-12-09T16:07:07.240082+00:00"
+  },
+  {
+    "id": "20261209-1845-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-1845-1.png",
+    "caption": "كروكر: سقف الأجانب ستة عشر لاعبًا يشمل كل الأعمار\n\nأوضح مات كروكر، المدير التنفيذي لقطاع كرة القدم في الاتحاد السعودي، أن سقف ستة عشر لاعبًا أجنبيًا في دوري روشن يشمل جميع الفئات العمرية دون أي استثناء.\n\nويُحتسب الأجنبي حتى لو كان عمره ثمانية عشر عامًا ضمن القائمة، ما يترك تسعة مقاعد للسعوديين في قائمة الأندية المكوّنة من خمسة وعشرين لاعبًا.\n\nوأضاف أن بعض اللاعبين قد يحتاجون إلى خطوة للخلف في دوريات أدنى أو خارج المملكة قبل العودة. ويبدأ تطبيق القرار في موسم ألفين وثمانية وعشرين وألفين وتسعة وعشرين.\n\nهل ترى أن هذه القواعد ستدفع اللاعب السعودي إلى رفع مستوى المنافسة؟\n\n#دوري_روشن #الاتحاد_السعودي #كرة_القدم_السعودية",
+    "status": "now",
+    "titel": "كروكر: سقف الأجانب ستة عشر لاعبًا يشمل كل الأعمار",
+    "quelle_url": "https://www.goal.com/ar/أخبار/blta4b7278036a23ea1"
+  },
+  {
+    "id": "20261209-1845-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-1845-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "كروكر: سقف الأجانب ستة عشر لاعبًا يشمل كل الأعمار",
+    "quelle_url": "https://www.goal.com/ar/أخبار/blta4b7278036a23ea1"
+  },
+  {
+    "id": "20261209-1845-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-1845-2.png",
+    "caption": "نقل مباراة القادسية والفتح إلى ملعب أرامكو\n\nقررت رابطة الدوري السعودي للمحترفين نقل مباراة القادسية والفتح إلى ملعب أرامكو.\n\nتقام المواجهة ضمن الجولة الخامسة عشرة من دوري روشن يوم الجمعة، الحادي عشر من ديسمبر، عند الثانية وأربعين دقيقة مساءً.\n\nوأوضحت الرابطة أن التعديل يأتي ضمن إجراءات تنظيم المسابقة.\n\nكيف تتوقع نتيجة مواجهة القادسية والفتح؟\n\n#القادسية #الفتح #دوري_روشن",
+    "status": "now",
+    "titel": "نقل مباراة القادسية والفتح إلى ملعب أرامكو",
+    "quelle_url": "https://www.spl.com.sa/ar/news/spl-al-qadsiah-al-fateh-match-aramco-stadium"
+  },
+  {
+    "id": "20261209-1845-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-1845-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "نقل مباراة القادسية والفتح إلى ملعب أرامكو",
+    "quelle_url": "https://www.spl.com.sa/ar/news/spl-al-qadsiah-al-fateh-match-aramco-stadium"
   }
 ]
