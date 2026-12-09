@@ -21598,9 +21598,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-1650-1.png",
     "caption": "بيع أكثر من تسعة عشر ألف تذكرة لديربي جدة\n\nبلغت مبيعات تذاكر مواجهة الاتحاد والأهلي نحو تسعة عشر ألفًا وأربعمئة تذكرة حتى الآن، وذلك قبل نحو اثنتين وسبعين ساعة من انطلاق المباراة يوم الجمعة.\n\nتقام القمة على ملعب الإنماء ضمن الجولة الخامسة عشرة من دوري روشن، وتراوحت أسعار التذاكر بين ثلاثين ريالًا وثلاثمئة ريال، مع تخصيص ستة آلاف تذكرة لجماهير الأهلي.\n\nكيف تتوقع حضور الجماهير في هذه المباراة؟\n\n#الاتحاد #الأهلي #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "بيع أكثر من تسعة عشر ألف تذكرة لديربي جدة",
-    "quelle_url": "https://arriyadiyah.com/906630"
+    "quelle_url": "https://arriyadiyah.com/906630",
+    "meta_id": "122117865705541897",
+    "published_at": "2026-12-09T15:48:09.098321+00:00"
   },
   {
     "id": "20261209-1650-1-ig-story",
@@ -21608,9 +21610,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-1650-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بيع أكثر من تسعة عشر ألف تذكرة لديربي جدة",
-    "quelle_url": "https://arriyadiyah.com/906630"
+    "quelle_url": "https://arriyadiyah.com/906630",
+    "meta_id": "18130696471925399",
+    "published_at": "2026-12-09T15:48:09.098321+00:00"
   },
   {
     "id": "20261209-1650-2-fb-feed",
@@ -21618,9 +21622,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261209-1650-2.png",
     "caption": "كادش يدخل المرحلة الأخيرة من تأهيله مع الاتحاد\n\nدخل مدافع الاتحاد حسن كادش المرحلة الأخيرة من برنامجه التأهيلي، بعد خضوعه لعملية جراحية في عضلة الفخذ، وغاب عن الفريق أربعة وسبعين يومًا بسبب الإصابة.\n\nويواصل اللاعب برنامجه تمهيدًا للعودة إلى التدريبات الجماعية خلال الفترة المقبلة، فيما يحتل الاتحاد المركز الخامس برصيد ثمانٍ وعشرين نقطة.\n\nهل تراه إضافة مهمة للدفاع الاتحادي؟\n\n#الاتحاد #كادش #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "كادش يدخل المرحلة الأخيرة من تأهيله مع الاتحاد",
-    "quelle_url": "https://arriyadiyah.com/906682"
+    "quelle_url": "https://arriyadiyah.com/906682",
+    "meta_id": "122117866047541897",
+    "published_at": "2026-12-09T15:48:09.098321+00:00"
   },
   {
     "id": "20261209-1650-2-ig-story",
@@ -21628,8 +21634,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261209-1650-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "كادش يدخل المرحلة الأخيرة من تأهيله مع الاتحاد",
-    "quelle_url": "https://arriyadiyah.com/906682"
+    "quelle_url": "https://arriyadiyah.com/906682",
+    "meta_id": "18137768351500189",
+    "published_at": "2026-12-09T15:48:09.098321+00:00"
   }
 ]
