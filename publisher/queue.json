@@ -21811,7 +21811,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261209-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261209-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-09T22:03:42Z",
     "titel": "سقف الأجانب ستة عشر لاعبًا والغامدي يفتتح أهدافه مع النصر وملعب أرامكو يكتمل",
     "quelle_url": "https://www.goal.com/ar/أخبار/blta4b7278036a23ea1",
@@ -21821,7 +21821,9 @@
       "20261209-2100-1-fb-feed",
       "20261209-1845-2-fb-feed",
       "20261209-2245-2-fb-feed"
-    ]
+    ],
+    "meta_id": "29114197318280131",
+    "published_at": "2026-12-09T22:04:04.486412+00:00"
   },
   {
     "id": "20261209-sammel-2200-ig-reel",
@@ -21830,7 +21832,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261209-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261209-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-09T22:03:42Z",
     "titel": "سقف الأجانب ستة عشر لاعبًا والغامدي يفتتح أهدافه مع النصر وملعب أرامكو يكتمل",
     "quelle_url": "https://www.goal.com/ar/أخبار/blta4b7278036a23ea1",
@@ -21840,6 +21842,8 @@
       "20261209-2100-1-fb-feed",
       "20261209-1845-2-fb-feed",
       "20261209-2245-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17935719336423932",
+    "published_at": "2026-12-09T22:04:04.486412+00:00"
   }
 ]
