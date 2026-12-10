@@ -22276,9 +22276,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261210-2035-1.png",
     "caption": "خرج عبد الرحمن العبود واليمني عادل عباس، لاعبا الشباب، من حسابات المدرب الألماني توماس ليتش قبل مواجهة النصر المرتقبة يوم السبت في الرياض ضمن الجولة الخامسة عشرة من دوري روشن.\n\nيواصل اللاعبان التأهيل من إصابتين سابقتين، ويخضع العبود لفحوص بالأشعة لتحديد مدة غيابه بعد كسر في اليد، بينما يتابع عباس برنامجه العلاجي من إصابة في الساق.\n\nوفي المقابل يستعيد الشباب السنغالي مامادو ثيرنو باري بعد انتهاء إيقافه، ما يمنح المدرب خيارات إضافية في الخط الخلفي.\n\nهل يكفي عودة باري لتعويض غياب العبود وعباس أمام النصر؟\n\n#الشباب #النصر #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "غياب العبود وعباس عن الشباب أمام النصر",
-    "quelle_url": "https://www.arriyadiyah.com/906770"
+    "quelle_url": "https://www.arriyadiyah.com/906770",
+    "meta_id": "122118192225541897",
+    "published_at": "2026-12-10T19:39:53.887274+00:00"
   },
   {
     "id": "20261210-2035-1-ig-story",
@@ -22286,9 +22288,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261210-2035-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "غياب العبود وعباس عن الشباب أمام النصر",
-    "quelle_url": "https://www.arriyadiyah.com/906770"
+    "quelle_url": "https://www.arriyadiyah.com/906770",
+    "meta_id": "18112610684571879",
+    "published_at": "2026-12-10T19:39:53.887274+00:00"
   },
   {
     "id": "20261210-2035-2-fb-feed",
@@ -22296,9 +22300,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261210-2035-2.png",
     "caption": "تغادر بعثة الهلال جوًا إلى القصيم مباشرة بعد الحصة التدريبية المقررة عند الرابعة عصر الخميس في مركز الماجدية الرياضي، استعدادًا لمواجهة الخلود يوم الجمعة ضمن الجولة الخامسة عشرة من دوري روشن.\n\nيحدد المدرب سيموني إنزاجي القائمة المسافرة بعد نهاية التدريب، ويغيب عنها سايمون بوابري وسامرفيل لمواصلتهما التأهيل من إصابات سابقة.\n\nتنطلق المباراة مساء الجمعة على ملعب نادي الحزم في الرس، ويتصدر الهلال الترتيب برصيد ست وثلاثين نقطة.\n\nهل ينجح الهلال في مواصلة قبضته على الصدارة أمام الخلود؟\n\n#الهلال #الخلود #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "بعثة الهلال تغادر إلى القصيم لمواجهة الخلود",
-    "quelle_url": "https://www.arriyadiyah.com/906764"
+    "quelle_url": "https://www.arriyadiyah.com/906764",
+    "meta_id": "122118192429541897",
+    "published_at": "2026-12-10T19:39:53.887274+00:00"
   },
   {
     "id": "20261210-2035-2-ig-story",
@@ -22306,8 +22312,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261210-2035-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بعثة الهلال تغادر إلى القصيم لمواجهة الخلود",
-    "quelle_url": "https://www.arriyadiyah.com/906764"
+    "quelle_url": "https://www.arriyadiyah.com/906764",
+    "meta_id": "17916462702487082",
+    "published_at": "2026-12-10T19:39:53.887274+00:00"
   }
 ]
