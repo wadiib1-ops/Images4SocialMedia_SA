@@ -22129,5 +22129,45 @@
     "quelle_url": "https://www.sportksa.net/main/archives/508700",
     "meta_id": "17929378779447192",
     "published_at": "2026-12-10T13:51:33.271392+00:00"
+  },
+  {
+    "id": "20261210-1650-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261210-1650-1.png",
+    "caption": "انتهت مواجهة أبها والرياض بالتعادل السلبي ضمن الجولة الخامسة عشرة من دوري روشن.\n\nشهدت المباراة طرد لاعب الرياض فيكتور ليخال بعد بطاقة صفراء ثانية مطلع الشوط الثاني.\n\nوفي الوقت بدل الضائع أهدر كشيم القحطاني ركلة جزاء كانت ستمنح أبها الفوز.\n\nرفع الرياض رصيده إلى ثلاث عشرة نقطة، وبقي أبها في ذيل الترتيب بخمس نقاط.\n\nهل يستطيع أبها تحسين نتائجه في الجولات المقبلة؟\n\n#دوري_روشن #أبها #الرياض",
+    "status": "now",
+    "titel": "التعادل السلبي يحسم مواجهة أبها والرياض",
+    "quelle_url": "https://www.sportksa.net/main/archives/508728"
+  },
+  {
+    "id": "20261210-1650-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261210-1650-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "التعادل السلبي يحسم مواجهة أبها والرياض",
+    "quelle_url": "https://www.sportksa.net/main/archives/508728"
+  },
+  {
+    "id": "20261210-1650-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261210-1650-2.png",
+    "caption": "فاز لانس الفرنسي على بودو جليمت النرويجي برباعية دون رد في الجولة السادسة من دوري أبطال أوروبا.\n\nشارك الظهير السعودي سعود عبدالحميد أساسيًا، وبلغت دقة تمريراته ثلاثًا وتسعين في المئة حتى الدقيقة السابعة والسبعين.\n\nسجل توفان هدفين، وأضاف إيفانوفيتش وبولاتوفيتش هدفًا لكل منهما.\n\nرفع لانس رصيده إلى ست نقاط، وبقي الفريق النرويجي عند سبع نقاط.\n\nكيف تقيّمون أداء عبدالحميد في هذه المباراة؟\n\n#سعود_عبدالحميد #لانس #دوري_أبطال_أوروبا",
+    "status": "now",
+    "titel": "لانس يكتسح بودو جليمت بمشاركة سعود عبدالحميد",
+    "quelle_url": "https://arriyadiyah.com/906743"
+  },
+  {
+    "id": "20261210-1650-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261210-1650-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "لانس يكتسح بودو جليمت بمشاركة سعود عبدالحميد",
+    "quelle_url": "https://arriyadiyah.com/906743"
   }
 ]
