@@ -22185,7 +22185,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261210-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261210-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-10T16:06:59Z",
     "titel": "البريكان بين الأهلي والهلال ورباعية لانس بمشاركة سعود عبدالحميد",
     "quelle_url": "https://www.sportksa.net/main/archives/508725",
@@ -22196,7 +22196,9 @@
       "20261210-1650-1-fb-feed",
       "20261210-1245-2-fb-feed",
       "20261210-1445-2-fb-feed"
-    ]
+    ],
+    "meta_id": "29372709569062244",
+    "published_at": "2026-12-10T16:07:16.212684+00:00"
   },
   {
     "id": "20261210-sammel-1600-ig-reel",
@@ -22205,7 +22207,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261210-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261210-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-10T16:06:59Z",
     "titel": "البريكان بين الأهلي والهلال ورباعية لانس بمشاركة سعود عبدالحميد",
     "quelle_url": "https://www.sportksa.net/main/archives/508725",
@@ -22216,6 +22218,8 @@
       "20261210-1650-1-fb-feed",
       "20261210-1245-2-fb-feed",
       "20261210-1445-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18002473491061577",
+    "published_at": "2026-12-10T16:07:16.212684+00:00"
   }
 ]
