@@ -22700,9 +22700,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261211-1650-1.png",
     "caption": "القادسية يخطف الفوز من الفتح في أول مباراة على ملعب أرامكو\n\nحقق القادسية فوزًا في الوقت القاتل بهدفين مقابل هدف ضمن الجولة الخامسة عشرة.\n\nافتتح ريتيجي التسجيل في الدقيقة السابعة والعشرين وتعادل الفتح عبر مراد باتنا.\n\nودخل محمد القحطاني بديلًا وسجل هدف الفوز في الدقيقة التسعين.\n\nرفع القادسية رصيده إلى أربع وثلاثين نقطة وبقي الفتح سادس عشر برصيد تسع نقاط.\n\nهل ترى أن الفوز يمنح القادسية دفعة قوية في الجولات المقبلة؟\n\n#القادسية #الفتح #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "القادسية يخطف الفوز من الفتح في أول مباراة على ملعب أرامكو",
-    "quelle_url": "https://arriyadiyah.com/906858"
+    "quelle_url": "https://arriyadiyah.com/906858",
+    "meta_id": "122118397017541897",
+    "published_at": "2026-12-11T15:37:46.880301+00:00"
   },
   {
     "id": "20261211-1650-1-ig-story",
@@ -22710,9 +22712,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261211-1650-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "القادسية يخطف الفوز من الفتح في أول مباراة على ملعب أرامكو",
-    "quelle_url": "https://arriyadiyah.com/906858"
+    "quelle_url": "https://arriyadiyah.com/906858",
+    "meta_id": "17917256718595201",
+    "published_at": "2026-12-11T15:37:46.880301+00:00"
   },
   {
     "id": "20261211-1650-2-fb-feed",
@@ -22720,9 +22724,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261211-1650-2.png",
     "caption": "زكري يقود مهمة إنقاذ أبها\n\nاتفقت إدارة أبها مع الجزائري نور الدين زكري لقيادة الفريق الأول.\n\nويخلف المدرب المؤقت الكرواتي ماتيو بيريجا مدرب الفئات السنية في النادي.\n\nجاء القرار بعد التعادل السلبي أمام الرياض يوم الخميس.\n\nويحتل أبها المركز الأخير برصيد خمس نقاط دون أي فوز حتى الآن.\n\nهل ينجح زكري في إعادة أبها إلى طريق الانتصارات؟\n\n#أبها #دوري_روشن #زكري",
-    "status": "now",
+    "status": "published",
     "titel": "زكري يقود مهمة إنقاذ أبها",
-    "quelle_url": "https://arriyadiyah.com/906828"
+    "quelle_url": "https://arriyadiyah.com/906828",
+    "meta_id": "122118397311541897",
+    "published_at": "2026-12-11T15:37:46.880301+00:00"
   },
   {
     "id": "20261211-1650-2-ig-story",
@@ -22730,8 +22736,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261211-1650-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "زكري يقود مهمة إنقاذ أبها",
-    "quelle_url": "https://arriyadiyah.com/906828"
+    "quelle_url": "https://arriyadiyah.com/906828",
+    "meta_id": "18119132888029982",
+    "published_at": "2026-12-11T15:37:46.880301+00:00"
   }
 ]
