@@ -22937,7 +22937,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261211-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261211-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-11T22:07:07Z",
     "titel": "تعادل ديربي جدة وتعثر الهلال أمام الخلود وصدارة العلا",
     "quelle_url": "https://www.sportksa.net/main/archives/508771",
@@ -22948,7 +22948,9 @@
       "20261211-1840-2-fb-feed",
       "20261211-2035-1-fb-feed",
       "20261211-2035-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1645517643287270",
+    "published_at": "2026-12-11T22:07:24.420288+00:00"
   },
   {
     "id": "20261211-sammel-2200-ig-reel",
@@ -22957,7 +22959,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261211-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261211-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-11T22:07:07Z",
     "titel": "تعادل ديربي جدة وتعثر الهلال أمام الخلود وصدارة العلا",
     "quelle_url": "https://www.sportksa.net/main/archives/508771",
@@ -22968,6 +22970,8 @@
       "20261211-1840-2-fb-feed",
       "20261211-2035-1-fb-feed",
       "20261211-2035-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18251990839314993",
+    "published_at": "2026-12-11T22:07:24.420288+00:00"
   }
 ]
