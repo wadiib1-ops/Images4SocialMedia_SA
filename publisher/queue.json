@@ -22561,7 +22561,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261211-sammel-0959-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261211-sammel-0959.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-11T10:05:06Z",
     "titel": "غيابات الهلال والنصر وثلاثية الفيصلي",
     "quelle_url": "https://arriyadiyah.com/906789",
@@ -22572,7 +22572,9 @@
       "20261211-0635-2-fb-feed",
       "20261211-0635-1-fb-feed",
       "20261211-1040-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2221323788809421",
+    "published_at": "2026-12-11T10:05:19.812217+00:00"
   },
   {
     "id": "20261211-sammel-0959-ig-reel",
@@ -22581,7 +22583,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261211-sammel-0959-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261211-sammel-0959.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-11T10:05:06Z",
     "titel": "غيابات الهلال والنصر وثلاثية الفيصلي",
     "quelle_url": "https://arriyadiyah.com/906789",
@@ -22592,6 +22594,8 @@
       "20261211-0635-2-fb-feed",
       "20261211-0635-1-fb-feed",
       "20261211-1040-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18126524048283432",
+    "published_at": "2026-12-11T10:05:19.812217+00:00"
   }
 ]
