@@ -22416,9 +22416,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261211-0635-1.png",
     "caption": "نفاد تذاكر مباراة القادسية والفتح في ملعب أرامكو\n\nنفدت تذاكر اللقاء قبل موعده بأربع وعشرين ساعة، وتدشّن المباراة الظهور الرسمي الأول للملعب الجديد.\n\nطُرحت خمسة عشر ألف تذكرة تمثل سعة الطابق الأول، ويبقى الطابق الثاني مغلقًا ضمن خطة التشغيل التدريجي. وتنطلق المباراة عصرًا ضمن الجولة الخامسة عشرة من دوري روشن.\n\nهل يحقق القادسية فوزًا في أول مباراة رسمية على ملعب أرامكو؟\n\n#القادسية #الفتح #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "نفاد تذاكر مباراة القادسية والفتح في ملعب أرامكو",
-    "quelle_url": "https://arriyadiyah.com/906818"
+    "quelle_url": "https://arriyadiyah.com/906818",
+    "meta_id": "122118281907541897",
+    "published_at": "2026-12-11T05:38:47.020003+00:00"
   },
   {
     "id": "20261211-0635-1-ig-story",
@@ -22426,9 +22428,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261211-0635-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "نفاد تذاكر مباراة القادسية والفتح في ملعب أرامكو",
-    "quelle_url": "https://arriyadiyah.com/906818"
+    "quelle_url": "https://arriyadiyah.com/906818",
+    "meta_id": "17919280992558086",
+    "published_at": "2026-12-11T05:38:47.020003+00:00"
   },
   {
     "id": "20261211-0635-2-fb-feed",
@@ -22436,9 +22440,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261211-0635-2.png",
     "caption": "الفيحاء يتعادل مع الدرعية في الأول بارك\n\nانتهت المباراة بالتعادل هدفًا لمثله ضمن الجولة الخامسة عشرة. تقدم الفيحاء بهدف البرازيلي هوجو مورا في الدقيقة الخامسة والعشرين، وعادل الأوروجوياني داروين نونيز للدرعية في الدقيقة الرابعة والأربعين.\n\nلم يحقق الدرعية أي فوز في ثماني مباريات على ملعب الأول بارك، ورفع التعادل رصيده إلى سبع عشرة نقطة في المركز العاشر. وبلغ رصيد الفيحاء خمس عشرة نقطة في المركز الثاني عشر.\n\nهل يعود الدرعية إلى الانتصارات بعد خمس مباريات دون فوز؟\n\n#الفيحاء #الدرعية #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الفيحاء يتعادل مع الدرعية في الأول بارك",
-    "quelle_url": "https://arriyadiyah.com/906799"
+    "quelle_url": "https://arriyadiyah.com/906799",
+    "meta_id": "122118282153541897",
+    "published_at": "2026-12-11T05:38:47.020003+00:00"
   },
   {
     "id": "20261211-0635-2-ig-story",
@@ -22446,8 +22452,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261211-0635-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الفيحاء يتعادل مع الدرعية في الأول بارك",
-    "quelle_url": "https://arriyadiyah.com/906799"
+    "quelle_url": "https://arriyadiyah.com/906799",
+    "meta_id": "18124551602287811",
+    "published_at": "2026-12-11T05:38:47.020003+00:00"
   }
 ]
