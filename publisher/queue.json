@@ -22652,9 +22652,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261211-1435-1.png",
     "caption": "أعلن اتحاد كونكاكاف موعد بطولة الكأس الذهبية 2027، وتنطلق في السابع عشر من يونيو وتختتم بالمباراة النهائية في الحادي عشر من يوليو.\n\nيشارك المنتخب السعودي في النسخة التاسعة عشرة إلى جانب خمسة عشر منتخبًا آخر.\n\nواعتمد الاتحاد القاري سبعة عشر ملعبًا من أصل ثمانية عشر في الولايات المتحدة وكندا، على أن يُعلن ملعب النهائي في السابع عشر من ديسمبر.\n\nهل ترى أن الأخضر قادر على المنافسة في هذه البطولة؟\n\n#الأخضر #الكأس_الذهبية #المنتخب_السعودي",
-    "status": "now",
+    "status": "published",
     "titel": "كونكاكاف يحدد موعد الكأس الذهبية بمشاركة الأخضر",
-    "quelle_url": "https://www.sportksa.net/main/archives/508756"
+    "quelle_url": "https://www.sportksa.net/main/archives/508756",
+    "meta_id": "122118372225541897",
+    "published_at": "2026-12-11T13:40:08.018674+00:00"
   },
   {
     "id": "20261211-1435-1-ig-story",
@@ -22662,9 +22664,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261211-1435-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "كونكاكاف يحدد موعد الكأس الذهبية بمشاركة الأخضر",
-    "quelle_url": "https://www.sportksa.net/main/archives/508756"
+    "quelle_url": "https://www.sportksa.net/main/archives/508756",
+    "meta_id": "18505952653106602",
+    "published_at": "2026-12-11T13:40:08.018674+00:00"
   },
   {
     "id": "20261211-1435-2-fb-feed",
@@ -22672,9 +22676,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261211-1435-2.png",
     "caption": "يستعد كريستيانو رونالدو، قائد النصر، لمواجهة الشباب مساء السبت على ملعب الأول بارك ضمن الجولة الخامسة عشرة من دوري روشن.\n\nسجّل رونالدو ثمانية أهداف في مرمى الشباب في مختلف المسابقات، ليكون الشباب ثالث أكثر الفرق السعودية استقبالًا لأهدافه.\n\nيتصدر الوحدة القائمة بعشرة أهداف، ويليه الفتح بتسعة.\n\nويدخل النصر المباراة في المركز الثاني برصيد أربعة وثلاثين نقطة، بينما يحتل الشباب المركز السابع برصيد عشرين نقطة.\n\nهل ينجح رونالدو في زيادة رصيده أمام الشباب؟\n\n#النصر #رونالدو #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "رونالدو يقترب من رقم جديد أمام الشباب",
-    "quelle_url": "https://www.kooora.com/كرة-قدم/أخبار/إنجاز-تاريخي-ينتظر-كريستيانو-رونالدو-أمام-الشباب/blt9b64793c57be4bb7"
+    "quelle_url": "https://www.kooora.com/كرة-قدم/أخبار/إنجاز-تاريخي-ينتظر-كريستيانو-رونالدو-أمام-الشباب/blt9b64793c57be4bb7",
+    "meta_id": "122118372471541897",
+    "published_at": "2026-12-11T13:40:08.018674+00:00"
   },
   {
     "id": "20261211-1435-2-ig-story",
@@ -22682,8 +22688,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261211-1435-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "رونالدو يقترب من رقم جديد أمام الشباب",
-    "quelle_url": "https://www.kooora.com/كرة-قدم/أخبار/إنجاز-تاريخي-ينتظر-كريستيانو-رونالدو-أمام-الشباب/blt9b64793c57be4bb7"
+    "quelle_url": "https://www.kooora.com/كرة-قدم/أخبار/إنجاز-تاريخي-ينتظر-كريستيانو-رونالدو-أمام-الشباب/blt9b64793c57be4bb7",
+    "meta_id": "18118511282177163",
+    "published_at": "2026-12-11T13:40:08.018674+00:00"
   }
 ]
