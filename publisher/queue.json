@@ -22749,7 +22749,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261211-sammel-1559-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261211-sammel-1559.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-11T16:04:42Z",
     "titel": "خطف القادسية ورونالدو أمام الشباب",
     "quelle_url": "https://arriyadiyah.com/906858",
@@ -22760,7 +22760,9 @@
       "20261211-1650-2-fb-feed",
       "20261211-1235-2-fb-feed",
       "20261211-1235-1-fb-feed"
-    ]
+    ],
+    "meta_id": "952525294493715",
+    "published_at": "2026-12-11T16:04:54.788836+00:00"
   },
   {
     "id": "20261211-sammel-1559-ig-reel",
@@ -22769,7 +22771,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261211-sammel-1559-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261211-sammel-1559.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-11T16:04:42Z",
     "titel": "خطف القادسية ورونالدو أمام الشباب",
     "quelle_url": "https://arriyadiyah.com/906858",
@@ -22780,6 +22782,8 @@
       "20261211-1650-2-fb-feed",
       "20261211-1235-2-fb-feed",
       "20261211-1235-1-fb-feed"
-    ]
+    ],
+    "meta_id": "17914201656665275",
+    "published_at": "2026-12-11T16:04:54.788836+00:00"
   }
 ]
