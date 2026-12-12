@@ -23028,9 +23028,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261212-0831-1.png",
     "caption": "بوسيتش يهاجم التحكيم بعد ديربي جدة\n\nوصف مارينو بوسيتش، مدرب الأهلي، ركلة الجزاء التي أدرك منها الاتحاد التعادل بأنها «نكتة كبيرة»، وذلك بعد انتهاء الديربي بهدف لمثله ضمن الجولة الخامسة عشرة من دوري روشن.\n\nافتتح إيفان توني التسجيل للأهلي من ركلة جزاء في الدقيقة العاشرة، وعدّل بيرجوين النتيجة للاتحاد من ركلة جزاء في الدقيقة الثمانين. وأشار المدرب إلى حالة تسلل احتُسبت ضد فريقه قبل منتصف الملعب.\n\nورفع التعادل رصيد الأهلي إلى إحدى وثلاثين نقطة في المركز الرابع، وبقي الاتحاد خامسًا برصيد تسع وعشرين نقطة.\n\nهل أثرت القرارات التحكيمية في نتيجة الديربي؟\n\n#دوري_روشن #الأهلي #الاتحاد",
-    "status": "now",
+    "status": "published",
     "titel": "بوسيتش يهاجم التحكيم بعد ديربي جدة",
-    "quelle_url": "https://www.sportksa.net/main/archives/508783"
+    "quelle_url": "https://www.sportksa.net/main/archives/508783",
+    "meta_id": "122118555927541897",
+    "published_at": "2026-12-12T07:39:29.044096+00:00"
   },
   {
     "id": "20261212-0831-1-ig-story",
@@ -23038,9 +23040,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261212-0831-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بوسيتش يهاجم التحكيم بعد ديربي جدة",
-    "quelle_url": "https://www.sportksa.net/main/archives/508783"
+    "quelle_url": "https://www.sportksa.net/main/archives/508783",
+    "meta_id": "17922805707522490",
+    "published_at": "2026-12-12T07:39:29.044096+00:00"
   },
   {
     "id": "20261212-0831-2-fb-feed",
@@ -23048,9 +23052,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261212-0831-2.png",
     "caption": "تقديم موعد مباراة النصر والشباب\n\nاعتمدت رابطة الدوري تقديم موعد مواجهة النصر والشباب في دوري روشن، المقررة اليوم السبت على ملعب الأول بارك في الرياض.\n\nتنطلق المباراة عند السابعة مساءً بدلًا من الثامنة والنصف، استجابةً لطلب مشترك من إدارتي الناديين.\n\nويترتب على ذلك تحديث ترتيبات دخول الجماهير ومواعيد البث التلفزيوني، والمباراة ضمن الجولة الخامسة عشرة.\n\nهل يناسبكم موعد السابعة مساءً لمتابعة المباراة؟\n\n#دوري_روشن #النصر #الشباب",
-    "status": "now",
+    "status": "published",
     "titel": "تقديم موعد مباراة النصر والشباب",
-    "quelle_url": "https://www.sportksa.net/main/archives/508786"
+    "quelle_url": "https://www.sportksa.net/main/archives/508786",
+    "meta_id": "122118556155541897",
+    "published_at": "2026-12-12T07:39:29.044096+00:00"
   },
   {
     "id": "20261212-0831-2-ig-story",
@@ -23058,8 +23064,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261212-0831-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "تقديم موعد مباراة النصر والشباب",
-    "quelle_url": "https://www.sportksa.net/main/archives/508786"
+    "quelle_url": "https://www.sportksa.net/main/archives/508786",
+    "meta_id": "18113492885183670",
+    "published_at": "2026-12-12T07:39:29.044096+00:00"
   }
 ]
