@@ -23330,9 +23330,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261212-1835-1.png",
     "caption": "التعادل السلبي يحسم مواجهة نيوم والتعاون في تبوك\n\nاستمر مسلسل التعادلات بين الفريقين في الجولة الخامسة عشرة من دوري روشن.\n\nهذا هو التعادل الثالث على التوالي بينهما، وأول تعادل سلبي.\n\nرفع نيوم رصيده إلى ثلاث وعشرين نقطة في المركز السادس، وبقي التعاون في المركز السادس عشر برصيد تسع نقاط.\n\nهل يستعيد التعاون توازنه في الجولات المقبلة؟\n\n#دوري_روشن #نيوم #التعاون",
-    "status": "now",
+    "status": "published",
     "titel": "التعادل السلبي يحسم مواجهة نيوم والتعاون في تبوك",
-    "quelle_url": "https://arriyadiyah.com/906947"
+    "quelle_url": "https://arriyadiyah.com/906947",
+    "meta_id": "122118691917541897",
+    "published_at": "2026-12-12T17:39:00.110365+00:00"
   },
   {
     "id": "20261212-1835-1-ig-story",
@@ -23340,9 +23342,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261212-1835-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "التعادل السلبي يحسم مواجهة نيوم والتعاون في تبوك",
-    "quelle_url": "https://arriyadiyah.com/906947"
+    "quelle_url": "https://arriyadiyah.com/906947",
+    "meta_id": "17917970460287812",
+    "published_at": "2026-12-12T17:39:00.110365+00:00"
   },
   {
     "id": "20261212-1835-2-fb-feed",
@@ -23350,9 +23354,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261212-1835-2.png",
     "caption": "فتيات الأخضر تحت خمسة عشر عامًا في دورة تجريبية بالخبر\n\nينظم الاتحاد السعودي دورة تجريبية للفتيات من الثالث عشر إلى الحادي والعشرين من ديسمبر.\n\nتشارك السعودية وماليزيا والبحرين، وتقام المباريات في مدينة الأمير سعود بن جلوي.\n\nيواجه الأخضر البحرين يوم الجمعة، ثم ماليزيا يوم الأحد.\n\nتمنح الدورة اللاعبات خبرة دولية مبكرة وتطور مستواهن الفني.\n\nما المستوى الذي تتوقعونه من منتخب الفتيات؟\n\n#المنتخب_السعودي #كرة_القدم_النسائية #الأخضر",
-    "status": "now",
+    "status": "published",
     "titel": "فتيات الأخضر تحت خمسة عشر عامًا في دورة تجريبية بالخبر",
-    "quelle_url": "https://arriyadiyah.com/906934"
+    "quelle_url": "https://arriyadiyah.com/906934",
+    "meta_id": "122118692085541897",
+    "published_at": "2026-12-12T17:39:00.110365+00:00"
   },
   {
     "id": "20261212-1835-2-ig-story",
@@ -23360,8 +23366,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261212-1835-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "فتيات الأخضر تحت خمسة عشر عامًا في دورة تجريبية بالخبر",
-    "quelle_url": "https://arriyadiyah.com/906934"
+    "quelle_url": "https://arriyadiyah.com/906934",
+    "meta_id": "18074009054509614",
+    "published_at": "2026-12-12T17:39:00.110365+00:00"
   }
 ]
