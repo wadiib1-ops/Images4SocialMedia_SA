@@ -1,5 +1,5 @@
 {
-  "letzter_feed_id": "20261212-1040-2-fb-feed",
+  "letzter_feed_id": "20261212-1635-2-fb-feed",
   "hinweis": "Routine SAUDI__Reels: Kandidaten sind Bild-Feeds (-fb-feed mit image_url) mit größerer ID als letzter_feed_id, die noch in keinem veröffentlichten Reel stecken (quelle_url oder feed_ids). Erstes Saudi-Sammel-Reel 20261205-sammel-1245 (05.12.2026) enthält 20261205-1100-1/-1100-2/-1245-1/-1245-2; die übrigen Feeds seit 20261204-1655-2 sind noch offen und kommen in den nächsten Lauf. Nach jedem Lauf auf die größte verarbeitete ID setzen.",
   "letzte_reels": [
     {
@@ -241,6 +241,16 @@
         "20261212-1040-2-fb-feed",
         "20261212-0640-2-fb-feed",
         "20261212-1040-1-fb-feed"
+      ]
+    },
+    {
+      "reel": "20261212-sammel-1600",
+      "feed_ids": [
+        "20261212-1235-2-fb-feed",
+        "20261212-1435-1-fb-feed",
+        "20261212-1635-2-fb-feed",
+        "20261212-1235-1-fb-feed",
+        "20261212-1635-1-fb-feed"
       ]
     }
   ]
