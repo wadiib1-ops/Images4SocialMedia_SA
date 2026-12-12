@@ -23076,9 +23076,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261212-1040-1.png",
     "caption": "هاتريك إستر يقود سيدات القادسية للفوز على العلا\n\nحقق فريق القادسية للسيدات فوزًا على ضيفه العلا بثلاثة أهداف مقابل هدف في الجولة الثامنة من الدوري الممتاز، على ملعب مدينة الأمير سعود بن جلوي الرياضية في الخبر.\n\nسجلت الإسبانية إستر جونزاليس الأهداف الثلاثة في الدقائق الرابعة والثلاثين والثامنة والأربعين والتسعين، وجاء هدف العلا الوحيد عبر رسلين خزامي.\n\nورفع القادسية رصيده إلى تسع عشرة نقطة في المركز الثاني، بفارق ثلاث نقاط عن النصر المتصدر، بينما تجمد رصيد العلا عند تسع نقاط في المركز الخامس.\n\nهل يستمر القادسية في ملاحقة النصر على الصدارة؟\n\n#الدوري_الممتاز_للسيدات #القادسية #العلا",
-    "status": "now",
+    "status": "published",
     "titel": "هاتريك إستر يقود سيدات القادسية للفوز على العلا",
-    "quelle_url": "https://arriyadiyah.com/906889"
+    "quelle_url": "https://arriyadiyah.com/906889",
+    "meta_id": "122118579609541897",
+    "published_at": "2026-12-12T09:39:25.246388+00:00"
   },
   {
     "id": "20261212-1040-1-ig-story",
@@ -23086,9 +23088,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261212-1040-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "هاتريك إستر يقود سيدات القادسية للفوز على العلا",
-    "quelle_url": "https://arriyadiyah.com/906889"
+    "quelle_url": "https://arriyadiyah.com/906889",
+    "meta_id": "18048345212830183",
+    "published_at": "2026-12-12T09:39:25.246388+00:00"
   },
   {
     "id": "20261212-1040-2-fb-feed",
@@ -23096,9 +23100,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261212-1040-2.png",
     "caption": "تقييمات الديربي: توني يتصدر وعبدي يتذيل\n\nتصدر الإنجليزي إيفان توني، مهاجم الأهلي، تقييمات لاعبي ديربي جدة أمام الاتحاد على موقع سوفا سكور بسبعة فاصلة سبعة، متقدمًا على زميله حارس المرمى إدوارد ميندي بسبعة فاصلة ستة.\n\nوجاء مختار علي ودانيلو بيريرا وستيفن بيرجوين من الاتحاد في المراكز من الثالث إلى الخامس بسبعة فاصلة خمسة لكل منهم، بينما حل ظهير الاتحاد فارس عبدي أخيرًا بخمسة فاصلة تسعة.\n\nوانتهت المباراة بالتعادل بهدف لكل فريق ضمن الجولة الخامسة عشرة من دوري روشن.\n\nهل أنصفت التقييمات أداء اللاعبين في الديربي؟\n\n#دوري_روشن #الأهلي #الاتحاد",
-    "status": "now",
+    "status": "published",
     "titel": "تقييمات الديربي: توني يتصدر وعبدي يتذيل",
-    "quelle_url": "https://arriyadiyah.com/906912"
+    "quelle_url": "https://arriyadiyah.com/906912",
+    "meta_id": "122118579957541897",
+    "published_at": "2026-12-12T09:39:25.246388+00:00"
   },
   {
     "id": "20261212-1040-2-ig-story",
@@ -23106,8 +23112,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261212-1040-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "تقييمات الديربي: توني يتصدر وعبدي يتذيل",
-    "quelle_url": "https://arriyadiyah.com/906912"
+    "quelle_url": "https://arriyadiyah.com/906912",
+    "meta_id": "18125221706472602",
+    "published_at": "2026-12-12T09:39:25.246388+00:00"
   }
 ]
