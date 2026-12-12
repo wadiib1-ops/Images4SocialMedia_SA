@@ -23240,9 +23240,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261212-1635-1.png",
     "caption": "ريان حامد يطمئن جماهير الأهلي\n\nقال ريان حامد، لاعب الأهلي، إن فريقه يحتاج إلى أداء أفضل من اللاعبين داخل الملعب. وأكد أن الجماهير سترى الأهلي أفضل من الموسم الماضي.\n\nوانتهى ديربي جدة أمام الاتحاد بالتعادل بهدف لكل فريق. ورأى حامد أن التعادل لم يكن عادلاً قياساً بالفرص التي أتيحت للأهلي.\n\nورفع الأهلي رصيده إلى واحد وثلاثين نقطة في المركز الرابع، وبلغ رصيد الاتحاد تسعاً وعشرين نقطة في المركز الخامس.\n\nهل يقدم الأهلي أداءً أفضل في الجولات المقبلة؟\n\n#الأهلي #الاتحاد #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "ريان حامد يطمئن جماهير الأهلي",
-    "quelle_url": "https://www.sportksa.net/main/archives/508801"
+    "quelle_url": "https://www.sportksa.net/main/archives/508801",
+    "meta_id": "122118660753541897",
+    "published_at": "2026-12-12T15:39:43.952527+00:00"
   },
   {
     "id": "20261212-1635-1-ig-story",
@@ -23250,9 +23252,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261212-1635-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ريان حامد يطمئن جماهير الأهلي",
-    "quelle_url": "https://www.sportksa.net/main/archives/508801"
+    "quelle_url": "https://www.sportksa.net/main/archives/508801",
+    "meta_id": "17897719986621986",
+    "published_at": "2026-12-12T15:39:43.952527+00:00"
   },
   {
     "id": "20261212-1635-2-fb-feed",
@@ -23260,9 +23264,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261212-1635-2.png",
     "caption": "النصر يتفوق على الشباب في القيمة السوقية\n\nيلتقي الفريقان الليلة في ختام الجولة الخامسة عشرة من دوري روشن. وتبلغ قيمة لاعبي النصر نحو مئة وسبعة وثلاثين مليون يورو، مقابل نحو ستة وأربعين مليون يورو للاعبي الشباب.\n\nويتصدر جواو فيليكس قائمة النصر بقيمة ثلاثين مليون يورو، بينما يتصدر الشباب ياسين عدلي وريكاردو ماتياس بتسعة ملايين يورو لكل منهما.\n\nويحتل النصر المركز الثالث بأربع وثلاثين نقطة، والشباب السابع بعشرين نقطة.\n\nهل تحسم القيمة الأعلى مباراة الليلة لصالح النصر؟\n\n#النصر #الشباب #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يتفوق على الشباب في القيمة السوقية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508798"
+    "quelle_url": "https://www.sportksa.net/main/archives/508798",
+    "meta_id": "122118660987541897",
+    "published_at": "2026-12-12T15:39:43.952527+00:00"
   },
   {
     "id": "20261212-1635-2-ig-story",
@@ -23270,8 +23276,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261212-1635-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يتفوق على الشباب في القيمة السوقية",
-    "quelle_url": "https://www.sportksa.net/main/archives/508798"
+    "quelle_url": "https://www.sportksa.net/main/archives/508798",
+    "meta_id": "17898465813436266",
+    "published_at": "2026-12-12T15:39:43.952527+00:00"
   }
 ]
