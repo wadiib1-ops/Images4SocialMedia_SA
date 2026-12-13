@@ -23631,5 +23631,43 @@
     "quelle_url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%82%D9%84%D9%82-%D8%A8%D9%8A%D9%86-%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D9%85%D9%86%D8%AF%D8%B4-%D9%8A%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D9%88%D8%B9%D9%83%D8%A9-%D8%B5%D8%AD%D9%8A%D8%A9-778761",
     "meta_id": "18102097268112438",
     "published_at": "2026-12-13T09:40:11.031290+00:00"
+  },
+  {
+    "id": "20261213-sammel-0959-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261213-sammel-0959-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261213-sammel-0959.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-13T10:04:28Z",
+    "titel": "مندش في المستشفى ورئيس الشباب ينتقد حكم الديربي",
+    "quelle_url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%82%D9%84%D9%82-%D8%A8%D9%8A%D9%86-%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D9%85%D9%86%D8%AF%D8%B4-%D9%8A%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D9%88%D8%B9%D9%83%D8%A9-%D8%B5%D8%AD%D9%8A%D8%A9-778761",
+    "feed_ids": [
+      "20261213-1035-2-fb-feed",
+      "20261213-0635-1-fb-feed",
+      "20261213-0635-2-fb-feed",
+      "20261213-0835-1-fb-feed",
+      "20261213-1035-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261213-sammel-0959-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261213-sammel-0959-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261213-sammel-0959.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-13T10:04:28Z",
+    "titel": "مندش في المستشفى ورئيس الشباب ينتقد حكم الديربي",
+    "quelle_url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%82%D9%84%D9%82-%D8%A8%D9%8A%D9%86-%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D9%85%D9%86%D8%AF%D8%B4-%D9%8A%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D9%88%D8%B9%D9%83%D8%A9-%D8%B5%D8%AD%D9%8A%D8%A9-778761",
+    "feed_ids": [
+      "20261213-1035-2-fb-feed",
+      "20261213-0635-1-fb-feed",
+      "20261213-0635-2-fb-feed",
+      "20261213-0835-1-fb-feed",
+      "20261213-1035-1-fb-feed"
+    ]
   }
 ]
