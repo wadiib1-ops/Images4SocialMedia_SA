@@ -23937,7 +23937,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261213-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261213-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-13T22:03:41Z",
     "titel": "سبعة أهداف في شباك الاتحاد وجدل حوار كاربو ومصير المملكة أرينا",
     "quelle_url": "https://alsaudi.news/sports/1312/137774/",
@@ -23947,7 +23947,9 @@
       "20261213-2245-1-fb-feed",
       "20261213-2045-1-fb-feed",
       "20261213-2045-2-fb-feed"
-    ]
+    ],
+    "meta_id": "954717384273419",
+    "published_at": "2026-12-13T22:03:54.515638+00:00"
   },
   {
     "id": "20261213-sammel-2200-ig-reel",
@@ -23956,7 +23958,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261213-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261213-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-13T22:03:41Z",
     "titel": "سبعة أهداف في شباك الاتحاد وجدل حوار كاربو ومصير المملكة أرينا",
     "quelle_url": "https://alsaudi.news/sports/1312/137774/",
@@ -23966,6 +23968,8 @@
       "20261213-2245-1-fb-feed",
       "20261213-2045-1-fb-feed",
       "20261213-2045-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18174376642486058",
+    "published_at": "2026-12-13T22:03:54.515638+00:00"
   }
 ]
