@@ -3798,3 +3798,8 @@
 {"zeit": "14.12.2026 06:40:07", "aktion": "fehlgeschlagen", "beitrag": "20261214-0635-2-ig-story", "plattform": "instagram", "ergebnis": "fehler", "details": "Meta-Fehler HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AR7gjUsQNQfwwY_-PaREb-Z\"}}"}
 {"zeit": "14.12.2026 06:40:07", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1839 Einträge geprüft"}
 {"zeit": "14.12.2026 06:40:20", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1839 Einträge geprüft"}
+{"zeit": "14.12.2026 08:40:04", "aktion": "veröffentlicht", "beitrag": "20261214-0835-1-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122119076007541897"}
+{"zeit": "14.12.2026 08:40:37", "aktion": "veröffentlicht", "beitrag": "20261214-0835-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18229124551338633"}
+{"zeit": "14.12.2026 08:40:41", "aktion": "veröffentlicht", "beitrag": "20261214-0835-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122119076139541897"}
+{"zeit": "14.12.2026 08:41:48", "aktion": "veröffentlicht", "beitrag": "20261214-0835-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18064264049799161"}
+{"zeit": "14.12.2026 08:41:48", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1843 Einträge geprüft"}
