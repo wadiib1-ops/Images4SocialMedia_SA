@@ -24471,7 +24471,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261214-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261214-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-14T22:04:49Z",
     "titel": "مواعيد جديدة لعشرين مباراة في روشن وبوستيكوجلو يشيد بالفوز على الشباب",
     "quelle_url": "https://www.spl.com.sa/ar/news/spl-announces-changes-20-rsl-fixtures",
@@ -24481,7 +24481,9 @@
       "20261214-2235-2-fb-feed",
       "20261214-1840-1-fb-feed",
       "20261214-1840-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2917869061910781",
+    "published_at": "2026-12-14T22:05:08.421539+00:00"
   },
   {
     "id": "20261214-sammel-2200-ig-reel",
@@ -24490,7 +24492,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261214-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261214-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-14T22:04:49Z",
     "titel": "مواعيد جديدة لعشرين مباراة في روشن وبوستيكوجلو يشيد بالفوز على الشباب",
     "quelle_url": "https://www.spl.com.sa/ar/news/spl-announces-changes-20-rsl-fixtures",
@@ -24500,6 +24502,8 @@
       "20261214-2235-2-fb-feed",
       "20261214-1840-1-fb-feed",
       "20261214-1840-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18393723964237205",
+    "published_at": "2026-12-14T22:05:08.421539+00:00"
   }
 ]
