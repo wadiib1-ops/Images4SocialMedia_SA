@@ -24210,9 +24210,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-1435-1.png",
     "caption": "جالتييه يحذر لاعبي نيوم من قوة الشباب\n\nوصف مدرب نيوم الفرنسي منافسه الشباب بصاحب القدرات الكبيرة هجوميًا ودفاعيًا. يلتقي الفريقان الأربعاء في الجولة السادسة عشرة من دوري روشن.\n\nوأكد أنه شاهد أداء الشباب أمام النصر وأن فريقه يملك الإصرار للفوز. ولم يُفتح بعد مع الإدارة ملف الانتقالات الشتوية، ولدى الفريق عشرة لاعبين أجانب.\n\nوسيعود الإيفواري كوني والحارس بولكا في يناير بعد جراحتين.\n\nهل ينجح نيوم في مفاجأة الشباب يوم الأربعاء؟\n\n#نيوم #الشباب #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "جالتييه يحذر لاعبي نيوم من قوة الشباب",
-    "quelle_url": "https://arriyadiyah.com/907070"
+    "quelle_url": "https://arriyadiyah.com/907070",
+    "meta_id": "122119151835541897",
+    "published_at": "2026-12-14T13:40:05.207037+00:00"
   },
   {
     "id": "20261214-1435-1-ig-story",
@@ -24220,9 +24222,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-1435-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "جالتييه يحذر لاعبي نيوم من قوة الشباب",
-    "quelle_url": "https://arriyadiyah.com/907070"
+    "quelle_url": "https://arriyadiyah.com/907070",
+    "meta_id": "17932917537183864",
+    "published_at": "2026-12-14T13:40:05.207037+00:00"
   },
   {
     "id": "20261214-1435-2-fb-feed",
@@ -24230,9 +24234,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-1435-2.png",
     "caption": "اختبارات بدنية تحدد موقف ريوس مع الاتحاد\n\nيخضع الكولومبي ريتشارد ريوس لاعب وسط الاتحاد لاختبارات بدنية الإثنين. وتحدد النتيجة جاهزيته لمواجهة الرياض الخميس في دوري روشن.\n\nوكان قد تعرض لالتواء في الكاحل الأيسر أمام أبها نهاية أكتوبر. وشارك ريوس هذا الموسم في تسع مباريات وسجل هدفًا وصنع هدفين.\n\nويحتل الاتحاد المركز الخامس برصيد تسع وعشرين نقطة.\n\nهل يستعيد الاتحاد خدمات ريوس أمام الرياض؟\n\n#الاتحاد #ريوس #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "اختبارات بدنية تحدد موقف ريوس مع الاتحاد",
-    "quelle_url": "https://arriyadiyah.com/907072"
+    "quelle_url": "https://arriyadiyah.com/907072",
+    "meta_id": "122119152213541897",
+    "published_at": "2026-12-14T13:40:05.207037+00:00"
   },
   {
     "id": "20261214-1435-2-ig-story",
@@ -24240,8 +24246,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-1435-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "اختبارات بدنية تحدد موقف ريوس مع الاتحاد",
-    "quelle_url": "https://arriyadiyah.com/907072"
+    "quelle_url": "https://arriyadiyah.com/907072",
+    "meta_id": "18141078511786666",
+    "published_at": "2026-12-14T13:40:05.207037+00:00"
   }
 ]
