@@ -24119,7 +24119,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261214-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261214-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-14T10:04:12Z",
     "titel": "خمسة أندية للاستثمار وعودة ثلاثي الهلال ومارتينيز",
     "quelle_url": "https://www.aleqt.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-5-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D9%85%D8%B7%D8%B1%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%8880-%D8%AC%D9%87%D8%A9-%D8%AA%D8%A8%D8%AF%D9%8A-%D8%A7%D9%87%D8%AA%D9%85%D8%A7%D9%85%D9%87%D8%A7-17536",
@@ -24130,7 +24130,9 @@
       "20261214-0835-1-fb-feed",
       "20261214-0835-2-fb-feed",
       "20261214-0635-1-fb-feed"
-    ]
+    ],
+    "meta_id": "912200205285629",
+    "published_at": "2026-12-14T10:04:23.820430+00:00"
   },
   {
     "id": "20261214-sammel-1000-ig-reel",
@@ -24139,7 +24141,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261214-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261214-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-14T10:04:12Z",
     "titel": "خمسة أندية للاستثمار وعودة ثلاثي الهلال ومارتينيز",
     "quelle_url": "https://www.aleqt.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-5-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D9%85%D8%B7%D8%B1%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%8880-%D8%AC%D9%87%D8%A9-%D8%AA%D8%A8%D8%AF%D9%8A-%D8%A7%D9%87%D8%AA%D9%85%D8%A7%D9%85%D9%87%D8%A7-17536",
@@ -24150,6 +24152,8 @@
       "20261214-0835-1-fb-feed",
       "20261214-0835-2-fb-feed",
       "20261214-0635-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18387286771240553",
+    "published_at": "2026-12-14T10:04:23.820430+00:00"
   }
 ]
