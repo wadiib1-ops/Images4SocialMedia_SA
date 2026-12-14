@@ -24015,5 +24015,45 @@
     "titel": "وزير الرياضة: خمسة أندية سعودية مطروحة للاستثمار",
     "quelle_url": "https://www.aleqt.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-5-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D9%85%D8%B7%D8%B1%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%8880-%D8%AC%D9%87%D8%A9-%D8%AA%D8%A8%D8%AF%D9%8A-%D8%A7%D9%87%D8%AA%D9%85%D8%A7%D9%85%D9%87%D8%A7-17536",
     "error": "Meta-Fehler HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AR7gjUsQNQfwwY_-PaREb-Z\"}}"
+  },
+  {
+    "id": "20261214-0835-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-0835-1.png",
+    "caption": "الأهلي يستضيف الاتفاق الثلاثاء في الجولة السادسة عشرة\n\nتنطلق المباراة عند الثامنة والنصف مساءً بتوقيت الرياض على ملعب الإنماء في جدة.\n\nيدخل الأهلي اللقاء رابعًا برصيد واحد وثلاثين نقطة، ولم يخسر في آخر أربع مباريات، وفاز سبع مرات من سبع على أرضه.\n\nويحتل الاتفاق المركز السابع برصيد اثنتين وعشرين نقطة، ويملك الضيف أربعة انتصارات وتعادلين وخسارة واحدة خارج ملعبه.\n\nويتصدر إيفان توني هجوم الأهلي بثمانية عشر هدفًا في ثلاث عشرة مباراة.\n\nمن تتوقعون أن يخرج فائزًا من هذه المواجهة؟\n\n#دوري_روشن #الأهلي #الاتفاق",
+    "status": "now",
+    "titel": "الأهلي يستضيف الاتفاق الثلاثاء في الجولة السادسة عشرة",
+    "quelle_url": "https://ajel.sa/sports/j2l89rwsp"
+  },
+  {
+    "id": "20261214-0835-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-0835-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الأهلي يستضيف الاتفاق الثلاثاء في الجولة السادسة عشرة",
+    "quelle_url": "https://ajel.sa/sports/j2l89rwsp"
+  },
+  {
+    "id": "20261214-0835-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-0835-2.png",
+    "caption": "الدعيع: مباراة أبها أصعب على الهلال من النصر\n\nقال الدعيع إن مباراة أبها أصعب على الهلال من لقاء النصر.\n\nوذكر الخلود والفيصلي والرياض ضمن الفرق التي تقلقه أكثر من المباريات الكبرى، وأوضح أن الثقة المفرطة قد تحول لقاءات تبدو سهلة إلى اختبارات معقدة.\n\nوأبدى ثقته بتفوق الهلال على النصر بنسبة خمس وتسعين بالمئة.\n\nويتقاسم الهلال والنصر الصدارة برصيد سبع وثلاثين نقطة لكل منهما، وللهلال مباراة مؤجلة.\n\nهل تتفقون مع رأي الدعيع حول مباريات الفرق الأقل منافسة؟\n\n#الهلال #دوري_روشن #الدعيع",
+    "status": "now",
+    "titel": "الدعيع: مباراة أبها أصعب على الهلال من النصر",
+    "quelle_url": "https://www.kooora.com/كرة-قدم/أخبار/الدعيع-يفجرها-مباراة-النصر-ستكون-الأسهل/blt7330e6162ce30149"
+  },
+  {
+    "id": "20261214-0835-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-0835-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الدعيع: مباراة أبها أصعب على الهلال من النصر",
+    "quelle_url": "https://www.kooora.com/كرة-قدم/أخبار/الدعيع-يفجرها-مباراة-النصر-ستكون-الأسهل/blt7330e6162ce30149"
   }
 ]
