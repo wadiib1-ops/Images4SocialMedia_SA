@@ -24299,5 +24299,45 @@
     "quelle_url": "https://www.sportksa.net/main/archives/508847",
     "meta_id": "18113183792212383",
     "published_at": "2026-12-14T15:39:45.559126+00:00"
+  },
+  {
+    "id": "20261214-sammel-1600-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261214-sammel-1600-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261214-sammel-1600.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-14T16:04:07Z",
+    "titel": "فيفا يمنع الشباب والخلود وأحد من القيد.. والهلال يعرض موسمين على تمبكتي والدوسري",
+    "quelle_url": "https://www.sportksa.net/main/archives/508847",
+    "feed_ids": [
+      "20261214-1650-2-fb-feed",
+      "20261214-1330-1-fb-feed",
+      "20261214-1650-1-fb-feed",
+      "20261214-1435-1-fb-feed",
+      "20261214-1330-2-fb-feed",
+      "20261214-1435-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261214-sammel-1600-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261214-sammel-1600-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261214-sammel-1600.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-14T16:04:07Z",
+    "titel": "فيفا يمنع الشباب والخلود وأحد من القيد.. والهلال يعرض موسمين على تمبكتي والدوسري",
+    "quelle_url": "https://www.sportksa.net/main/archives/508847",
+    "feed_ids": [
+      "20261214-1650-2-fb-feed",
+      "20261214-1330-1-fb-feed",
+      "20261214-1650-1-fb-feed",
+      "20261214-1435-1-fb-feed",
+      "20261214-1330-2-fb-feed",
+      "20261214-1435-2-fb-feed"
+    ]
   }
 ]
