@@ -24391,5 +24391,25 @@
     "quelle_url": "https://ajel.sa/sports/d4x6ek57d",
     "meta_id": "17945423868392571",
     "published_at": "2026-12-14T17:44:07.072191+00:00"
+  },
+  {
+    "id": "20261214-2100-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-2100-1.png",
+    "caption": "الرابطة تعدّل مواعيد انطلاق عشرين مباراة في دوري روشن\n\nشمل التعديل مباريات من الجولة السادسة عشرة حتى الحادية والعشرين، إضافة إلى مباراة مؤجلة من الجولة التاسعة.\n\nوتمتد المواعيد المعدلة من الخامس عشر من ديسمبر حتى الثلاثين من يناير، مع تحديث بعض الملاعب.\n\nوأوضحت الرابطة أن القرار جاء وفق المتطلبات التشغيلية والترتيبات التنظيمية، وأنه تم إبلاغ الأندية.\n\nهل تؤثر المواعيد الجديدة على استعدادات الفرق؟\n\n#دوري_روشن #الرابطة #الكرة_السعودية",
+    "status": "now",
+    "titel": "الرابطة تعدّل مواعيد انطلاق عشرين مباراة في دوري روشن",
+    "quelle_url": "https://www.spl.com.sa/ar/news/spl-announces-changes-20-rsl-fixtures"
+  },
+  {
+    "id": "20261214-2100-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-2100-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الرابطة تعدّل مواعيد انطلاق عشرين مباراة في دوري روشن",
+    "quelle_url": "https://www.spl.com.sa/ar/news/spl-announces-changes-20-rsl-fixtures"
   }
 ]
