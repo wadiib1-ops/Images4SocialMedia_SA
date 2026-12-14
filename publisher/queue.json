@@ -24307,7 +24307,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261214-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261214-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-14T16:04:07Z",
     "titel": "فيفا يمنع الشباب والخلود وأحد من القيد.. والهلال يعرض موسمين على تمبكتي والدوسري",
     "quelle_url": "https://www.sportksa.net/main/archives/508847",
@@ -24318,7 +24318,9 @@
       "20261214-1435-1-fb-feed",
       "20261214-1330-2-fb-feed",
       "20261214-1435-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1800334954560648",
+    "published_at": "2026-12-14T16:04:24.059253+00:00"
   },
   {
     "id": "20261214-sammel-1600-ig-reel",
@@ -24327,7 +24329,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261214-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261214-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-14T16:04:07Z",
     "titel": "فيفا يمنع الشباب والخلود وأحد من القيد.. والهلال يعرض موسمين على تمبكتي والدوسري",
     "quelle_url": "https://www.sportksa.net/main/archives/508847",
@@ -24338,6 +24340,8 @@
       "20261214-1435-1-fb-feed",
       "20261214-1330-2-fb-feed",
       "20261214-1435-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18114017179925533",
+    "published_at": "2026-12-14T16:04:24.059253+00:00"
   }
 ]
