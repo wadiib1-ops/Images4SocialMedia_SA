@@ -24422,9 +24422,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-2235-1.png",
     "caption": "بوستيكوجلو: الفوز على الشباب الأبرز للنصر هذا العام\n\nوصف مدرب النصر آنج بوستيكوجلو الفوز على الشباب بهدفين مقابل هدف في الجولة الخامسة عشرة بأنه المحطة الأبرز للفريق هذا العام.\n\nوأشاد المدرب بإصرار اللاعبين بعد قلب التأخر إلى فوز، رغم مباراة سابقة في منتصف الأسبوع وإصابة مبكرة وراحة أطول للشباب.\n\nوأكد أن التحسن في الشوط الثاني حسم النتيجة، وطالب لاعبيه بالبناء على الفوز والتركيز على المباريات المقبلة.\n\nهل ترى أن هذا الفوز نقطة تحول في موسم النصر؟\n\n#النصر #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوجلو: الفوز على الشباب الأبرز للنصر هذا العام",
-    "quelle_url": "https://www.sportksa.net/main/archives/508857"
+    "quelle_url": "https://www.sportksa.net/main/archives/508857",
+    "meta_id": "122119235577541897",
+    "published_at": "2026-12-14T21:43:27.280818+00:00"
   },
   {
     "id": "20261214-2235-1-ig-story",
@@ -24432,9 +24434,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-2235-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوجلو: الفوز على الشباب الأبرز للنصر هذا العام",
-    "quelle_url": "https://www.sportksa.net/main/archives/508857"
+    "quelle_url": "https://www.sportksa.net/main/archives/508857",
+    "meta_id": "18104372054084590",
+    "published_at": "2026-12-14T21:43:27.280818+00:00"
   },
   {
     "id": "20261214-2235-2-fb-feed",
@@ -24442,9 +24446,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-2235-2.png",
     "caption": "النصر يدخل سباق التعاقد مع الموهبة السنغالية إبراهيما ديون\n\nبحسب تقارير إسبانية، يراقب النصر المهاجم الشاب بعد تألقه في كأس العالم للناشئين. ويبلغ اللاعب سبعة عشر عامًا ويلعب مع داكار السنغالي.\n\nوتهتم به أيضًا أندية برشلونة ومانشستر سيتي ونيوكاسل. وسجل ديون ثلاثة أهداف وصنع تمريرتين في البطولة، ولم تُحسم الصفقة بعد.\n\nهل ينجح النصر في ضم الموهبة السنغالية أمام هذه المنافسة؟\n\n#النصر #الانتقالات",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يدخل سباق التعاقد مع الموهبة السنغالية إبراهيما ديون",
-    "quelle_url": "https://www.sportksa.net/main/archives/508844"
+    "quelle_url": "https://www.sportksa.net/main/archives/508844",
+    "meta_id": "122119235871541897",
+    "published_at": "2026-12-14T21:43:27.280818+00:00"
   },
   {
     "id": "20261214-2235-2-ig-story",
@@ -24452,8 +24458,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-2235-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يدخل سباق التعاقد مع الموهبة السنغالية إبراهيما ديون",
-    "quelle_url": "https://www.sportksa.net/main/archives/508844"
+    "quelle_url": "https://www.sportksa.net/main/archives/508844",
+    "meta_id": "18137816671747346",
+    "published_at": "2026-12-14T21:43:27.280818+00:00"
   }
 ]
