@@ -24070,9 +24070,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-1045-1.png",
     "caption": "ثلاثي الهلال يعود إلى التدريبات قبل مواجهة أبها\n\nاستأنف الهلال تدريباته مساء الأحد في الرياض بعد عودة البعثة من مباراة الخلود.\n\nوشارك في المران ناصر الدوسري ومحمد العويس وسايمون بوابري بعد تعافيهم من الإصابة.\n\nيلتقي الهلال أبها الخميس ضمن الجولة السادسة عشرة من دوري روشن. ويدخل المباراة متصدرًا برصيد سبع وثلاثين نقطة، بينما يتذيل أبها الترتيب بخمس نقاط.\n\nهل يستعيد الهلال انتصاراته أمام أبها؟\n\n#دوري_روشن #الهلال #أبها",
-    "status": "now",
+    "status": "published",
     "titel": "ثلاثي الهلال يعود إلى التدريبات قبل مواجهة أبها",
-    "quelle_url": "https://www.sportksa.net/main/archives/508839"
+    "quelle_url": "https://www.sportksa.net/main/archives/508839",
+    "meta_id": "122119100721541897",
+    "published_at": "2026-12-14T09:40:41.092830+00:00"
   },
   {
     "id": "20261214-1045-1-ig-story",
@@ -24080,9 +24082,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-1045-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ثلاثي الهلال يعود إلى التدريبات قبل مواجهة أبها",
-    "quelle_url": "https://www.sportksa.net/main/archives/508839"
+    "quelle_url": "https://www.sportksa.net/main/archives/508839",
+    "meta_id": "17921178888516400",
+    "published_at": "2026-12-14T09:40:41.092830+00:00"
   },
   {
     "id": "20261214-1045-2-fb-feed",
@@ -24090,9 +24094,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-1045-2.png",
     "caption": "مارتينيز يعود إلى تدريبات النصر قبل مواجهة الفيحاء\n\nمنح الجهاز الطبي المدافع الإسباني إينيجو مارتينيز الضوء الأخضر للعودة إلى التدريبات الجماعية الكاملة.\n\nوكان اللاعب قد تعرض لكدمة في ركبته اليسرى أمام الحزم في الثامن والعشرين من نوفمبر.\n\nوقد يحصل على بضع دقائق أمام الفيحاء الأربعاء، لكن مشاركته أساسيًا مستبعدة تفاديًا لتجدد الإصابة. ويضع الجهاز الفني نصب عينيه نصف نهائي كأس السوبر أمام الخلود في العشرين من ديسمبر بالكويت.\n\nهل يمنح بوستيكوجلو مارتينيز دقائق أمام الفيحاء؟\n\n#دوري_روشن #النصر #الفيحاء",
-    "status": "now",
+    "status": "published",
     "titel": "مارتينيز يعود إلى تدريبات النصر قبل مواجهة الفيحاء",
-    "quelle_url": "https://www.goal.com/ar-sa/أخبار/خبر-سار-لدفاع-النصر--مارتينيز-يعود-للتدريبات-قبل-مواجهة-الفيحاء/blt94700902ae404dee"
+    "quelle_url": "https://www.goal.com/ar-sa/أخبار/خبر-سار-لدفاع-النصر--مارتينيز-يعود-للتدريبات-قبل-مواجهة-الفيحاء/blt94700902ae404dee",
+    "meta_id": "122119100967541897",
+    "published_at": "2026-12-14T09:40:41.092830+00:00"
   },
   {
     "id": "20261214-1045-2-ig-story",
@@ -24100,8 +24106,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-1045-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "مارتينيز يعود إلى تدريبات النصر قبل مواجهة الفيحاء",
-    "quelle_url": "https://www.goal.com/ar-sa/أخبار/خبر-سار-لدفاع-النصر--مارتينيز-يعود-للتدريبات-قبل-مواجهة-الفيحاء/blt94700902ae404dee"
+    "quelle_url": "https://www.goal.com/ar-sa/أخبار/خبر-سار-لدفاع-النصر--مارتينيز-يعود-للتدريبات-قبل-مواجهة-الفيحاء/blt94700902ae404dee",
+    "meta_id": "18136217860763440",
+    "published_at": "2026-12-14T09:40:41.092830+00:00"
   }
 ]
