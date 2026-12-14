@@ -24258,9 +24258,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-1650-1.png",
     "caption": "أكد مارينو بوسيتش، مدرب الأهلي، جاهزية فريقه لمواجهة الاتفاق في الجولة السادسة عشرة من دوري روشن.\n\nوشبّه المدرب الدوري بسباق الماراثون، وأوضح أن فريقه يسعى إلى الفوز والتعامل بجدية مع كل المباريات، رغم إرهاق ضغط المباريات هذا الأسبوع.\n\nوعبّر عن سعادته بعودة عدد من المصابين، وأقر بأن الفريق ما زال أمامه مجال للتطور.\n\nهل ينجح الأهلي في تجاوز الإرهاق وحسم المواجهة؟\n\n#الأهلي #دوري_روشن #الاتفاق",
-    "status": "now",
+    "status": "published",
     "titel": "بوسيتش: الأهلي جاهز لمواجهة الاتفاق رغم الإرهاق",
-    "quelle_url": "https://ajel.sa/sports/9c61tmbfz"
+    "quelle_url": "https://ajel.sa/sports/9c61tmbfz",
+    "meta_id": "122119177065541897",
+    "published_at": "2026-12-14T15:39:45.559126+00:00"
   },
   {
     "id": "20261214-1650-1-ig-story",
@@ -24268,9 +24270,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-1650-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بوسيتش: الأهلي جاهز لمواجهة الاتفاق رغم الإرهاق",
-    "quelle_url": "https://ajel.sa/sports/9c61tmbfz"
+    "quelle_url": "https://ajel.sa/sports/9c61tmbfz",
+    "meta_id": "18119072333227150",
+    "published_at": "2026-12-14T15:39:45.559126+00:00"
   },
   {
     "id": "20261214-1650-2-fb-feed",
@@ -24278,9 +24282,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261214-1650-2.png",
     "caption": "أدرج الاتحاد الدولي لكرة القدم «فيفا» ثلاثة أندية سعودية في قائمة الأندية الممنوعة من تسجيل لاعبين جدد، وهي الشباب والخلود وأحد.\n\nظهر اسم الشباب بعقوبتين منفصلتين، مدة كل منهما ثلاث فترات تسجيل، بدءًا من الحادي عشر من ديسمبر.\n\nويشمل المنع الخلود لثلاث فترات تسجيل منذ نهاية نوفمبر، وأحد لفترتي تسجيل منذ يوليو الماضي.\n\nهل تؤثر هذه العقوبات على خطط الأندية في الميركاتو؟\n\n#الشباب #الخلود #فيفا",
-    "status": "now",
+    "status": "published",
     "titel": "فيفا يدرج الشباب والخلود وأحد في قائمة منع القيد",
-    "quelle_url": "https://www.sportksa.net/main/archives/508847"
+    "quelle_url": "https://www.sportksa.net/main/archives/508847",
+    "meta_id": "122119177227541897",
+    "published_at": "2026-12-14T15:39:45.559126+00:00"
   },
   {
     "id": "20261214-1650-2-ig-story",
@@ -24288,8 +24294,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261214-1650-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "فيفا يدرج الشباب والخلود وأحد في قائمة منع القيد",
-    "quelle_url": "https://www.sportksa.net/main/archives/508847"
+    "quelle_url": "https://www.sportksa.net/main/archives/508847",
+    "meta_id": "18113183792212383",
+    "published_at": "2026-12-14T15:39:45.559126+00:00"
   }
 ]
