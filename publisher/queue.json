@@ -24560,9 +24560,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261215-0831-1.png",
     "caption": "بوستيكوجلو يستدعي ستة من لاعبي تحت 21 عامًا إلى تدريب النصر\n\nاستدعى مدرب النصر ستة لاعبين من فئة تحت 21 عامًا لحصة الاثنين، بعد راحة يوم أعقبت الفوز على الشباب.\n\nوغاب عن الحصة المدافع عبدالإله العمري والجناح كينجسلي كومان، وتوجها إلى العيادة الطبية لمتابعة التعافي من إصابتيهما.\n\nوتشير مصادر إلى أن إصابة العمري في العضلة الضامة، بينما يحتاج كومان إلى أربعة أسابيع بحسب النادي.\n\nوتمثل الحصة بداية التحضير لمواجهة الفيحاء الأربعاء في الجولة السادسة عشرة.\n\nمن يستحق فرصة اللعب مع الفريق الأول من هؤلاء الصاعدين؟\n\n#النصر #دوري_روشن #الكرة_السعودية",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوجلو يستدعي ستة من لاعبي تحت 21 عامًا إلى تدريب النصر",
-    "quelle_url": "https://arriyadiyah.com/907127"
+    "quelle_url": "https://arriyadiyah.com/907127",
+    "meta_id": "122119323063541897",
+    "published_at": "2026-12-15T07:41:29.669962+00:00"
   },
   {
     "id": "20261215-0831-1-ig-story",
@@ -24570,9 +24572,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261215-0831-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوجلو يستدعي ستة من لاعبي تحت 21 عامًا إلى تدريب النصر",
-    "quelle_url": "https://arriyadiyah.com/907127"
+    "quelle_url": "https://arriyadiyah.com/907127",
+    "meta_id": "18112187879363771",
+    "published_at": "2026-12-15T07:41:29.669962+00:00"
   },
   {
     "id": "20261215-0831-2-fb-feed",
@@ -24580,9 +24584,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261215-0831-2.png",
     "caption": "القادسية يسافر إلى القصيم بدون ثلاثة لاعبين\n\nغادر القادسية إلى القصيم لملاقاة الحزم في الجولة السادسة عشرة من دوري روشن، دون ناهيتان نانديز وعلي دياباتي وكريستوفر بونسو باه.\n\nوتقرر استبعاد الثلاثي لعدم اكتمال جاهزيتهم البدنية والفنية.\n\nوأدى الفريق حصة خفيفة في الخبر بقيادة المدرب بريندان رودجرز، قبل التوجه إلى مطار الملك فهد.\n\nويحتل القادسية المركز الثالث برصيد أربعة وثلاثين نقطة، بينما يقف الحزم في المركز الرابع عشر بثلاث عشرة نقطة.\n\nهل يؤثر غياب هؤلاء اللاعبين على حظوظ القادسية؟\n\n#القادسية #دوري_روشن #الكرة_السعودية",
-    "status": "now",
+    "status": "published",
     "titel": "القادسية يسافر إلى القصيم بدون ثلاثة لاعبين",
-    "quelle_url": "https://arriyadiyah.com/907102"
+    "quelle_url": "https://arriyadiyah.com/907102",
+    "meta_id": "122119323573541897",
+    "published_at": "2026-12-15T07:41:29.669962+00:00"
   },
   {
     "id": "20261215-0831-2-ig-story",
@@ -24590,8 +24596,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261215-0831-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "القادسية يسافر إلى القصيم بدون ثلاثة لاعبين",
-    "quelle_url": "https://arriyadiyah.com/907102"
+    "quelle_url": "https://arriyadiyah.com/907102",
+    "meta_id": "18443144011196662",
+    "published_at": "2026-12-15T07:41:29.669962+00:00"
   }
 ]
