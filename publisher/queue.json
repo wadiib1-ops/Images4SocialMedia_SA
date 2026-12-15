@@ -24983,7 +24983,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261215-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261215-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-15T22:04:57Z",
     "titel": "القادسية يكتسح الحزم والأهلي يتجاوز الاتفاق وإشادة كونكاكاف بمونديال السعودية",
     "quelle_url": "https://ajel.sa/sports/bev664hsa",
@@ -24993,7 +24993,9 @@
       "20261215-2035-2-fb-feed",
       "20261215-1835-2-fb-feed",
       "20261215-2235-1-fb-feed"
-    ]
+    ],
+    "meta_id": "2095736447772417",
+    "published_at": "2026-12-15T22:06:15.452256+00:00"
   },
   {
     "id": "20261215-sammel-2200-ig-reel",
@@ -25002,7 +25004,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261215-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261215-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-15T22:04:57Z",
     "titel": "القادسية يكتسح الحزم والأهلي يتجاوز الاتفاق وإشادة كونكاكاف بمونديال السعودية",
     "quelle_url": "https://ajel.sa/sports/bev664hsa",
@@ -25012,6 +25014,8 @@
       "20261215-2035-2-fb-feed",
       "20261215-1835-2-fb-feed",
       "20261215-2235-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18123904247084343",
+    "published_at": "2026-12-15T22:06:15.452256+00:00"
   }
 ]
