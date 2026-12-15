@@ -24821,7 +24821,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261215-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261215-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-15T16:04:14Z",
     "titel": "الاتحاد يتصدر الحوكمة وشهادة كويتية لمونديال السعودية وغيابات النصر أمام الفيحاء",
     "quelle_url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%81%D9%8A-%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-779038",
@@ -24831,7 +24831,9 @@
       "20261215-1435-2-fb-feed",
       "20261215-1235-2-fb-feed",
       "20261215-1735-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1510487037674029",
+    "published_at": "2026-12-15T16:04:32.687246+00:00"
   },
   {
     "id": "20261215-sammel-1600-ig-reel",
@@ -24840,7 +24842,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261215-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261215-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-15T16:04:14Z",
     "titel": "الاتحاد يتصدر الحوكمة وشهادة كويتية لمونديال السعودية وغيابات النصر أمام الفيحاء",
     "quelle_url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%81%D9%8A-%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-779038",
@@ -24850,6 +24852,8 @@
       "20261215-1435-2-fb-feed",
       "20261215-1235-2-fb-feed",
       "20261215-1735-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18108261662384421",
+    "published_at": "2026-12-15T16:04:32.687246+00:00"
   }
 ]
