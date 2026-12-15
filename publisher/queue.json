@@ -24657,7 +24657,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261215-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261215-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-15T10:06:56Z",
     "titel": "بلو فايف سدرة يحسم الاستحواذ على الاتحاد وبوستيكوجلو يستدعي شباب النصر",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B5%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9--%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A8%D9%84%D9%88-%D9%81%D8%A7%D9%8A%D9%81-%D9%8A%D8%AD%D8%B3%D9%85-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF/blta01a04eab7da129b",
@@ -24668,7 +24668,9 @@
       "20261215-0640-2-fb-feed",
       "20261215-1031-2-fb-feed",
       "20261215-1031-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1662447838060122",
+    "published_at": "2026-12-15T10:07:07.441525+00:00"
   },
   {
     "id": "20261215-sammel-1000-ig-reel",
@@ -24677,7 +24679,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261215-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261215-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-15T10:06:56Z",
     "titel": "بلو فايف سدرة يحسم الاستحواذ على الاتحاد وبوستيكوجلو يستدعي شباب النصر",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B5%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9--%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A8%D9%84%D9%88-%D9%81%D8%A7%D9%8A%D9%81-%D9%8A%D8%AD%D8%B3%D9%85-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF/blta01a04eab7da129b",
@@ -24688,6 +24690,8 @@
       "20261215-0640-2-fb-feed",
       "20261215-1031-2-fb-feed",
       "20261215-1031-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18092693387291570",
+    "published_at": "2026-12-15T10:07:07.441525+00:00"
   }
 ]
