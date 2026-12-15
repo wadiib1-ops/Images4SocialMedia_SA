@@ -24862,9 +24862,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261215-1835-1.png",
     "caption": "حقق القادسية فوزًا كبيرًا على مضيفه الحزم بستة أهداف مقابل هدف في الرس، ضمن الجولة السادسة عشرة من دوري روشن.\n\nسجل الكولومبي كينونيس ثلاثية في الدقائق الرابعة والثامنة والثلاثين والرابعة والستين، وأضاف ريتيغي وناتشو وعبدالله السالم بقية الأهداف، فيما سجل دياكيتي هدف الحزم الوحيد.\n\nورفع القادسية رصيده إلى أربعة وثلاثين نقطة في المركز الثالث، بفارق ثلاث نقاط عن المتصدر الهلال، بينما بقي الحزم عند ثلاث عشرة نقطة.\n\nهل ينافس القادسية الهلال على اللقب حتى نهاية الموسم؟\n\n#دوري_روشن #القادسية #الحزم",
-    "status": "now",
+    "status": "published",
     "titel": "القادسية يكتسح الحزم بستة أهداف مقابل هدف",
-    "quelle_url": "https://ajel.sa/sports/bev664hsa"
+    "quelle_url": "https://ajel.sa/sports/bev664hsa",
+    "meta_id": "122119435551541897",
+    "published_at": "2026-12-15T17:39:36.626870+00:00"
   },
   {
     "id": "20261215-1835-1-ig-story",
@@ -24872,9 +24874,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261215-1835-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "القادسية يكتسح الحزم بستة أهداف مقابل هدف",
-    "quelle_url": "https://ajel.sa/sports/bev664hsa"
+    "quelle_url": "https://ajel.sa/sports/bev664hsa",
+    "meta_id": "18007227767808640",
+    "published_at": "2026-12-15T17:39:36.626870+00:00"
   },
   {
     "id": "20261215-1835-2-fb-feed",
@@ -24882,9 +24886,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261215-1835-2.png",
     "caption": "قال محمود نديم أصلو، الأمين العام لنادي فنربخشة التركي، إن مفاوضات انتقال الجناح كرم أكتوركوغلو إلى نيوم في الميركاتو الشتوي باتت في مراحلها النهائية.\n\nوأوضح أن الاتفاق مع إدارة نيوم اقترب من الصيغة النهائية، ولم يتبق سوى تفاصيل بسيطة قبل الإعلان الرسمي عن الصفقة. وامتنع النادي التركي عن الكشف عن قيمتها المالية بسبب بنود السرية.\n\nويلعب أكتوركوغلو جناحًا أيسر، ويجيد أيضًا اللعب في الرواق الأيمن.\n\nكيف ترون إضافة الجناح التركي إلى هجوم نيوم؟\n\n#نيوم #الميركاتو #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "أكتوركوغلو يقترب من نيوم في الميركاتو الشتوي",
-    "quelle_url": "https://ajel.sa/sports/7bzzofneg"
+    "quelle_url": "https://ajel.sa/sports/7bzzofneg",
+    "meta_id": "122119435785541897",
+    "published_at": "2026-12-15T17:39:36.626870+00:00"
   },
   {
     "id": "20261215-1835-2-ig-story",
@@ -24892,8 +24898,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261215-1835-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "أكتوركوغلو يقترب من نيوم في الميركاتو الشتوي",
-    "quelle_url": "https://ajel.sa/sports/7bzzofneg"
+    "quelle_url": "https://ajel.sa/sports/7bzzofneg",
+    "meta_id": "17959581003037218",
+    "published_at": "2026-12-15T17:39:36.626870+00:00"
   }
 ]
