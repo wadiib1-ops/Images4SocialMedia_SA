@@ -24796,9 +24796,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261215-1735-1.png",
     "caption": "وقعت رابطة الدوري السعودي للمحترفين مذكرة تفاهم مع جامعة الأميرة نورة بنت عبدالرحمن، ممثلة بعمادة شؤون الطالبات.\n\nتهدف المذكرة إلى تعزيز مشاركة الطالبات والخريجات في القطاع الرياضي عبر التدريب والتأهيل المهني والفعاليات الرياضية والأعمال التطوعية.\n\nكما تشمل تبادل الخبرات وتنظيم ورش العمل والبرامج المتخصصة، ضمن توجه الرابطة لتوسيع أثرها المجتمعي.\n\nما رأيكم في دعم الكفاءات الوطنية في القطاع الرياضي؟\n\n#الدوري_السعودي #دوري_روشن #الرابطة",
-    "status": "now",
+    "status": "published",
     "titel": "الرابطة توقع مذكرة تفاهم مع جامعة الأميرة نورة",
-    "quelle_url": "https://www.spl.com.sa/ar/news/spl-princess-nourah-university-sign-memorandum-of-understanding"
+    "quelle_url": "https://www.spl.com.sa/ar/news/spl-princess-nourah-university-sign-memorandum-of-understanding",
+    "meta_id": "122119412937541897",
+    "published_at": "2026-12-15T15:39:55.213576+00:00"
   },
   {
     "id": "20261215-1735-1-ig-story",
@@ -24806,8 +24808,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261215-1735-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الرابطة توقع مذكرة تفاهم مع جامعة الأميرة نورة",
-    "quelle_url": "https://www.spl.com.sa/ar/news/spl-princess-nourah-university-sign-memorandum-of-understanding"
+    "quelle_url": "https://www.spl.com.sa/ar/news/spl-princess-nourah-university-sign-memorandum-of-understanding",
+    "meta_id": "18065296454546832",
+    "published_at": "2026-12-15T15:39:55.213576+00:00"
   }
 ]
