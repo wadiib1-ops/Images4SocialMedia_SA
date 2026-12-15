@@ -24958,9 +24958,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261215-2235-1.png",
     "caption": "يحل الاتحاد ضيفًا على الرياض مساء الخميس ضمن الجولة السادسة عشرة من دوري روشن، عند السادسة إلا ربعًا.\n\nيدخل الاتحاد المباراة في المركز الخامس برصيد تسع وعشرين نقطة، بينما يحتل الرياض المركز الخامس عشر برصيد ثلاث عشرة نقطة.\n\nويتصدر يوسف النصيري هدافي الاتحاد بعشرة أهداف في أربع عشرة مباراة، وفاز الاتحاد في ست من آخر سبع مواجهات بين الفريقين. أما الرياض فجمع نقطة واحدة من آخر أربع جولات ويبحث عن أول فوز.\n\nكيف تتوقعون نتيجة المباراة؟\n\n#دوري_روشن #الاتحاد #الرياض",
-    "status": "now",
+    "status": "published",
     "titel": "الاتحاد ضيف الرياض الخميس في دوري روشن",
-    "quelle_url": "https://ajel.sa/sports/oy9mth3he"
+    "quelle_url": "https://ajel.sa/sports/oy9mth3he",
+    "meta_id": "122119474323541897",
+    "published_at": "2026-12-15T21:37:42.297920+00:00"
   },
   {
     "id": "20261215-2235-1-ig-story",
@@ -24968,8 +24970,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261215-2235-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الاتحاد ضيف الرياض الخميس في دوري روشن",
-    "quelle_url": "https://ajel.sa/sports/oy9mth3he"
+    "quelle_url": "https://ajel.sa/sports/oy9mth3he",
+    "meta_id": "17995733817084339",
+    "published_at": "2026-12-15T21:37:42.297920+00:00"
   }
 ]
