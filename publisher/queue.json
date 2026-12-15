@@ -24649,5 +24649,45 @@
     "quelle_url": "https://ajel.sa/sports/6zddh256u",
     "meta_id": "18502601221102178",
     "published_at": "2026-12-15T09:38:30.857480+00:00"
+  },
+  {
+    "id": "20261215-sammel-1000-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261215-sammel-1000-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261215-sammel-1000.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-15T10:06:56Z",
+    "titel": "بلو فايف سدرة يحسم الاستحواذ على الاتحاد وبوستيكوجلو يستدعي شباب النصر",
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B5%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9--%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A8%D9%84%D9%88-%D9%81%D8%A7%D9%8A%D9%81-%D9%8A%D8%AD%D8%B3%D9%85-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF/blta01a04eab7da129b",
+    "feed_ids": [
+      "20261215-0640-1-fb-feed",
+      "20261215-0831-1-fb-feed",
+      "20261215-0831-2-fb-feed",
+      "20261215-0640-2-fb-feed",
+      "20261215-1031-2-fb-feed",
+      "20261215-1031-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261215-sammel-1000-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261215-sammel-1000-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261215-sammel-1000.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-15T10:06:56Z",
+    "titel": "بلو فايف سدرة يحسم الاستحواذ على الاتحاد وبوستيكوجلو يستدعي شباب النصر",
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B5%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9--%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A8%D9%84%D9%88-%D9%81%D8%A7%D9%8A%D9%81-%D9%8A%D8%AD%D8%B3%D9%85-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF/blta01a04eab7da129b",
+    "feed_ids": [
+      "20261215-0640-1-fb-feed",
+      "20261215-0831-1-fb-feed",
+      "20261215-0831-2-fb-feed",
+      "20261215-0640-2-fb-feed",
+      "20261215-1031-2-fb-feed",
+      "20261215-1031-1-fb-feed"
+    ]
   }
 ]
