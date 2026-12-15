@@ -24910,9 +24910,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261215-2035-1.png",
     "caption": "حسم الأهلي مواجهته أمام ضيفه الاتفاق بثلاثة أهداف مقابل هدف، مساء الثلاثاء، ضمن الجولة السادسة عشرة من دوري روشن.\n\nافتتح ماتيوس جونسالفيس التسجيل بتسديدة قوية، وأضاف جالينو الهدف الثاني، ثم قلّص جاك هيندري الفارق للاتفاق قبل الاستراحة.\n\nوفي الدقائق الأخيرة ألغى الحكم هدفًا للاتفاق، واحتسب ركلة جزاء للأهلي سجل منها الإنجليزي إيفان توني الهدف الثالث، ليصعد الفريق إلى المركز الرابع.\n\nما أبرز ما ميّز أداء الأهلي في هذه المباراة؟\n\n#دوري_روشن #الأهلي #الاتفاق",
-    "status": "now",
+    "status": "published",
     "titel": "الأهلي يتغلب على الاتفاق بثلاثة أهداف مقابل هدف",
-    "quelle_url": "https://www.sportksa.net/main/archives/508880"
+    "quelle_url": "https://www.sportksa.net/main/archives/508880",
+    "meta_id": "122119457961541897",
+    "published_at": "2026-12-15T19:41:25.493262+00:00"
   },
   {
     "id": "20261215-2035-1-ig-story",
@@ -24920,9 +24922,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261215-2035-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الأهلي يتغلب على الاتفاق بثلاثة أهداف مقابل هدف",
-    "quelle_url": "https://www.sportksa.net/main/archives/508880"
+    "quelle_url": "https://www.sportksa.net/main/archives/508880",
+    "meta_id": "18126438421956010",
+    "published_at": "2026-12-15T19:41:25.493262+00:00"
   },
   {
     "id": "20261215-2035-2-fb-feed",
@@ -24930,9 +24934,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261215-2035-2.png",
     "caption": "اطّلع وزير الرياضة الأمير عبدالعزيز بن تركي الفيصل ورئيس اتحاد كونكاكاف فيكتور مونتالياني، الثلاثاء، على مستجدات تطوير ملعب مدينة الملك فهد الرياضية في الرياض.\n\nوقال مونتالياني إن ما شاهده يعكس قوة استعداد السعودية لاستضافة كأس العالم ألفين وأربعة وثلاثين، وإنه لا يشك في أن المملكة جاهزة وفي الاتجاه الصحيح.\n\nودعا جماهير الكرة حول العالم إلى زيارة المملكة قبل انطلاق البطولة، مشيدًا بشغف الجماهير السعودية وحفاوة الاستقبال.\n\nهل يعزز هذا التقييم ثقة الجماهير بتنظيم مونديال ألفين وأربعة وثلاثين؟\n\n#كونكاكاف #السعودية #ملعب_الملك_فهد",
-    "status": "now",
+    "status": "published",
     "titel": "رئيس كونكاكاف يشيد باستعداد السعودية لمونديال ألفين وأربعة وثلاثين",
-    "quelle_url": "https://www.sportksa.net/main/archives/508877"
+    "quelle_url": "https://www.sportksa.net/main/archives/508877",
+    "meta_id": "122119458171541897",
+    "published_at": "2026-12-15T19:41:25.493262+00:00"
   },
   {
     "id": "20261215-2035-2-ig-story",
@@ -24940,8 +24946,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261215-2035-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "رئيس كونكاكاف يشيد باستعداد السعودية لمونديال ألفين وأربعة وثلاثين",
-    "quelle_url": "https://www.sportksa.net/main/archives/508877"
+    "quelle_url": "https://www.sportksa.net/main/archives/508877",
+    "meta_id": "18085281935598040",
+    "published_at": "2026-12-15T19:41:25.493262+00:00"
   }
 ]
