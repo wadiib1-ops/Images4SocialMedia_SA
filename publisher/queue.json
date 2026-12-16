@@ -25260,9 +25260,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261216-1640-1.png",
     "caption": "ليتش يبعد باري عن قائمة الشباب أمام نيوم\n\nاستبعد المدرب الألماني توماس ليتش السنغالي الشاب مامادو تييرنو باري من قائمة الأجانب الثمانية.\n\nويخوض الشباب مواجهة نيوم ضمن الجولة السادسة عشرة من دوري روشن.\n\nوضمت القائمة كاراسكو ودياو وبراونهيل وبارتي وعدلي وبودينس وماتياس ومارتينيز.\n\nيسعى الشباب إلى استعادة الانتصارات بعد الخسارة أمام النصر، ويحتل الفريق المركز الثامن برصيد عشرين نقطة.\n\nهل يكفي هذا الاختيار لعودة الشباب إلى الفوز؟\n\n#الشباب #نيوم #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "ليتش يبعد باري عن قائمة الشباب أمام نيوم",
-    "quelle_url": "https://arriyadiyah.com/907230"
+    "quelle_url": "https://arriyadiyah.com/907230",
+    "meta_id": "122119687353541897",
+    "published_at": "2026-12-16T15:40:17.930125+00:00"
   },
   {
     "id": "20261216-1640-1-ig-story",
@@ -25270,9 +25272,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261216-1640-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ليتش يبعد باري عن قائمة الشباب أمام نيوم",
-    "quelle_url": "https://arriyadiyah.com/907230"
+    "quelle_url": "https://arriyadiyah.com/907230",
+    "meta_id": "18116987120186394",
+    "published_at": "2026-12-16T15:40:17.930125+00:00"
   },
   {
     "id": "20261216-1640-2-fb-feed",
@@ -25280,9 +25284,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261216-1640-2.png",
     "caption": "سيماكان وعواد أمان يتلقيان العلاج قبل مواجهة الفيحاء\n\nخضع الفرنسي محمد سيماكان وعواد أمان لجلسة علاجية في عيادة النصر الطبية.\n\nوأنهى زملاؤهما الحصة الأخيرة استعدادًا للقاء الفيحاء في الجولة السادسة عشرة.\n\nيعاني سيماكان من شد عضلي، ويشكو عواد من إصابة في المفصل، وسيجريان اختبارات طبية لتحديد إمكانية مشاركتهما في المباراة.\n\nواختار المدرب بوستيكوجلو قائمة من اثنين وعشرين لاعبًا للمواجهة.\n\nهل يغيب سيماكان وعواد عن مباراة الفيحاء؟\n\n#النصر #الفيحاء #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "سيماكان وعواد أمان يتلقيان العلاج قبل مواجهة الفيحاء",
-    "quelle_url": "https://arriyadiyah.com/907181"
+    "quelle_url": "https://arriyadiyah.com/907181",
+    "meta_id": "122119687521541897",
+    "published_at": "2026-12-16T15:40:17.930125+00:00"
   },
   {
     "id": "20261216-1640-2-ig-story",
@@ -25290,8 +25296,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261216-1640-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "سيماكان وعواد أمان يتلقيان العلاج قبل مواجهة الفيحاء",
-    "quelle_url": "https://arriyadiyah.com/907181"
+    "quelle_url": "https://arriyadiyah.com/907181",
+    "meta_id": "18085067810561753",
+    "published_at": "2026-12-16T15:40:17.930125+00:00"
   }
 ]
