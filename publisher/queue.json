@@ -25396,9 +25396,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261216-2035-1.png",
     "caption": "فاز النصر على مضيفه الفيحاء بأربعة أهداف مقابل هدفين في الجولة السادسة عشرة من دوري روشن.\n\nافتتح سيماكان التسجيل في الدقيقة الثامنة وأضاف كوستا الهدف الثاني في الخامسة والثلاثين، وقلّص ماركيز الفارق للفيحاء قبل نهاية الشوط الأول.\n\nوفي الشوط الثاني سجّل رونالدو هدفين في الدقيقتين السادسة والستين والثانية والثمانين.\n\nورفع النصر رصيده إلى سبع وثلاثين نقطة في المركز الثالث، وحقق فوزه الثامن تواليًا على الفيحاء في المواجهات المباشرة.\n\nهل يواصل النصر مطاردة الهلال على القمة؟\n\n#دوري_روشن #النصر #الفيحاء",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يهزم الفيحاء بأربعة أهداف مقابل هدفين",
-    "quelle_url": "https://ajel.sa/sports/d5w5q90r3"
+    "quelle_url": "https://ajel.sa/sports/d5w5q90r3",
+    "meta_id": "122119723575541897",
+    "published_at": "2026-12-16T19:40:20.941638+00:00"
   },
   {
     "id": "20261216-2035-1-ig-story",
@@ -25406,9 +25408,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261216-2035-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "النصر يهزم الفيحاء بأربعة أهداف مقابل هدفين",
-    "quelle_url": "https://ajel.sa/sports/d5w5q90r3"
+    "quelle_url": "https://ajel.sa/sports/d5w5q90r3",
+    "meta_id": "18120002453271966",
+    "published_at": "2026-12-16T19:40:20.941638+00:00"
   },
   {
     "id": "20261216-2035-2-fb-feed",
@@ -25416,9 +25420,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261216-2035-2.png",
     "caption": "قلب الخلود تأخره أمام مضيفه الفتح إلى فوز بهدفين مقابل هدف في الجولة السادسة عشرة من دوري روشن.\n\nتقدم الفتح عبر هاراسلين في الدقيقة الخامسة والثلاثين، وعادل غوغا للخلود في الدقيقة الحادية والسبعين.\n\nوحسم كوبا دا كوستا الفوز بهدف في الدقيقة التاسعة والثمانين.\n\nورفع الخلود رصيده إلى عشرين نقطة في المركز التاسع، بينما تجمّد الفتح عند تسع نقاط في المركز السابع عشر.\n\nهل يواصل الخلود سلسلة اللاهزيمة في الجولات المقبلة؟\n\n#دوري_روشن #الخلود #الفتح",
-    "status": "now",
+    "status": "published",
     "titel": "الخلود يقلب تأخره أمام الفتح إلى فوز بهدفين مقابل هدف",
-    "quelle_url": "https://ajel.sa/sports/pc5gzxqmh"
+    "quelle_url": "https://ajel.sa/sports/pc5gzxqmh",
+    "meta_id": "122119723755541897",
+    "published_at": "2026-12-16T19:40:20.941638+00:00"
   },
   {
     "id": "20261216-2035-2-ig-story",
@@ -25426,8 +25432,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261216-2035-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الخلود يقلب تأخره أمام الفتح إلى فوز بهدفين مقابل هدف",
-    "quelle_url": "https://ajel.sa/sports/pc5gzxqmh"
+    "quelle_url": "https://ajel.sa/sports/pc5gzxqmh",
+    "meta_id": "18142830811728548",
+    "published_at": "2026-12-16T19:40:20.941638+00:00"
   }
 ]
