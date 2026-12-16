@@ -25493,7 +25493,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261216-sammel-2201-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261216-sammel-2201.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-16T22:04:41Z",
     "titel": "النصر والشباب برباعية وريمونتادا الخلود والقادسية إلى السوبر",
     "quelle_url": "https://ajel.sa/sports/d5w5q90r3",
@@ -25504,7 +25504,9 @@
       "20261216-1840-2-fb-feed",
       "20261216-2235-1-fb-feed",
       "20261216-2235-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1480160636919427",
+    "published_at": "2026-12-16T22:05:20.815934+00:00"
   },
   {
     "id": "20261216-sammel-2201-ig-reel",
@@ -25513,7 +25515,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261216-sammel-2201-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261216-sammel-2201.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-16T22:04:41Z",
     "titel": "النصر والشباب برباعية وريمونتادا الخلود والقادسية إلى السوبر",
     "quelle_url": "https://ajel.sa/sports/d5w5q90r3",
@@ -25524,6 +25526,8 @@
       "20261216-1840-2-fb-feed",
       "20261216-2235-1-fb-feed",
       "20261216-2235-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18099469937680350",
+    "published_at": "2026-12-16T22:05:20.815934+00:00"
   }
 ]
