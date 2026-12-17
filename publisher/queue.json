@@ -25577,5 +25577,45 @@
     "quelle_url": "https://ajel.sa/sports/d92tmet7w",
     "meta_id": "17917029276298314",
     "published_at": "2026-12-17T05:43:28.573523+00:00"
+  },
+  {
+    "id": "20261217-0832-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261217-0832-1.png",
+    "caption": "الاتحاد يتجه إلى «أمبرو» بدلًا من «نايكي»\n\nتتجه إدارة شركة نادي الاتحاد إلى التعاقد مع شركة «أمبرو» لتصميم وتوريد أطقم الفريق الأول، لتحل محل «نايكي» بدءًا من الموسم المقبل.\n\nويشمل التوجه مجموعة خاصة بمئوية النادي تستلهم هويته التاريخية وأبرز محطات مسيرته.\n\nوكان الاتحاد قد ارتبط بـ«نايكي» خمسة مواسم متتالية.\n\nما رأيكم في تغيير الشركة المصنعة لأطقم الاتحاد؟\n\n#الاتحاد #دوري_روشن #الكرة_السعودية",
+    "status": "now",
+    "titel": "الاتحاد يتجه إلى «أمبرو» بدلًا من «نايكي»",
+    "quelle_url": "https://www.arriyadiyah.com/907280/"
+  },
+  {
+    "id": "20261217-0832-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261217-0832-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الاتحاد يتجه إلى «أمبرو» بدلًا من «نايكي»",
+    "quelle_url": "https://www.arriyadiyah.com/907280/"
+  },
+  {
+    "id": "20261217-0832-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261217-0832-2.png",
+    "caption": "الشراري يخضع لفحص بالأشعة بعد إصابته أمام الفيحاء\n\nيخضع مدافع النصر نادر الشراري لفحص بالأشعة، الخميس، لتحديد حجم إصابته في العضلة الضامة.\n\nوكان قد بدأ مباراة الفيحاء وغادر الملعب مصابًا في الشوط الأول، بينما فاز النصر بأربعة أهداف مقابل هدفين.\n\nومنح المدرب بوستيكوجلو اللاعبين إجازة يوم واحد، على أن تُستأنف التدريبات الجمعة، قبل السفر إلى الكويت لخوض كأس السوبر السعودي.\n\nهل سيؤثر غياب الشراري على دفاع النصر في السوبر؟\n\n#النصر #دوري_روشن #الكرة_السعودية",
+    "status": "now",
+    "titel": "الشراري يخضع لفحص بالأشعة بعد إصابته أمام الفيحاء",
+    "quelle_url": "https://www.arriyadiyah.com/907290/"
+  },
+  {
+    "id": "20261217-0832-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261217-0832-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الشراري يخضع لفحص بالأشعة بعد إصابته أمام الفيحاء",
+    "quelle_url": "https://www.arriyadiyah.com/907290/"
   }
 ]
