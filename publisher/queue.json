@@ -26031,7 +26031,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261217-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261217-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-17T22:05:09Z",
     "titel": "فوز قاتل للهلال على أبها وثنائية النصيري تقود الاتحاد",
     "quelle_url": "https://ajel.sa/sports/2ma2u0imq",
@@ -26042,7 +26042,9 @@
       "20261217-1835-1-fb-feed",
       "20261217-2040-2-fb-feed",
       "20261217-2232-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1900462841673855",
+    "published_at": "2026-12-17T22:05:30.054389+00:00"
   },
   {
     "id": "20261217-sammel-2200-ig-reel",
@@ -26051,7 +26053,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261217-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261217-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-17T22:05:09Z",
     "titel": "فوز قاتل للهلال على أبها وثنائية النصيري تقود الاتحاد",
     "quelle_url": "https://ajel.sa/sports/2ma2u0imq",
@@ -26062,6 +26064,8 @@
       "20261217-1835-1-fb-feed",
       "20261217-2040-2-fb-feed",
       "20261217-2232-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18124970486062475",
+    "published_at": "2026-12-17T22:05:30.054389+00:00"
   }
 ]
