@@ -26023,5 +26023,45 @@
     "quelle_url": "https://www.kooora.com/كرة-قدم/أخبار/فيديو-يحدث-لأول-مرة--اشتباك-بالأيدي-بين-ثنائي-الهلال-بعد-الفوز-على-أبها/blt04585cada2a4a8ea",
     "meta_id": "17901532407614477",
     "published_at": "2026-12-17T21:40:29.099783+00:00"
+  },
+  {
+    "id": "20261217-sammel-2200-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261217-sammel-2200-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261217-sammel-2200.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-17T22:05:09Z",
+    "titel": "فوز قاتل للهلال على أبها وثنائية النصيري تقود الاتحاد",
+    "quelle_url": "https://ajel.sa/sports/2ma2u0imq",
+    "feed_ids": [
+      "20261217-2040-1-fb-feed",
+      "20261217-1835-2-fb-feed",
+      "20261217-2232-2-fb-feed",
+      "20261217-1835-1-fb-feed",
+      "20261217-2040-2-fb-feed",
+      "20261217-2232-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261217-sammel-2200-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261217-sammel-2200-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261217-sammel-2200.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-17T22:05:09Z",
+    "titel": "فوز قاتل للهلال على أبها وثنائية النصيري تقود الاتحاد",
+    "quelle_url": "https://ajel.sa/sports/2ma2u0imq",
+    "feed_ids": [
+      "20261217-2040-1-fb-feed",
+      "20261217-1835-2-fb-feed",
+      "20261217-2232-2-fb-feed",
+      "20261217-1835-1-fb-feed",
+      "20261217-2040-2-fb-feed",
+      "20261217-2232-1-fb-feed"
+    ]
   }
 ]
