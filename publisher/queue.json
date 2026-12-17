@@ -25681,7 +25681,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261217-sammel-0959-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261217-sammel-0959.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-17T10:05:41Z",
     "titel": "إصابة الشراري قبل السوبر وثلاثية العلا تعزز الصدارة",
     "quelle_url": "https://www.arriyadiyah.com/907290/",
@@ -25692,7 +25692,9 @@
       "20261217-1035-2-fb-feed",
       "20261217-0832-1-fb-feed",
       "20261217-0635-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1170215578723959",
+    "published_at": "2026-12-17T10:07:42.718254+00:00"
   },
   {
     "id": "20261217-sammel-0959-ig-reel",
@@ -25701,7 +25703,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261217-sammel-0959-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261217-sammel-0959.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-17T10:05:41Z",
     "titel": "إصابة الشراري قبل السوبر وثلاثية العلا تعزز الصدارة",
     "quelle_url": "https://www.arriyadiyah.com/907290/",
@@ -25712,6 +25714,8 @@
       "20261217-1035-2-fb-feed",
       "20261217-0832-1-fb-feed",
       "20261217-0635-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18050454128828598",
+    "published_at": "2026-12-17T10:07:42.718254+00:00"
   }
 ]
