@@ -25673,5 +25673,45 @@
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B3%D9%8A%D9%85%D8%A7%D9%83%D8%A7%D9%86-%D9%8A%D9%83%D8%B4%D9%81-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%AD%D9%84%D9%85-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88--%D9%83%D9%86%D8%AA-%D8%A7%D9%94%D8%B9%D8%AA%D9%82%D8%AF-%D8%A7%D9%94%D9%86-%D8%A7%D9%84%D9%84%D8%B9%D8%A8-%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%D9%87-%D8%A7%D9%94%D9%85%D8%B1-%D9%85%D8%B3%D8%AA%D8%AD%D9%8A%D9%84/blt375be997f9f80d42",
     "meta_id": "18135054175622396",
     "published_at": "2026-12-17T09:41:19.192333+00:00"
+  },
+  {
+    "id": "20261217-sammel-0959-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261217-sammel-0959-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261217-sammel-0959.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-17T10:05:41Z",
+    "titel": "إصابة الشراري قبل السوبر وثلاثية العلا تعزز الصدارة",
+    "quelle_url": "https://www.arriyadiyah.com/907290/",
+    "feed_ids": [
+      "20261217-0832-2-fb-feed",
+      "20261217-0635-1-fb-feed",
+      "20261217-1035-1-fb-feed",
+      "20261217-1035-2-fb-feed",
+      "20261217-0832-1-fb-feed",
+      "20261217-0635-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261217-sammel-0959-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261217-sammel-0959-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261217-sammel-0959.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-17T10:05:41Z",
+    "titel": "إصابة الشراري قبل السوبر وثلاثية العلا تعزز الصدارة",
+    "quelle_url": "https://www.arriyadiyah.com/907290/",
+    "feed_ids": [
+      "20261217-0832-2-fb-feed",
+      "20261217-0635-1-fb-feed",
+      "20261217-1035-1-fb-feed",
+      "20261217-1035-2-fb-feed",
+      "20261217-0832-1-fb-feed",
+      "20261217-0635-2-fb-feed"
+    ]
   }
 ]
