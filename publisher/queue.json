@@ -25845,7 +25845,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261217-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261217-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-17T16:05:15Z",
     "titel": "النصر يواصل عقدته أمام الفيحاء وبونو يخطف القلوب بلفتة إنسانية",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D9%82%D8%AF%D8%A9-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D9%81%D8%B1%D8%B6-%D9%87%D9%8A%D9%85%D9%86%D8%AA%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1-%D8%A8%D8%B1%D9%82%D9%85-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D9%8A%D9%94%D9%8A-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86/blt85afee0f86168a47",
@@ -25855,7 +25855,9 @@
       "20261217-1635-1-fb-feed",
       "20261217-1440-1-fb-feed",
       "20261217-1235-1-fb-feed"
-    ]
+    ],
+    "meta_id": "2103234417298977",
+    "published_at": "2026-12-17T16:07:07.280644+00:00"
   },
   {
     "id": "20261217-sammel-1600-ig-reel",
@@ -25864,7 +25866,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261217-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261217-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-17T16:05:15Z",
     "titel": "النصر يواصل عقدته أمام الفيحاء وبونو يخطف القلوب بلفتة إنسانية",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D9%82%D8%AF%D8%A9-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D9%81%D8%B1%D8%B6-%D9%87%D9%8A%D9%85%D9%86%D8%AA%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1-%D8%A8%D8%B1%D9%82%D9%85-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D9%8A%D9%94%D9%8A-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86/blt85afee0f86168a47",
@@ -25874,6 +25876,8 @@
       "20261217-1635-1-fb-feed",
       "20261217-1440-1-fb-feed",
       "20261217-1235-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18141455242660872",
+    "published_at": "2026-12-17T16:07:07.280644+00:00"
   }
 ]
