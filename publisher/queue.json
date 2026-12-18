@@ -26067,5 +26067,45 @@
     ],
     "meta_id": "18124970486062475",
     "published_at": "2026-12-17T22:05:30.054389+00:00"
+  },
+  {
+    "id": "20261218-0640-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261218-0640-1.png",
+    "caption": "تسعة أهداف تفصل رونالدو عن الهدف الألف\n\nرفع رونالدو رصيده إلى تسعمئة وواحد وتسعين هدفًا بعد ثنائيته في شباك الفيحاء.\n\nوتمنّى المعلق خليل البلوشي أن يعلّق على الهدف الألف خلال دوري أبطال آسيا.\n\nهل يبلغ رونالدو الألف في دوري روشن أم في بطولة أخرى؟\n\n#رونالدو #النصر #دوري_روشن",
+    "status": "now",
+    "titel": "تسعة أهداف تفصل رونالدو عن الهدف الألف",
+    "quelle_url": "https://www.sportksa.net/main/archives/508917"
+  },
+  {
+    "id": "20261218-0640-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261218-0640-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "تسعة أهداف تفصل رونالدو عن الهدف الألف",
+    "quelle_url": "https://www.sportksa.net/main/archives/508917"
+  },
+  {
+    "id": "20261218-0640-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261218-0640-2.png",
+    "caption": "الأهلي يبدأ تحضيراته في الكويت قبل مواجهة القادسية\n\nوصلت بعثة الأهلي إلى الكويت مساء الخميس للمشاركة في كأس السوبر السعودي.\n\nويلاقي الفريق القادسية في نصف النهائي مساء السبت على ملعب جابر الأحمد.\n\nويعقد المدرب بوسيتش مؤتمرًا صحفيًا الجمعة قبل أول حصة تدريبية للفريق.\n\nهل ينجح الأهلي في بلوغ المباراة النهائية للسوبر؟\n\n#الأهلي #القادسية #كأس_السوبر",
+    "status": "now",
+    "titel": "الأهلي يبدأ تحضيراته في الكويت قبل مواجهة القادسية",
+    "quelle_url": "https://www.sportksa.net/main/archives/508934"
+  },
+  {
+    "id": "20261218-0640-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261218-0640-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الأهلي يبدأ تحضيراته في الكويت قبل مواجهة القادسية",
+    "quelle_url": "https://www.sportksa.net/main/archives/508934"
   }
 ]
