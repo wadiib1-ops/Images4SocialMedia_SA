@@ -26407,7 +26407,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261218-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261218-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T16:06:20Z",
     "titel": "خماسية الدرعية في الخليج وموعد القادسية والأهلي في السوبر",
     "quelle_url": "https://ajel.sa/sports/p7cmof1xc",
@@ -26418,7 +26418,9 @@
       "20261218-1640-2-fb-feed",
       "20261218-1440-1-fb-feed",
       "20261218-1235-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1691082462569013",
+    "published_at": "2026-12-18T16:08:25.805414+00:00"
   },
   {
     "id": "20261218-sammel-1600-ig-reel",
@@ -26427,7 +26429,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261218-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261218-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T16:06:20Z",
     "titel": "خماسية الدرعية في الخليج وموعد القادسية والأهلي في السوبر",
     "quelle_url": "https://ajel.sa/sports/p7cmof1xc",
@@ -26438,6 +26440,8 @@
       "20261218-1640-2-fb-feed",
       "20261218-1440-1-fb-feed",
       "20261218-1235-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17970020799232064",
+    "published_at": "2026-12-18T16:08:25.805414+00:00"
   }
 ]
