@@ -26595,7 +26595,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261218-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261218-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T22:05:09Z",
     "titel": "غيابات النصر وجدل ركلات الجزاء قبل قمة الأهلي والقادسية في السوبر",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF-%D8%A7%D9%94%D8%AC%D9%86%D8%A8%D9%8A%D9%8B%D8%A7-%D9%88%D9%86%D8%B5%D9%81-%D9%88%D9%81%D9%82%D8%AF-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86--%D8%A7%D9%84%D8%A7%D9%95%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%B3%D9%85-%D9%82%D8%A7%D9%8A%D9%94%D9%85%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/blte4b3d73e519ea785",
@@ -26606,7 +26606,9 @@
       "20261218-2035-1-fb-feed",
       "20261218-1833-2-fb-feed",
       "20261218-2035-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2315128095731902",
+    "published_at": "2026-12-18T22:05:27.549127+00:00"
   },
   {
     "id": "20261218-sammel-2200-ig-reel",
@@ -26615,7 +26617,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261218-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261218-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T22:05:09Z",
     "titel": "غيابات النصر وجدل ركلات الجزاء قبل قمة الأهلي والقادسية في السوبر",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF-%D8%A7%D9%94%D8%AC%D9%86%D8%A8%D9%8A%D9%8B%D8%A7-%D9%88%D9%86%D8%B5%D9%81-%D9%88%D9%81%D9%82%D8%AF-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86--%D8%A7%D9%84%D8%A7%D9%95%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%B3%D9%85-%D9%82%D8%A7%D9%8A%D9%94%D9%85%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/blte4b3d73e519ea785",
@@ -26626,6 +26628,8 @@
       "20261218-2035-1-fb-feed",
       "20261218-1833-2-fb-feed",
       "20261218-2035-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18245201089318421",
+    "published_at": "2026-12-18T22:05:27.549127+00:00"
   }
 ]
