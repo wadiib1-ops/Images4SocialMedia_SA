@@ -26219,7 +26219,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261218-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261218-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T10:06:44Z",
     "titel": "رونالدو يقترب من الألف والأهلي والقادسية في الكويت للسوبر",
     "quelle_url": "https://www.sportksa.net/main/archives/508917",
@@ -26230,7 +26230,9 @@
       "20261218-1035-1-fb-feed",
       "20261218-0835-1-fb-feed",
       "20261218-0835-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2699059287193384",
+    "published_at": "2026-12-18T10:06:56.116328+00:00"
   },
   {
     "id": "20261218-sammel-1000-ig-reel",
@@ -26239,7 +26241,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261218-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261218-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T10:06:44Z",
     "titel": "رونالدو يقترب من الألف والأهلي والقادسية في الكويت للسوبر",
     "quelle_url": "https://www.sportksa.net/main/archives/508917",
@@ -26250,6 +26252,8 @@
       "20261218-1035-1-fb-feed",
       "20261218-0835-1-fb-feed",
       "20261218-0835-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17948643498380701",
+    "published_at": "2026-12-18T10:06:56.116328+00:00"
   }
 ]
