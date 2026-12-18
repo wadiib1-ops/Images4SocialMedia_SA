@@ -26170,9 +26170,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261218-1035-1.png",
     "caption": "أهدر الإنجليزي أولي واتكينز، مهاجم الهلال، ركلة جزاء في الدقيقة السادسة عشرة أمام أبها، بعدما سددها إلى جوار القائم الأيمن.\n\nونفّذ واتكينز خمس عشرة ركلة جزاء في مسيرته، سجل سبعًا منها وأهدر ثمانيًا، لتصبح إخفاقاته أكثر من نجاحاته.\n\nوأنهى الهلال المباراة فائزًا بهدف متأخر سجله سيرجي ميلينكوفيتش سافيتش.\n\nهل ينبغي أن يبقى واتكينز منفذ الركلات في الهلال؟\n\n#الهلال #دوري_روشن #واتكينز",
-    "status": "now",
+    "status": "published",
     "titel": "واتكينز يهدر ركلة جزاء أمام أبها",
-    "quelle_url": "https://arriyadiyah.com/907357"
+    "quelle_url": "https://arriyadiyah.com/907357",
+    "meta_id": "122120060847541897",
+    "published_at": "2026-12-18T09:42:13.806986+00:00"
   },
   {
     "id": "20261218-1035-1-ig-story",
@@ -26180,9 +26182,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261218-1035-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "واتكينز يهدر ركلة جزاء أمام أبها",
-    "quelle_url": "https://arriyadiyah.com/907357"
+    "quelle_url": "https://arriyadiyah.com/907357",
+    "meta_id": "18219795316364944",
+    "published_at": "2026-12-18T09:42:13.806986+00:00"
   },
   {
     "id": "20261218-1035-2-fb-feed",
@@ -26190,9 +26194,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261218-1035-2.png",
     "caption": "توجه فريق القادسية إلى الكويت مساء الخميس بصفوف مكتملة، بعد عودة المصابين الثلاثة إلى التدريبات: المدافع جهاد ذكري، والجناح الغاني كريستوفر بونسو باه، ولاعب الوسط الأوروغوياني ناهيتان نانديز.\n\nوخاض الفريق حصة تدريبية عصرًا على ملعبه في الخبر قبل السفر، ويقوده المدرب الإيرلندي الشمالي بريندان رودجرز.\n\nيواجه القادسية الأهلي السبت في نصف نهائي كأس السوبر السعودي، ويحدد الفائز منهما خصمه في النهائي يوم الأربعاء.\n\nهل يستفيد القادسية من اكتمال صفوفه أمام الأهلي؟\n\n#القادسية #كأس_السوبر #الأهلي",
-    "status": "now",
+    "status": "published",
     "titel": "القادسية يصل الكويت بصفوف مكتملة",
-    "quelle_url": "https://arriyadiyah.com/907338"
+    "quelle_url": "https://arriyadiyah.com/907338",
+    "meta_id": "122120061069541897",
+    "published_at": "2026-12-18T09:42:13.806986+00:00"
   },
   {
     "id": "20261218-1035-2-ig-story",
@@ -26200,8 +26206,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261218-1035-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "القادسية يصل الكويت بصفوف مكتملة",
-    "quelle_url": "https://arriyadiyah.com/907338"
+    "quelle_url": "https://arriyadiyah.com/907338",
+    "meta_id": "18401604151162203",
+    "published_at": "2026-12-18T09:42:13.806986+00:00"
   }
 ]
