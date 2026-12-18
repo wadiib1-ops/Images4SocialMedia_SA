@@ -26122,9 +26122,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261218-0835-1.png",
     "caption": "ريشة: هدف الهلال أمام أبها صحيح\n\nأكد محلل التحكيم محمد كمال ريشة صحة هدف سافيتش في الدقيقة الثامنة والثمانين.\n\nوأشار إلى خطأ على لاعب أبها قبل نحو أربعين ثانية من الهدف، لكن الكرة تحركت مرات عدة بعد الواقعة، وهذا يقطع الصلة بينها وبين الهدف.\n\nوأيد احتساب ركلة الجزاء للهلال في الدقيقة الرابعة عشرة، ورأى أن الحكم أصاب حين لم يحتسب جزائية ثانية في الدقيقة الرابعة والستين.\n\nهل تتفقون مع رأي المحلل في قرارات الحكم؟\n\n#الهلال #دوري_روشن #أبها",
-    "status": "now",
+    "status": "published",
     "titel": "ريشة: هدف الهلال أمام أبها صحيح",
-    "quelle_url": "https://arriyadiyah.com/907362/"
+    "quelle_url": "https://arriyadiyah.com/907362/",
+    "meta_id": "122120041611541897",
+    "published_at": "2026-12-18T07:39:45.220877+00:00"
   },
   {
     "id": "20261218-0835-1-ig-story",
@@ -26132,9 +26134,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261218-0835-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ريشة: هدف الهلال أمام أبها صحيح",
-    "quelle_url": "https://arriyadiyah.com/907362/"
+    "quelle_url": "https://arriyadiyah.com/907362/",
+    "meta_id": "18132799757307255",
+    "published_at": "2026-12-18T07:39:45.220877+00:00"
   },
   {
     "id": "20261218-0835-2-fb-feed",
@@ -26142,9 +26146,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261218-0835-2.png",
     "caption": "الآسيوي يحسم مدينة نخبة آسيا قبل منتصف يناير\n\nقال ياسر المسحل، عضو المكتب التنفيذي للاتحاد الآسيوي، إن الاتحاد يدرس الملف مع الاتحاد السعودي.\n\nوتتنافس جدة والدمام على استضافة الأدوار المتقدمة من دوري أبطال آسيا للنخبة، ووصف المسحل حظوظ المدينتين بأنها متساوية.\n\nوتقام الأدوار النهائية من الثالث والعشرين من أبريل إلى الأول من مايو، بمشاركة ثمانية فرق وبنظام المباراة الواحدة من ربع النهائي حتى النهائي.\n\nأي المدينتين تستحق استضافة النهائيات برأيكم؟\n\n#دوري_أبطال_آسيا_للنخبة #جدة #الدمام",
-    "status": "now",
+    "status": "published",
     "titel": "الآسيوي يحسم مدينة نخبة آسيا قبل منتصف يناير",
-    "quelle_url": "https://arriyadiyah.com/907319/"
+    "quelle_url": "https://arriyadiyah.com/907319/",
+    "meta_id": "122120041767541897",
+    "published_at": "2026-12-18T07:39:45.220877+00:00"
   },
   {
     "id": "20261218-0835-2-ig-story",
@@ -26152,8 +26158,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261218-0835-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الآسيوي يحسم مدينة نخبة آسيا قبل منتصف يناير",
-    "quelle_url": "https://arriyadiyah.com/907319/"
+    "quelle_url": "https://arriyadiyah.com/907319/",
+    "meta_id": "18103206518415414",
+    "published_at": "2026-12-18T07:39:45.220877+00:00"
   }
 ]
