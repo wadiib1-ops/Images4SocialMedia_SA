@@ -26262,9 +26262,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261218-1235-1.png",
     "caption": "إنزاجي يشكر إدارة الهلال على جلب حكام أجانب لمباريات الفريق.\n\nوقال المدرب الإيطالي إن الحكم السعودي لا يملك القدرة الكافية على إدارة المباريات، وإن الحكم الأجنبي أفضل، رغم أن كليهما يرتكب أخطاء.\n\nوانتهت المباراة بفوز الهلال على أبها بهدف دون رد في الجولة السادسة عشرة، وسدد لاعبو الهلال أربعًا وعشرين تسديدة مقابل تسديدة واحدة للمنافس. وأعاد الفوز الهلال إلى الصدارة بفارق الأهداف أمام النصر.\n\nهل ترى أن الحكام الأجانب يخدمون الدوري أكثر من المحليين؟\n\n#الهلال #دوري_روشن #إنزاجي",
-    "status": "now",
+    "status": "published",
     "titel": "إنزاجي يشكر الهلال على جلب حكام أجانب",
-    "quelle_url": "https://arriyadiyah.com/907341"
+    "quelle_url": "https://arriyadiyah.com/907341",
+    "meta_id": "122120081313541897",
+    "published_at": "2026-12-18T11:41:02.390085+00:00"
   },
   {
     "id": "20261218-1235-1-ig-story",
@@ -26272,9 +26274,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261218-1235-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "إنزاجي يشكر الهلال على جلب حكام أجانب",
-    "quelle_url": "https://arriyadiyah.com/907341"
+    "quelle_url": "https://arriyadiyah.com/907341",
+    "meta_id": "17918661537592393",
+    "published_at": "2026-12-18T11:41:02.390085+00:00"
   },
   {
     "id": "20261218-1235-2-fb-feed",
@@ -26282,9 +26286,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261218-1235-2.png",
     "caption": "الخليج يصعّد رائد الشنقيطي وفيصل البكر من فئة تحت واحد وعشرين عامًا.\n\nيأتي القرار قبل مواجهة الدرعية يوم الجمعة في الجولة السادسة عشرة، ويغيب عن الفريق لاعبا الوسط ميجيل كريسبو وعمر ماسكاريل بداعي الإيقاف.\n\nوأجرى الفريق تدريبه الختامي بحصة فيديو قادها المدرب جوزيه جوميز. ويحتل الخليج المركز الحادي عشر برصيد ست عشرة نقطة، متأخرًا بنقطة عن الدرعية.\n\nهل ينجح الشابان في سد غياب لاعبي الوسط أمام الدرعية؟\n\n#الخليج #الدرعية #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الخليج يصعّد البكر والشنقيطي قبل الدرعية",
-    "quelle_url": "https://arriyadiyah.com/907354"
+    "quelle_url": "https://arriyadiyah.com/907354",
+    "meta_id": "122120081613541897",
+    "published_at": "2026-12-18T11:41:02.390085+00:00"
   },
   {
     "id": "20261218-1235-2-ig-story",
@@ -26292,8 +26298,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261218-1235-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الخليج يصعّد البكر والشنقيطي قبل الدرعية",
-    "quelle_url": "https://arriyadiyah.com/907354"
+    "quelle_url": "https://arriyadiyah.com/907354",
+    "meta_id": "17901544095418548",
+    "published_at": "2026-12-18T11:41:02.390085+00:00"
   }
 ]
