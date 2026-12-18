@@ -26399,5 +26399,45 @@
     "quelle_url": "https://www.sportksa.net/main/archives/508942",
     "meta_id": "18107024498644193",
     "published_at": "2026-12-18T15:40:57.229293+00:00"
+  },
+  {
+    "id": "20261218-sammel-1600-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261218-sammel-1600-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261218-sammel-1600.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-18T16:06:20Z",
+    "titel": "خماسية الدرعية في الخليج وموعد القادسية والأهلي في السوبر",
+    "quelle_url": "https://ajel.sa/sports/p7cmof1xc",
+    "feed_ids": [
+      "20261218-1640-1-fb-feed",
+      "20261218-1440-2-fb-feed",
+      "20261218-1235-1-fb-feed",
+      "20261218-1640-2-fb-feed",
+      "20261218-1440-1-fb-feed",
+      "20261218-1235-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261218-sammel-1600-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261218-sammel-1600-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261218-sammel-1600.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-18T16:06:20Z",
+    "titel": "خماسية الدرعية في الخليج وموعد القادسية والأهلي في السوبر",
+    "quelle_url": "https://ajel.sa/sports/p7cmof1xc",
+    "feed_ids": [
+      "20261218-1640-1-fb-feed",
+      "20261218-1440-2-fb-feed",
+      "20261218-1235-1-fb-feed",
+      "20261218-1640-2-fb-feed",
+      "20261218-1440-1-fb-feed",
+      "20261218-1235-2-fb-feed"
+    ]
   }
 ]
