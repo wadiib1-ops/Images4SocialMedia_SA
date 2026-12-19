@@ -27073,5 +27073,45 @@
     "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D9%88-%D8%A8%D9%88%D8%B3%D9%8A%D8%AA%D8%B4-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D9%86%D8%B5%D9%81-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D9%81%D9%8A/bltdc1ed42552f13541",
     "meta_id": "18004707698875109",
     "published_at": "2026-12-19T21:43:27.530242+00:00"
+  },
+  {
+    "id": "20261219-sammel-2200-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261219-sammel-2200-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261219-sammel-2200.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-19T22:04:58Z",
+    "titel": "الأهلي إلى نهائي السوبر وكينتيه يدخل التاريخ أمام القادسية",
+    "quelle_url": "https://www.sportksa.net/main/archives/508993",
+    "feed_ids": [
+      "20261219-2035-1-fb-feed",
+      "20261219-1835-1-fb-feed",
+      "20261219-2235-2-fb-feed",
+      "20261219-2035-2-fb-feed",
+      "20261219-1835-2-fb-feed",
+      "20261219-2235-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261219-sammel-2200-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261219-sammel-2200-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261219-sammel-2200.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-19T22:04:58Z",
+    "titel": "الأهلي إلى نهائي السوبر وكينتيه يدخل التاريخ أمام القادسية",
+    "quelle_url": "https://www.sportksa.net/main/archives/508993",
+    "feed_ids": [
+      "20261219-2035-1-fb-feed",
+      "20261219-1835-1-fb-feed",
+      "20261219-2235-2-fb-feed",
+      "20261219-2035-2-fb-feed",
+      "20261219-1835-2-fb-feed",
+      "20261219-2235-1-fb-feed"
+    ]
   }
 ]
