@@ -27457,7 +27457,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261220-sammel-1601-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261220-sammel-1601.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-20T16:04:58Z",
     "titel": "نفاد تذاكر قمة النصر والخلود وميندي يسابق الزمن لنهائي السوبر",
     "quelle_url": "https://www.sportksa.net/main/archives/509019",
@@ -27468,7 +27468,9 @@
       "20261220-1635-2-fb-feed",
       "20261220-1433-1-fb-feed",
       "20261220-1433-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2997986453887890",
+    "published_at": "2026-12-20T16:05:20.408948+00:00"
   },
   {
     "id": "20261220-sammel-1601-ig-reel",
@@ -27477,7 +27479,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261220-sammel-1601-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261220-sammel-1601.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-20T16:04:58Z",
     "titel": "نفاد تذاكر قمة النصر والخلود وميندي يسابق الزمن لنهائي السوبر",
     "quelle_url": "https://www.sportksa.net/main/archives/509019",
@@ -27488,6 +27490,8 @@
       "20261220-1635-2-fb-feed",
       "20261220-1433-1-fb-feed",
       "20261220-1433-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18139730005859747",
+    "published_at": "2026-12-20T16:05:20.408948+00:00"
   }
 ]
