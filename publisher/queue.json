@@ -27449,5 +27449,45 @@
     "quelle_url": "https://arriyadiyah.com/907527/%D8%B1%D9%88%D8%AF%D8%AC%D8%B1%D8%B2-%D9%8A%D8%B1%D9%8A%D8%AD-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-8-%D8%A3%D9%8A%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%87%D8%B2%D9%8A%D9%85%D8%A9",
     "meta_id": "18173455915490735",
     "published_at": "2026-12-20T15:41:39.731807+00:00"
+  },
+  {
+    "id": "20261220-sammel-1601-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261220-sammel-1601-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261220-sammel-1601.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-20T16:04:58Z",
+    "titel": "نفاد تذاكر قمة النصر والخلود وميندي يسابق الزمن لنهائي السوبر",
+    "quelle_url": "https://www.sportksa.net/main/archives/509019",
+    "feed_ids": [
+      "20261220-1245-2-fb-feed",
+      "20261220-1635-1-fb-feed",
+      "20261220-1245-1-fb-feed",
+      "20261220-1635-2-fb-feed",
+      "20261220-1433-1-fb-feed",
+      "20261220-1433-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261220-sammel-1601-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261220-sammel-1601-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261220-sammel-1601.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-20T16:04:58Z",
+    "titel": "نفاد تذاكر قمة النصر والخلود وميندي يسابق الزمن لنهائي السوبر",
+    "quelle_url": "https://www.sportksa.net/main/archives/509019",
+    "feed_ids": [
+      "20261220-1245-2-fb-feed",
+      "20261220-1635-1-fb-feed",
+      "20261220-1245-1-fb-feed",
+      "20261220-1635-2-fb-feed",
+      "20261220-1433-1-fb-feed",
+      "20261220-1433-2-fb-feed"
+    ]
   }
 ]
