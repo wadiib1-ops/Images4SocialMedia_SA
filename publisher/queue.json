@@ -27305,5 +27305,45 @@
     ],
     "meta_id": "18007322433034251",
     "published_at": "2026-12-20T10:04:23.102565+00:00"
+  },
+  {
+    "id": "20261220-1245-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261220-1245-1.png",
+    "caption": "موافقة مبدئية لاستضافة الكويت السوبر السعودي أربع سنوات\n\nأعلن الشيخ فهد اليوسف، النائب الأول لرئيس مجلس الوزراء الكويتي ووزير الداخلية، وجود موافقة مبدئية على استضافة كأس السوبر في الكويت أربع سنوات مقبلة.\n\nوأوضح أن الموافقة صدرت من رئيس اللجنة المنظمة، وأن بلاده تتطلع إلى تقديم نسخة تنظيمية تليق بالحدث.\n\nوتستضيف الكويت النسخة الحالية بمشاركة الأهلي والقادسية والنصر والخلود.\n\nهل ترون أن الكويت خيار مناسب لاستضافة السوبر السعودي في المواسم المقبلة؟\n\n#كأس_السوبر_السعودي #الكويت",
+    "status": "now",
+    "titel": "موافقة مبدئية لاستضافة الكويت السوبر السعودي أربع سنوات",
+    "quelle_url": "https://www.sportksa.net/main/archives/509010"
+  },
+  {
+    "id": "20261220-1245-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261220-1245-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "موافقة مبدئية لاستضافة الكويت السوبر السعودي أربع سنوات",
+    "quelle_url": "https://www.sportksa.net/main/archives/509010"
+  },
+  {
+    "id": "20261220-1245-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261220-1245-2.png",
+    "caption": "اكتمال بيع تذاكر قمة النصر والخلود في الكويت\n\nاكتمل بيع جميع التذاكر المخصصة لمباراة النصر والخلود في نصف نهائي كأس السوبر، على ملعب جابر الأحمد الدولي في الكويت مساء اليوم.\n\nوبلغت مبيعات التذاكر نحو تسعة وخمسين ألف تذكرة. ويحظى اللقاء بمتابعة كبيرة مع وجود كريستيانو رونالدو في صفوف النصر.\n\nويأمل الخلود في الصمود أمام هذا الزخم وخطف بطاقة العبور إلى النهائي.\n\nكيف ترون تأثير الحضور الجماهيري الكبير على نتيجة المباراة؟\n\n#النصر #الخلود #كأس_السوبر_السعودي",
+    "status": "now",
+    "titel": "اكتمال بيع تذاكر قمة النصر والخلود في الكويت",
+    "quelle_url": "https://www.sportksa.net/main/archives/509019"
+  },
+  {
+    "id": "20261220-1245-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261220-1245-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "اكتمال بيع تذاكر قمة النصر والخلود في الكويت",
+    "quelle_url": "https://www.sportksa.net/main/archives/509019"
   }
 ]
