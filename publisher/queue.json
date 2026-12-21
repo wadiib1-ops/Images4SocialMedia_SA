@@ -27833,7 +27833,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261221-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261221-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-21T10:04:53Z",
     "titel": "الأهلي والنصر إلى نهائي السوبر والهلال يطارد الصدارة أمام الرياض",
     "quelle_url": "https://www.sportksa.net/main/archives/509026",
@@ -27844,7 +27844,9 @@
       "20261221-0640-2-fb-feed",
       "20261221-1040-2-fb-feed",
       "20261221-1040-1-fb-feed"
-    ]
+    ],
+    "meta_id": "994057796863640",
+    "published_at": "2026-12-21T10:06:19.076761+00:00"
   },
   {
     "id": "20261221-sammel-1000-ig-reel",
@@ -27853,7 +27855,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261221-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261221-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-21T10:04:53Z",
     "titel": "الأهلي والنصر إلى نهائي السوبر والهلال يطارد الصدارة أمام الرياض",
     "quelle_url": "https://www.sportksa.net/main/archives/509026",
@@ -27864,6 +27866,8 @@
       "20261221-0640-2-fb-feed",
       "20261221-1040-2-fb-feed",
       "20261221-1040-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18038768411676319",
+    "published_at": "2026-12-21T10:06:19.076761+00:00"
   }
 ]
