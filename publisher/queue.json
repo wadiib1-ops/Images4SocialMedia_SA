@@ -28005,5 +28005,45 @@
     ],
     "meta_id": "18139838392664389",
     "published_at": "2026-12-21T16:06:38.018523+00:00"
+  },
+  {
+    "id": "20261221-1840-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261221-1840-1.png",
+    "caption": "اكتسح الهلال مضيفه الرياض برباعية نظيفة في المباراة المؤجلة من الجولة التاسعة من دوري روشن السعودي.\n\nسجل الأهداف محمد كنو ومارتينيلي وواتكينز وثيو هيرنانديز، وأنهى كنو بهدفه صيامًا تهديفيًا دام مئتين وسبعة وتسعين يومًا.\n\nورفع الهلال رصيده إلى ثلاث وأربعين نقطة في الصدارة، بينما تجمد رصيد الرياض عند ثلاث عشرة نقطة في المركز الخامس عشر.\n\nمن كان أبرز لاعبي الهلال في هذه المباراة؟\n\n#الهلال #الرياض #دوري_روشن",
+    "status": "now",
+    "titel": "الهلال يكتسح الرياض برباعية نظيفة",
+    "quelle_url": "https://www.sportksa.net/main/archives/509045"
+  },
+  {
+    "id": "20261221-1840-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261221-1840-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الهلال يكتسح الرياض برباعية نظيفة",
+    "quelle_url": "https://www.sportksa.net/main/archives/509045"
+  },
+  {
+    "id": "20261221-1840-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261221-1840-2.png",
+    "caption": "أكد نواف بوشل، لاعب النصر، جاهزية فريقه لمواجهة الأهلي يوم الأربعاء في نهائي كأس السوبر السعودي على استاد جابر الأحمد في الكويت.\n\nوقال إن النصر أغلق ملف مباراة الخلود فور نهايتها، وإن تركيز الفريق منصب على النهائي، وإن الهدف هو العودة باللقب وإسعاد الجماهير.\n\nهل ينجح النصر في رد الاعتبار أمام الأهلي؟\n\n#النصر #كأس_السوبر #الأهلي",
+    "status": "now",
+    "titel": "بوشل يعد جماهير النصر قبل نهائي السوبر",
+    "quelle_url": "https://ajel.sa/sports/pccjk5egg"
+  },
+  {
+    "id": "20261221-1840-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261221-1840-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "بوشل يعد جماهير النصر قبل نهائي السوبر",
+    "quelle_url": "https://ajel.sa/sports/pccjk5egg"
   }
 ]
