@@ -27965,5 +27965,41 @@
     "quelle_url": "https://ajel.sa/sports/qomgiz7j1",
     "meta_id": "17963960757016544",
     "published_at": "2026-12-21T15:48:13.194467+00:00"
+  },
+  {
+    "id": "20261221-sammel-1559-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261221-sammel-1559-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261221-sammel-1559.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-21T16:04:29Z",
+    "titel": "مصير إنزاجي على المحك ورونالدو يطارد الألفية والعلا يكتسح الطائي",
+    "quelle_url": "https://www.sportksa.net/main/archives/509037",
+    "feed_ids": [
+      "20261221-1240-1-fb-feed",
+      "20261221-1240-2-fb-feed",
+      "20261221-1635-1-fb-feed",
+      "20261221-1635-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261221-sammel-1559-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261221-sammel-1559-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261221-sammel-1559.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-21T16:04:29Z",
+    "titel": "مصير إنزاجي على المحك ورونالدو يطارد الألفية والعلا يكتسح الطائي",
+    "quelle_url": "https://www.sportksa.net/main/archives/509037",
+    "feed_ids": [
+      "20261221-1240-1-fb-feed",
+      "20261221-1240-2-fb-feed",
+      "20261221-1635-1-fb-feed",
+      "20261221-1635-2-fb-feed"
+    ]
   }
 ]
