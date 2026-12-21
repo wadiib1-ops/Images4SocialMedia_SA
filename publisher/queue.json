@@ -28157,7 +28157,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261221-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261221-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-21T22:05:05Z",
     "titel": "رباعية الهلال في الرياض وثمانية أهداف بين الاتحاد والشباب وواتكينز يحسم مستقبله",
     "quelle_url": "https://www.sportksa.net/main/archives/509045",
@@ -28168,7 +28168,9 @@
       "20261221-2035-2-fb-feed",
       "20261221-2235-1-fb-feed",
       "20261221-2235-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1195881619552954",
+    "published_at": "2026-12-21T22:05:22.246162+00:00"
   },
   {
     "id": "20261221-sammel-2200-ig-reel",
@@ -28177,7 +28179,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261221-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261221-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-21T22:05:05Z",
     "titel": "رباعية الهلال في الرياض وثمانية أهداف بين الاتحاد والشباب وواتكينز يحسم مستقبله",
     "quelle_url": "https://www.sportksa.net/main/archives/509045",
@@ -28188,6 +28190,8 @@
       "20261221-2035-2-fb-feed",
       "20261221-2235-1-fb-feed",
       "20261221-2235-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18040462676909747",
+    "published_at": "2026-12-21T22:05:22.246162+00:00"
   }
 ]
