@@ -27924,9 +27924,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261221-1635-1.png",
     "caption": "العلا يكتسح الطائي ويرسخ صدارة دوري يلو\n\nواصل العلا انطلاقته المثالية في دوري يلو للدرجة الأولى بفوزه على الطائي بأربعة أهداف مقابل هدف، مساء الاثنين في المدينة المنورة ضمن الجولة السادسة عشرة.\n\nأنهى العلا الشوط الأول متقدمًا بثلاثية نظيفة: هدف عكسي، ثم ركلة جزاء وهدف لسيدو سو بتمريرة من فهد الجميعة. وأضاف سميحان النابت الهدف الرابع في الدقيقة 72.\n\nرفع العلا رصيده إلى 43 نقطة في الصدارة دون أي خسارة، وبقي الطائي في المركز الحادي عشر برصيد 17 نقطة.\n\nهل يحافظ العلا على سجله الخالي من الخسارة حتى نهاية الموسم؟\n\n#دوري_يلو #العلا #الكرة_السعودية",
-    "status": "now",
+    "status": "published",
     "titel": "العلا يكتسح الطائي ويرسخ صدارة دوري يلو",
-    "quelle_url": "https://ajel.sa/sports/3z0y7926m"
+    "quelle_url": "https://ajel.sa/sports/3z0y7926m",
+    "meta_id": "122120804757541897",
+    "published_at": "2026-12-21T15:48:13.194467+00:00"
   },
   {
     "id": "20261221-1635-1-ig-story",
@@ -27934,9 +27936,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261221-1635-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "العلا يكتسح الطائي ويرسخ صدارة دوري يلو",
-    "quelle_url": "https://ajel.sa/sports/3z0y7926m"
+    "quelle_url": "https://ajel.sa/sports/3z0y7926m",
+    "meta_id": "17917586145484038",
+    "published_at": "2026-12-21T15:48:13.194467+00:00"
   },
   {
     "id": "20261221-1635-2-fb-feed",
@@ -27944,9 +27948,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261221-1635-2.png",
     "caption": "الوحدة ينتزع التعادل من العروبة في الدقيقة الأخيرة\n\nانتزع الوحدة تعادلًا ثمينًا بهدفين لكل منهما أمام العروبة في الجولة السادسة عشرة من دوري يلو، بعدما كان متأخرًا بهدفين.\n\nتقدم العروبة بهدف لرودريغو ألميدا في الدقيقة 44، وأضاف عبدالله الخيل الثاني في الدقيقة 55. ثم سجل داروين غونزاليس هدفين للوحدة، آخرهما في الدقيقة السادسة من الوقت بدل الضائع.\n\nرفع الوحدة رصيده إلى 26 نقطة في المركز الخامس، وتوقف العروبة عند 19 نقطة في المركز الثامن.\n\nمن تراه الأقرب إلى المنافسة على الصعود هذا الموسم؟\n\n#دوري_يلو #الوحدة #العروبة",
-    "status": "now",
+    "status": "published",
     "titel": "الوحدة ينتزع التعادل من العروبة في الدقيقة الأخيرة",
-    "quelle_url": "https://ajel.sa/sports/qomgiz7j1"
+    "quelle_url": "https://ajel.sa/sports/qomgiz7j1",
+    "meta_id": "122120805357541897",
+    "published_at": "2026-12-21T15:48:13.194467+00:00"
   },
   {
     "id": "20261221-1635-2-ig-story",
@@ -27954,8 +27960,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261221-1635-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الوحدة ينتزع التعادل من العروبة في الدقيقة الأخيرة",
-    "quelle_url": "https://ajel.sa/sports/qomgiz7j1"
+    "quelle_url": "https://ajel.sa/sports/qomgiz7j1",
+    "meta_id": "17963960757016544",
+    "published_at": "2026-12-21T15:48:13.194467+00:00"
   }
 ]
