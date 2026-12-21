@@ -28149,5 +28149,45 @@
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D8%B3%D8%AA-%D9%85%D9%82%D8%AA%D9%86%D8%B9%D9%8B%D8%A7-%D8%A8%D9%87--%D9%85%D8%AD%D9%85%D8%AF-%D9%86%D9%88%D8%B1-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B9%D9%86-%D9%85%D8%AF%D8%AD-%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF/bltf5aabd0defc6db29",
     "meta_id": "18065437433549075",
     "published_at": "2026-12-21T21:42:53.632114+00:00"
+  },
+  {
+    "id": "20261221-sammel-2200-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261221-sammel-2200-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261221-sammel-2200.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-21T22:05:05Z",
+    "titel": "رباعية الهلال في الرياض وثمانية أهداف بين الاتحاد والشباب وواتكينز يحسم مستقبله",
+    "quelle_url": "https://www.sportksa.net/main/archives/509045",
+    "feed_ids": [
+      "20261221-1840-1-fb-feed",
+      "20261221-2035-1-fb-feed",
+      "20261221-1840-2-fb-feed",
+      "20261221-2035-2-fb-feed",
+      "20261221-2235-1-fb-feed",
+      "20261221-2235-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261221-sammel-2200-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261221-sammel-2200-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261221-sammel-2200.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-21T22:05:05Z",
+    "titel": "رباعية الهلال في الرياض وثمانية أهداف بين الاتحاد والشباب وواتكينز يحسم مستقبله",
+    "quelle_url": "https://www.sportksa.net/main/archives/509045",
+    "feed_ids": [
+      "20261221-1840-1-fb-feed",
+      "20261221-2035-1-fb-feed",
+      "20261221-1840-2-fb-feed",
+      "20261221-2035-2-fb-feed",
+      "20261221-2235-1-fb-feed",
+      "20261221-2235-2-fb-feed"
+    ]
   }
 ]
