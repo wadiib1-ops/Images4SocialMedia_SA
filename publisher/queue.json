@@ -27876,9 +27876,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261221-1240-1.png",
     "caption": "مصير إنزاجي على المحك قبل مواجهتي الرياض والنصر\n\nذكر الإعلامي طارق النوفل أن إدارة الهلال تجري تقييمًا فنيًا دقيقًا لمدربها الإيطالي سيموني إنزاجي.\n\nوتعد مواجهتا الرياض والنصر حاسمتين في تحديد مستقبله مع الفريق.\n\nويأتي ذلك وسط استياء جماهيري من الاختيارات الفنية وأسلوب اللعب، بعد التعادل مع الخلود بهدفين لكل فريق والفوز الصعب على أبها بهدف دون رد.\n\nوبحسب الطرح، قد تحسم الخسارة أمام النصر قرار الرحيل، بينما يبقى الاستمرار الأرجح إذا قدم الفريق مستويين مقنعين وحقق نتيجتين إيجابيتين.\n\nويستضيف الهلال الرياض مساء اليوم في مباراة مؤجلة من الجولة التاسعة، وهو متصدر برصيد أربعين نقطة من خمس عشرة مباراة، بينما يحتل الرياض المركز الخامس عشر.\n\nهل ترى أن مستوى الهلال الحالي يبرر تغيير المدرب؟\n\n#الهلال #دوري_روشن #إنزاجي",
-    "status": "now",
+    "status": "published",
     "titel": "مصير إنزاجي على المحك قبل مواجهتي الرياض والنصر",
-    "quelle_url": "https://www.sportksa.net/main/archives/509037"
+    "quelle_url": "https://www.sportksa.net/main/archives/509037",
+    "meta_id": "122120751765541897",
+    "published_at": "2026-12-21T11:41:25.963059+00:00"
   },
   {
     "id": "20261221-1240-1-ig-story",
@@ -27886,9 +27888,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261221-1240-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "مصير إنزاجي على المحك قبل مواجهتي الرياض والنصر",
-    "quelle_url": "https://www.sportksa.net/main/archives/509037"
+    "quelle_url": "https://www.sportksa.net/main/archives/509037",
+    "meta_id": "17893577751565582",
+    "published_at": "2026-12-21T11:41:25.963059+00:00"
   },
   {
     "id": "20261221-1240-2-fb-feed",
@@ -27896,9 +27900,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261221-1240-2.png",
     "caption": "الهريفي: الألفية قد تكون سبب بقاء رونالدو في النصر\n\nقال فهد الهريفي، نجم النصر السابق، إن هدف بلوغ ألف هدف في مسيرة كريستيانو رونالدو قد يكون أهم أسباب بقائه مع النادي.\n\nوبحسب الإحصاءات المتداولة، سجل رونالدو تسعمئة وواحدًا وتسعين هدفًا مع أنديته ومنتخب البرتغال، ويفصله تسعة أهداف عن الرقم ألف.\n\nوأضاف أن وجوده مع النصر كان دافعًا لاقترابه من هذا الإنجاز، وأنه سيواصل مع الفريق إن لم يحققه، متمنيًا أن يتحقق قبل نهاية الموسم.\n\nوأقر بأن رونالدو وسّع القاعدة الجماهيرية للنادي، لكنه شدد على أن النصر لم يستمد مكانته من لاعب واحد.\n\nهل يبلغ رونالدو الألف هدف قبل نهاية الموسم؟\n\n#النصر #رونالدو #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الهريفي: الألفية قد تكون سبب بقاء رونالدو في النصر",
-    "quelle_url": "https://www.sportksa.net/main/archives/509035"
+    "quelle_url": "https://www.sportksa.net/main/archives/509035",
+    "meta_id": "122120751951541897",
+    "published_at": "2026-12-21T11:41:25.963059+00:00"
   },
   {
     "id": "20261221-1240-2-ig-story",
@@ -27906,8 +27912,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261221-1240-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الهريفي: الألفية قد تكون سبب بقاء رونالدو في النصر",
-    "quelle_url": "https://www.sportksa.net/main/archives/509035"
+    "quelle_url": "https://www.sportksa.net/main/archives/509035",
+    "meta_id": "18114805331258280",
+    "published_at": "2026-12-21T11:41:25.963059+00:00"
   }
 ]
