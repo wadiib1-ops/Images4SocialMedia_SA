@@ -27729,5 +27729,45 @@
     "quelle_url": "https://ajel.sa/sports/bpw7e1w0y",
     "meta_id": "18019152068994989",
     "published_at": "2026-12-21T05:43:06.139805+00:00"
+  },
+  {
+    "id": "20261221-0840-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261221-0840-1.png",
+    "caption": "الأهلي والنصر في نهائي السوبر الأربعاء السابعة مساءً\n\nيلتقي الأهلي والنصر في نهائي كأس السوبر السعودي بالكويت.\n\nوتقام المباراة يوم الأربعاء الثالث والعشرين من ديسمبر.\n\nوتنطلق في السابعة مساءً بتوقيت مكة المكرمة.\n\nوتنقلها شبكة ثمانية وتطبيقها، إلى جانب قناة الكويت الرياضية.\n\nتأهل النصر بعد فوزه على الخلود بهدفين دون رد.\n\nوتأهل الأهلي على حساب القادسية في نصف النهائي.\n\nمن تتوقع أن يرفع الكأس؟\n\n#الأهلي #النصر #السوبر_السعودي",
+    "status": "now",
+    "titel": "الأهلي والنصر في نهائي السوبر الأربعاء السابعة مساءً",
+    "quelle_url": "https://www.sportksa.net/main/archives/509026"
+  },
+  {
+    "id": "20261221-0840-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261221-0840-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الأهلي والنصر في نهائي السوبر الأربعاء السابعة مساءً",
+    "quelle_url": "https://www.sportksa.net/main/archives/509026"
+  },
+  {
+    "id": "20261221-0840-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261221-0840-2.png",
+    "caption": "النصر يحقق سبعة انتصارات متتالية، أطول سلسلة مع بوستيكوجلو\n\nفاز النصر على الخلود بهدفين دون رد في نصف نهائي السوبر.\n\nوهو الانتصار السابع على التوالي لفريق المدرب الأسترالي.\n\nبدأت السلسلة بالفوز على السد القطري في النخبة الآسيوية.\n\nثم تواصلت أمام الحزم والقادسية والغرافة والشباب والفيحاء.\n\nويخوض النصر النهائي أمام الأهلي بمعنويات مرتفعة.\n\nهل ينجح النصر في مواصلة السلسلة أمام الأهلي؟\n\n#النصر #بوستيكوجلو #السوبر_السعودي",
+    "status": "now",
+    "titel": "النصر يحقق سبعة انتصارات متتالية، أطول سلسلة مع بوستيكوجلو",
+    "quelle_url": "https://www.kooora.com/كرة-قدم/أخبار/قبل-نهائي-السوبر--بوستيكوجلو-يحقق-رقمًا-قياسيًا-مع-النصر/blt3437d5e0ffd68fec"
+  },
+  {
+    "id": "20261221-0840-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261221-0840-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "النصر يحقق سبعة انتصارات متتالية، أطول سلسلة مع بوستيكوجلو",
+    "quelle_url": "https://www.kooora.com/كرة-قدم/أخبار/قبل-نهائي-السوبر--بوستيكوجلو-يحقق-رقمًا-قياسيًا-مع-النصر/blt3437d5e0ffd68fec"
   }
 ]
