@@ -28337,5 +28337,45 @@
     "quelle_url": "https://arriyadiyah.com/907669",
     "meta_id": "18094368443284826",
     "published_at": "2026-12-22T09:42:36.787499+00:00"
+  },
+  {
+    "id": "20261222-sammel-1000-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261222-sammel-1000-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261222-sammel-1000.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-22T10:03:54Z",
+    "titel": "مارتينيز خارج نهائي السوبر ووكيل العقيدي يحسم الجدل والأهلي يطلب حكمًا من النخبة",
+    "quelle_url": "https://arriyadiyah.com/907672",
+    "feed_ids": [
+      "20261222-1031-1-fb-feed",
+      "20261222-1031-2-fb-feed",
+      "20261222-0640-2-fb-feed",
+      "20261222-0835-1-fb-feed",
+      "20261222-0640-1-fb-feed",
+      "20261222-0835-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261222-sammel-1000-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261222-sammel-1000-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261222-sammel-1000.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-22T10:03:54Z",
+    "titel": "مارتينيز خارج نهائي السوبر ووكيل العقيدي يحسم الجدل والأهلي يطلب حكمًا من النخبة",
+    "quelle_url": "https://arriyadiyah.com/907672",
+    "feed_ids": [
+      "20261222-1031-1-fb-feed",
+      "20261222-1031-2-fb-feed",
+      "20261222-0640-2-fb-feed",
+      "20261222-0835-1-fb-feed",
+      "20261222-0640-1-fb-feed",
+      "20261222-0835-2-fb-feed"
+    ]
   }
 ]
