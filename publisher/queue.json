@@ -28296,9 +28296,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261222-1031-1.png",
     "caption": "مارتينيز يغيب عن نهائي السوبر وبوشل في دائرة الشك\n\nأظهرت الفحوص الطبية عودة آلام غضروف الركبة لدى مدافع النصر إينيجو مارتينيز، وبحسب مصادر سيغيب عن نهائي السوبر السعودي أمام الأهلي يوم الأربعاء.\n\nوطلب اللاعب فحص حالته في عيادة متخصصة خارج السعودية، بعد إصابته أمام الحزم في الثامن والعشرين من نوفمبر.\n\nأما نواف بوشل فتعرض لشد في العضلة الخلفية أمام الخلود، وأوصى طبيب النادي بعشرة إلى أربعة عشر يومًا من التأهيل، مع فحص جديد الثلاثاء لحسم مشاركته.\n\nهل يعوض النصر غياب قلبي دفاعه في النهائي؟\n\n#النصر #كأس_السوبر_السعودي",
-    "status": "now",
+    "status": "published",
     "titel": "مارتينيز يغيب عن نهائي السوبر وبوشل في دائرة الشك",
-    "quelle_url": "https://arriyadiyah.com/907672"
+    "quelle_url": "https://arriyadiyah.com/907672",
+    "meta_id": "122120954631541897",
+    "published_at": "2026-12-22T09:42:36.787499+00:00"
   },
   {
     "id": "20261222-1031-1-ig-story",
@@ -28306,9 +28308,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261222-1031-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "مارتينيز يغيب عن نهائي السوبر وبوشل في دائرة الشك",
-    "quelle_url": "https://arriyadiyah.com/907672"
+    "quelle_url": "https://arriyadiyah.com/907672",
+    "meta_id": "18092016122313549",
+    "published_at": "2026-12-22T09:42:36.787499+00:00"
   },
   {
     "id": "20261222-1031-2-fb-feed",
@@ -28316,9 +28320,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261222-1031-2.png",
     "caption": "وكيل العقيدي ينفي توقيعه للهلال\n\nنفى مشعل السفاعي، وكيل أعمال حارس النصر نواف العقيدي، ما تردد عن توقيع اللاعب للهلال.\n\nويدخل العقيدي الفترة الحرة لمدة ستة أشهر مطلع يناير المقبل، ولا يحق له قبل ذلك التوقيع لأي نادٍ غير النصر.\n\nولم تفاوض إدارة النصر الحارس على تجديد عقده حتى مساء الإثنين، ولن تبدأ المفاوضات مع الأندية المهتمة قبل دخوله الفترة الحرة.\n\nهل يجب أن يتحرك النصر لتجديد عقد حارسه؟\n\n#النصر #العقيدي",
-    "status": "now",
+    "status": "published",
     "titel": "وكيل العقيدي ينفي توقيعه للهلال",
-    "quelle_url": "https://arriyadiyah.com/907669"
+    "quelle_url": "https://arriyadiyah.com/907669",
+    "meta_id": "122120955081541897",
+    "published_at": "2026-12-22T09:42:36.787499+00:00"
   },
   {
     "id": "20261222-1031-2-ig-story",
@@ -28326,8 +28332,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261222-1031-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "وكيل العقيدي ينفي توقيعه للهلال",
-    "quelle_url": "https://arriyadiyah.com/907669"
+    "quelle_url": "https://arriyadiyah.com/907669",
+    "meta_id": "18094368443284826",
+    "published_at": "2026-12-22T09:42:36.787499+00:00"
   }
 ]
