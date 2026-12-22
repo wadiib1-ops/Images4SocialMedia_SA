@@ -28388,9 +28388,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261222-1235-1.png",
     "caption": "إنزاجي يكشف سبب استبدال بونو بين الشوطين\n\nتحدث مدرب الهلال بعد الفوز على الرياض برباعية نظيفة في دوري روشن.\n\nوقال إن التبديل لم يكن فنيًا، فبونو عانى إرهاقًا خفيفًا في الشوط الأول، لذلك فضّل إراحته في الشوط الثاني والهلال متقدم بثلاثة أهداف.\n\nوعن سالم الدوسري قال إنه مع المجموعة، ومعه سلطان مندش، وأوضح أن الاختيار وقع على اللاعبين الذين شاركوا في المباراة.\n\nهل كان قرار إراحة بونو مناسبًا في ظل تقدم الهلال؟\n\n#الهلال #دوري_روشن #بونو",
-    "status": "now",
+    "status": "published",
     "titel": "إنزاجي يكشف سبب استبدال بونو بين الشوطين",
-    "quelle_url": "https://www.goal.com/ar-sa/أخبار/بعد-رباعية-الرياض-سيموني-إنزاجي-يفسر-خروج-ياسين-بونو-بين-الشوطين-وموقف-سالم-الدوسري/bltf217b9f50cb18aca"
+    "quelle_url": "https://www.goal.com/ar-sa/أخبار/بعد-رباعية-الرياض-سيموني-إنزاجي-يفسر-خروج-ياسين-بونو-بين-الشوطين-وموقف-سالم-الدوسري/bltf217b9f50cb18aca",
+    "meta_id": "122120988159541897",
+    "published_at": "2026-12-22T11:42:39.925833+00:00"
   },
   {
     "id": "20261222-1235-1-ig-story",
@@ -28398,9 +28400,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261222-1235-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "إنزاجي يكشف سبب استبدال بونو بين الشوطين",
-    "quelle_url": "https://www.goal.com/ar-sa/أخبار/بعد-رباعية-الرياض-سيموني-إنزاجي-يفسر-خروج-ياسين-بونو-بين-الشوطين-وموقف-سالم-الدوسري/bltf217b9f50cb18aca"
+    "quelle_url": "https://www.goal.com/ar-sa/أخبار/بعد-رباعية-الرياض-سيموني-إنزاجي-يفسر-خروج-ياسين-بونو-بين-الشوطين-وموقف-سالم-الدوسري/bltf217b9f50cb18aca",
+    "meta_id": "18352759462251322",
+    "published_at": "2026-12-22T11:42:39.925833+00:00"
   },
   {
     "id": "20261222-1235-2-fb-feed",
@@ -28408,9 +28412,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261222-1235-2.png",
     "caption": "الهلال بلا خسارة خارج أرضه منذ إحدى عشرة مباراة\n\nمدد الهلال سلسلته في دوري روشن بعد الفوز على الرياض برباعية.\n\nوحقق في هذه المباريات سبعة انتصارات وأربعة تعادلات دون أي خسارة، وسجل الفريق في كل مباراة منها بمجموع سبعة وعشرين هدفًا.\n\nسجل الأهداف الأربعة كنو ومارتينيلي وواتكينز وثيو هيرنانديز، ويتصدر الهلال بثلاثة وأربعين نقطة متقدمًا بثلاث نقاط عن النصر.\n\nهل ينجح الهلال في الحفاظ على الصدارة حتى نهاية الموسم؟\n\n#الهلال #دوري_روشن #الدوري_السعودي",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال بلا خسارة خارج أرضه منذ إحدى عشرة مباراة",
-    "quelle_url": "https://www.sportksa.net/main/archives/509048"
+    "quelle_url": "https://www.sportksa.net/main/archives/509048",
+    "meta_id": "122120988399541897",
+    "published_at": "2026-12-22T11:42:39.925833+00:00"
   },
   {
     "id": "20261222-1235-2-ig-story",
@@ -28418,8 +28424,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261222-1235-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال بلا خسارة خارج أرضه منذ إحدى عشرة مباراة",
-    "quelle_url": "https://www.sportksa.net/main/archives/509048"
+    "quelle_url": "https://www.sportksa.net/main/archives/509048",
+    "meta_id": "18105476192422254",
+    "published_at": "2026-12-22T11:42:39.925833+00:00"
   }
 ]
