@@ -28484,9 +28484,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261222-1640-1.png",
     "caption": "أكد عبدالله الحمدان، لاعب النصر، جاهزية الفريق الكاملة لنهائي السوبر أمام الأهلي.\n\nوقال خلال المؤتمر الصحفي إن الهدف الوحيد هو العودة بالكأس إلى الرياض. واحترم قوة الأهلي، لكنه رأى أن النصر يملك الحافز والإمكانات.\n\nوتحدث عن فترة شك مر بها في بداية انضمامه وتجاوزها، وأبدى استعداده للعب في أي مركز يخدم الفريق.\n\nوشدد على أنه لا مجال للأعذار، فالاستعدادات مكتملة، وشكر الجماهير على دعمها ووعد ببذل أقصى جهد لإسعادها.\n\nما توقعك لنتيجة نهائي السوبر بين النصر والأهلي؟\n\n#النصر #كأس_السوبر #الحمدان",
-    "status": "now",
+    "status": "published",
     "titel": "الحمدان: لا أعذار في نهائي السوبر والهدف العودة بالكأس إلى الرياض",
-    "quelle_url": "https://www.sportksa.net/main/archives/509077"
+    "quelle_url": "https://www.sportksa.net/main/archives/509077",
+    "meta_id": "122121038259541897",
+    "published_at": "2026-12-22T15:49:28.337747+00:00"
   },
   {
     "id": "20261222-1640-1-ig-story",
@@ -28494,9 +28496,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261222-1640-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الحمدان: لا أعذار في نهائي السوبر والهدف العودة بالكأس إلى الرياض",
-    "quelle_url": "https://www.sportksa.net/main/archives/509077"
+    "quelle_url": "https://www.sportksa.net/main/archives/509077",
+    "meta_id": "18656514046033579",
+    "published_at": "2026-12-22T15:49:28.337747+00:00"
   },
   {
     "id": "20261222-1640-2-fb-feed",
@@ -28504,9 +28508,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261222-1640-2.png",
     "caption": "أكد مدرب الأهلي مارينو بوسيتش جاهزية لاعبيه لنهائي السوبر أمام النصر.\n\nوقال إن بلوغ النهائيات محطة مهمة لأن فرص الألقاب لا تتكرر كثيرًا، وأوضح أن الفريق تطور فنيًا خلال الأشهر الثلاثة الماضية.\n\nوأقر بصعوبة مواجهة النصر، لكنه شدد على أن الأهلي يملك عناصر حاسمة، ويدرس الجهاز الفني نقاط قوة المنافس لرسم الخطة الأنسب.\n\nوقال لجماهير الأهلي إنه لا وعود بالنتائج، لكن القتال والانضباط مضمونان، وأضاف أن اللقب سيكون للفريق الأكثر ثباتًا في التفاصيل.\n\nمن تتوقعون أن يحسم نهائي السوبر بين الأهلي والنصر؟\n\n#الأهلي #كأس_السوبر #بوسيتش",
-    "status": "now",
+    "status": "published",
     "titel": "بوسيتش لجماهير الأهلي: لا وعود بالنتائج لكن القتال والانضباط مضمونان",
-    "quelle_url": "https://www.sportksa.net/main/archives/509074"
+    "quelle_url": "https://www.sportksa.net/main/archives/509074",
+    "meta_id": "122121038769541897",
+    "published_at": "2026-12-22T15:49:28.337747+00:00"
   },
   {
     "id": "20261222-1640-2-ig-story",
@@ -28514,8 +28520,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261222-1640-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بوسيتش لجماهير الأهلي: لا وعود بالنتائج لكن القتال والانضباط مضمونان",
-    "quelle_url": "https://www.sportksa.net/main/archives/509074"
+    "quelle_url": "https://www.sportksa.net/main/archives/509074",
+    "meta_id": "18101770142124996",
+    "published_at": "2026-12-22T15:49:28.337747+00:00"
   }
 ]
