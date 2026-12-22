@@ -28721,7 +28721,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261222-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261222-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-22T22:03:48Z",
     "titel": "إنفانتينو وبينهيرو في نهائي السوبر والجابر يؤيد رحيل إنزاجي وبونو يعادل رقم المسيليم",
     "quelle_url": "https://www.akhbaar24.com/سبورت-24/الكرة-السعودية/الاتحاد-الكويتي-يعلن-حضور-إنفانتينو-نهائي-السوبر-السعودي-779849",
@@ -28732,7 +28732,9 @@
       "20261222-1840-1-fb-feed",
       "20261222-2040-1-fb-feed",
       "20261222-2040-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1921209662570332",
+    "published_at": "2026-12-22T22:04:06.705516+00:00"
   },
   {
     "id": "20261222-sammel-2200-ig-reel",
@@ -28741,7 +28743,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261222-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261222-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-22T22:03:48Z",
     "titel": "إنفانتينو وبينهيرو في نهائي السوبر والجابر يؤيد رحيل إنزاجي وبونو يعادل رقم المسيليم",
     "quelle_url": "https://www.akhbaar24.com/سبورت-24/الكرة-السعودية/الاتحاد-الكويتي-يعلن-حضور-إنفانتينو-نهائي-السوبر-السعودي-779849",
@@ -28752,6 +28754,8 @@
       "20261222-1840-1-fb-feed",
       "20261222-2040-1-fb-feed",
       "20261222-2040-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17947819401391893",
+    "published_at": "2026-12-22T22:04:06.705516+00:00"
   }
 ]
