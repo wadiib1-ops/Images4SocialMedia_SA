@@ -28713,5 +28713,45 @@
     "quelle_url": "https://www.akhbaar24.com/سبورت-24/الكرة-السعودية/الاتحاد-الكويتي-يعلن-حضور-إنفانتينو-نهائي-السوبر-السعودي-779849",
     "meta_id": "17930331780530383",
     "published_at": "2026-12-22T21:40:57.701312+00:00"
+  },
+  {
+    "id": "20261222-sammel-2200-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261222-sammel-2200-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261222-sammel-2200.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-22T22:03:48Z",
+    "titel": "إنفانتينو وبينهيرو في نهائي السوبر والجابر يؤيد رحيل إنزاجي وبونو يعادل رقم المسيليم",
+    "quelle_url": "https://www.akhbaar24.com/سبورت-24/الكرة-السعودية/الاتحاد-الكويتي-يعلن-حضور-إنفانتينو-نهائي-السوبر-السعودي-779849",
+    "feed_ids": [
+      "20261222-2235-2-fb-feed",
+      "20261222-1840-2-fb-feed",
+      "20261222-2235-1-fb-feed",
+      "20261222-1840-1-fb-feed",
+      "20261222-2040-1-fb-feed",
+      "20261222-2040-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261222-sammel-2200-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261222-sammel-2200-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261222-sammel-2200.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-22T22:03:48Z",
+    "titel": "إنفانتينو وبينهيرو في نهائي السوبر والجابر يؤيد رحيل إنزاجي وبونو يعادل رقم المسيليم",
+    "quelle_url": "https://www.akhbaar24.com/سبورت-24/الكرة-السعودية/الاتحاد-الكويتي-يعلن-حضور-إنفانتينو-نهائي-السوبر-السعودي-779849",
+    "feed_ids": [
+      "20261222-2235-2-fb-feed",
+      "20261222-1840-2-fb-feed",
+      "20261222-2235-1-fb-feed",
+      "20261222-1840-1-fb-feed",
+      "20261222-2040-1-fb-feed",
+      "20261222-2040-2-fb-feed"
+    ]
   }
 ]
