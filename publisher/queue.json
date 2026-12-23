@@ -28877,5 +28877,43 @@
     "quelle_url": "https://ajel.sa/sports/7nvv0elwe",
     "meta_id": "18209407690377801",
     "published_at": "2026-12-23T09:41:33.267236+00:00"
+  },
+  {
+    "id": "20261223-sammel-1000-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261223-sammel-1000-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261223-sammel-1000.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-23T10:04:06Z",
+    "titel": "النصر والأهلي يتنافسان على السوبر الليلة وميندي يعود وجدل حول حكم النهائي",
+    "quelle_url": "https://ajel.sa/sports/7nvv0elwe",
+    "feed_ids": [
+      "20261223-1035-1-fb-feed",
+      "20261223-0835-1-fb-feed",
+      "20261223-0635-1-fb-feed",
+      "20261223-0835-2-fb-feed",
+      "20261223-0635-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261223-sammel-1000-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261223-sammel-1000-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261223-sammel-1000.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-23T10:04:06Z",
+    "titel": "النصر والأهلي يتنافسان على السوبر الليلة وميندي يعود وجدل حول حكم النهائي",
+    "quelle_url": "https://ajel.sa/sports/7nvv0elwe",
+    "feed_ids": [
+      "20261223-1035-1-fb-feed",
+      "20261223-0835-1-fb-feed",
+      "20261223-0635-1-fb-feed",
+      "20261223-0835-2-fb-feed",
+      "20261223-0635-2-fb-feed"
+    ]
   }
 ]
