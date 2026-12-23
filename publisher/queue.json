@@ -29047,7 +29047,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261223-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261223-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-23T16:04:11Z",
     "titel": "رونالدو جاهز للنهائي والنصر يتحدى عقدة الأهلي وإنفلونزا الخيبري تربك الحسابات",
     "quelle_url": "https://www.sportksa.net/main/archives/509083",
@@ -29057,7 +29057,9 @@
       "20261223-1435-1-fb-feed",
       "20261223-1635-1-fb-feed",
       "20261223-1435-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2462770694129988",
+    "published_at": "2026-12-23T16:04:29.156488+00:00"
   },
   {
     "id": "20261223-sammel-1600-ig-reel",
@@ -29066,7 +29068,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261223-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261223-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-23T16:04:11Z",
     "titel": "رونالدو جاهز للنهائي والنصر يتحدى عقدة الأهلي وإنفلونزا الخيبري تربك الحسابات",
     "quelle_url": "https://www.sportksa.net/main/archives/509083",
@@ -29076,6 +29078,8 @@
       "20261223-1435-1-fb-feed",
       "20261223-1635-1-fb-feed",
       "20261223-1435-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17906792475377664",
+    "published_at": "2026-12-23T16:04:29.156488+00:00"
   }
 ]
