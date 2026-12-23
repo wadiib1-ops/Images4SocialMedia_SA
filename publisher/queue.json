@@ -28860,9 +28860,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261223-1035-1.png",
     "caption": "يلتقي النصر والأهلي اليوم في نهائي كأس السوبر السعودي بسجل متوازن في آخر ست مواجهات بينهما.\n\nفاز كل فريق مرتين وانتهت مباراتان بالتعادل. آخر فوز للأهلي كان بثلاثة أهداف مقابل هدف في العشرين من نوفمبر، وآخر فوز للنصر كان بهدفين دون رد في التاسع والعشرين من أبريل.\n\nوبلغ الفريقان النهائي بالفوز على الخلود والقادسية بهدفين دون رد، وتنطلق المباراة في السابعة مساءً بتوقيت الرياض على ملعب جابر الأحمد في الكويت.\n\nمن ترونه الأقرب إلى رفع الكأس الليلة؟\n\n#كأس_السوبر_السعودي #النصر #الأهلي",
-    "status": "now",
+    "status": "published",
     "titel": "النصر والأهلي في نهائي السوبر بسجل متوازن في آخر ست مواجهات",
-    "quelle_url": "https://ajel.sa/sports/7nvv0elwe"
+    "quelle_url": "https://ajel.sa/sports/7nvv0elwe",
+    "meta_id": "122121208677541897",
+    "published_at": "2026-12-23T09:41:33.267236+00:00"
   },
   {
     "id": "20261223-1035-1-ig-story",
@@ -28870,8 +28872,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261223-1035-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "النصر والأهلي في نهائي السوبر بسجل متوازن في آخر ست مواجهات",
-    "quelle_url": "https://ajel.sa/sports/7nvv0elwe"
+    "quelle_url": "https://ajel.sa/sports/7nvv0elwe",
+    "meta_id": "18209407690377801",
+    "published_at": "2026-12-23T09:41:33.267236+00:00"
   }
 ]
