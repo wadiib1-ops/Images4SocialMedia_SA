@@ -28926,9 +28926,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261223-1235-1.png",
     "caption": "أكد مدرب النصر أنجي بوستيكوجلو أن كريستيانو رونالدو جاهز لخوض نهائي كأس السوبر السعودي أمام الأهلي في الكويت.\n\nوقال إن كثيرين يحاولون تفسير ما يشعر به اللاعب لكنهم مخطئون في ذلك، ووصفه بأنه ليس شخصًا عاديًا ويفكر بطريقة مختلفة.\n\nوأثنى المدرب على عبدالله الحمدان، وأكد أنه سيقدم كل ما لديه في أي مركز يلعب فيه.\n\nوأوضح أن تركيزه منصب على الفوز باللقب، وأنه لا يهتم بما حدث في نهائيات سابقة، وأعرب عن ثقته بأن جماهير النصر ستصنع أجواء مميزة في الملعب.\n\nهل ترى أن جاهزية رونالدو ستحسم نهائي السوبر لصالح النصر؟\n\n#النصر #كأس_السوبر #رونالدو",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوجلو: رونالدو جاهز وليس لاعبًا عاديًا",
-    "quelle_url": "https://www.sportksa.net/main/archives/509083"
+    "quelle_url": "https://www.sportksa.net/main/archives/509083",
+    "meta_id": "122121227367541897",
+    "published_at": "2026-12-23T11:41:36.577031+00:00"
   },
   {
     "id": "20261223-1235-1-ig-story",
@@ -28936,8 +28938,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261223-1235-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوجلو: رونالدو جاهز وليس لاعبًا عاديًا",
-    "quelle_url": "https://www.sportksa.net/main/archives/509083"
+    "quelle_url": "https://www.sportksa.net/main/archives/509083",
+    "meta_id": "18040632371898496",
+    "published_at": "2026-12-23T11:41:36.577031+00:00"
   }
 ]
