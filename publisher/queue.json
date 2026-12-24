@@ -29276,9 +29276,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261224-0635-1.png",
     "caption": "ماني وبينتو يحصدان جوائز السوبر الفردية\n\nتوج السنغالي ساديو ماني بجائزة أفضل لاعب في كأس السوبر السعودي.\n\nجاء ذلك بعد تسجيله الهدف الثالث للنصر في شباك الأهلي.\n\nونال البرازيلي بينتو جائزة أفضل حارس مرمى في البطولة.\n\nوكان النصر قد حسم النهائي بثلاثة أهداف مقابل هدف في الكويت.\n\nمن برأيك الأحق بلقب أفضل لاعب في السوبر؟\n\n#النصر #السوبر_السعودي #ماني",
-    "status": "now",
+    "status": "published",
     "titel": "ماني وبينتو يحصدان جوائز السوبر الفردية",
-    "quelle_url": "https://www.sportksa.net/main/archives/509098"
+    "quelle_url": "https://www.sportksa.net/main/archives/509098",
+    "meta_id": "122121382569541897",
+    "published_at": "2026-12-24T05:40:52.195342+00:00"
   },
   {
     "id": "20261224-0635-1-ig-story",
@@ -29286,9 +29288,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261224-0635-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ماني وبينتو يحصدان جوائز السوبر الفردية",
-    "quelle_url": "https://www.sportksa.net/main/archives/509098"
+    "quelle_url": "https://www.sportksa.net/main/archives/509098",
+    "meta_id": "18009771465001978",
+    "published_at": "2026-12-24T05:40:52.195342+00:00"
   },
   {
     "id": "20261224-0635-2-fb-feed",
@@ -29296,9 +29300,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261224-0635-2.png",
     "caption": "رونالدو يرفع رصيده إلى ثمانٍ وثلاثين بطولة\n\nجاء ذلك بعد تتويج النصر بكأس السوبر السعودي على حساب الأهلي.\n\nوسجل رونالدو في النهائي ليبلغ تسعمئة واثنين وتسعين هدفًا في مسيرته.\n\nويفصله ثمانية أهداف فقط عن حاجز الألف هدف.\n\nوهذا ثالث ألقابه مع النصر بعد البطولة العربية والدوري.\n\nما توقعك لموعد وصول رونالدو إلى الألف هدف؟\n\n#رونالدو #النصر #السوبر_السعودي",
-    "status": "now",
+    "status": "published",
     "titel": "رونالدو يرفع رصيده إلى ثمانٍ وثلاثين بطولة",
-    "quelle_url": "https://www.sportksa.net/main/archives/509101"
+    "quelle_url": "https://www.sportksa.net/main/archives/509101",
+    "meta_id": "122121382887541897",
+    "published_at": "2026-12-24T05:40:52.195342+00:00"
   },
   {
     "id": "20261224-0635-2-ig-story",
@@ -29306,8 +29312,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261224-0635-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "رونالدو يرفع رصيده إلى ثمانٍ وثلاثين بطولة",
-    "quelle_url": "https://www.sportksa.net/main/archives/509101"
+    "quelle_url": "https://www.sportksa.net/main/archives/509101",
+    "meta_id": "18007568487001920",
+    "published_at": "2026-12-24T05:40:52.195342+00:00"
   }
 ]
