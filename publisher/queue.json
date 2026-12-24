@@ -29609,7 +29609,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261224-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261224-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-24T16:04:47Z",
     "titel": "رونالدو إلى دبي بعد التتويج بالسوبر والرابطة توضح سبب تغيير المخرج والقادسية ينقل تدريباته",
     "quelle_url": "https://www.sportksa.net/main/archives/509119",
@@ -29620,7 +29620,9 @@
       "20261224-1235-2-fb-feed",
       "20261224-1635-1-fb-feed",
       "20261224-1435-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1229699692722001",
+    "published_at": "2026-12-24T16:05:06.040595+00:00"
   },
   {
     "id": "20261224-sammel-1600-ig-reel",
@@ -29629,7 +29631,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261224-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261224-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-24T16:04:47Z",
     "titel": "رونالدو إلى دبي بعد التتويج بالسوبر والرابطة توضح سبب تغيير المخرج والقادسية ينقل تدريباته",
     "quelle_url": "https://www.sportksa.net/main/archives/509119",
@@ -29640,6 +29642,8 @@
       "20261224-1235-2-fb-feed",
       "20261224-1635-1-fb-feed",
       "20261224-1435-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18109657664383561",
+    "published_at": "2026-12-24T16:05:06.040595+00:00"
   }
 ]
