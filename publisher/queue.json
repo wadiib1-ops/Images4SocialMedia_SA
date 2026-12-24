@@ -29269,5 +29269,45 @@
     ],
     "meta_id": "18140689525658786",
     "published_at": "2026-12-23T22:04:31.178165+00:00"
+  },
+  {
+    "id": "20261224-0635-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261224-0635-1.png",
+    "caption": "ماني وبينتو يحصدان جوائز السوبر الفردية\n\nتوج السنغالي ساديو ماني بجائزة أفضل لاعب في كأس السوبر السعودي.\n\nجاء ذلك بعد تسجيله الهدف الثالث للنصر في شباك الأهلي.\n\nونال البرازيلي بينتو جائزة أفضل حارس مرمى في البطولة.\n\nوكان النصر قد حسم النهائي بثلاثة أهداف مقابل هدف في الكويت.\n\nمن برأيك الأحق بلقب أفضل لاعب في السوبر؟\n\n#النصر #السوبر_السعودي #ماني",
+    "status": "now",
+    "titel": "ماني وبينتو يحصدان جوائز السوبر الفردية",
+    "quelle_url": "https://www.sportksa.net/main/archives/509098"
+  },
+  {
+    "id": "20261224-0635-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261224-0635-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "ماني وبينتو يحصدان جوائز السوبر الفردية",
+    "quelle_url": "https://www.sportksa.net/main/archives/509098"
+  },
+  {
+    "id": "20261224-0635-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261224-0635-2.png",
+    "caption": "رونالدو يرفع رصيده إلى ثمانٍ وثلاثين بطولة\n\nجاء ذلك بعد تتويج النصر بكأس السوبر السعودي على حساب الأهلي.\n\nوسجل رونالدو في النهائي ليبلغ تسعمئة واثنين وتسعين هدفًا في مسيرته.\n\nويفصله ثمانية أهداف فقط عن حاجز الألف هدف.\n\nوهذا ثالث ألقابه مع النصر بعد البطولة العربية والدوري.\n\nما توقعك لموعد وصول رونالدو إلى الألف هدف؟\n\n#رونالدو #النصر #السوبر_السعودي",
+    "status": "now",
+    "titel": "رونالدو يرفع رصيده إلى ثمانٍ وثلاثين بطولة",
+    "quelle_url": "https://www.sportksa.net/main/archives/509101"
+  },
+  {
+    "id": "20261224-0635-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261224-0635-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "رونالدو يرفع رصيده إلى ثمانٍ وثلاثين بطولة",
+    "quelle_url": "https://www.sportksa.net/main/archives/509101"
   }
 ]
