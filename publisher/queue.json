@@ -29372,9 +29372,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261224-1035-1.png",
     "caption": "إنفانتينو يصف ملعب الملك فهد بالجوهرة الحقيقية\n\nاستقبل وزير الرياضة الأمير عبدالعزيز بن تركي الفيصل رئيس الفيفا جياني إنفانتينو في ملعب مدينة الملك فهد الرياضية بالرياض، وتفقدا أعمال التطوير الجديدة.\n\nوأشاد إنفانتينو بالتحول الكبير في القطاع الرياضي، وقال إن كل مقعد يمنح رؤية كاملة للملعب.\n\nارتفعت السعة من ثمانية وخمسين ألفا إلى أكثر من سبعين ألف متفرج، مع أربع وعشرين شاشة عالية الدقة.\n\nويأتي التطوير ضمن الاستعدادات لكأس آسيا ومونديال ألفين وأربعة وثلاثين.\n\nهل تكفي هذه الملاعب لضمان نجاح البطولتين القادمتين في السعودية؟\n\n#الفيفا #ملعب_الملك_فهد #السعودية",
-    "status": "now",
+    "status": "published",
     "titel": "إنفانتينو يصف ملعب الملك فهد بالجوهرة الحقيقية",
-    "quelle_url": "https://ajel.sa/sports/hgsh8etrv"
+    "quelle_url": "https://ajel.sa/sports/hgsh8etrv",
+    "meta_id": "122121414105541897",
+    "published_at": "2026-12-24T09:44:01.651991+00:00"
   },
   {
     "id": "20261224-1035-1-ig-story",
@@ -29382,9 +29384,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261224-1035-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "إنفانتينو يصف ملعب الملك فهد بالجوهرة الحقيقية",
-    "quelle_url": "https://ajel.sa/sports/hgsh8etrv"
+    "quelle_url": "https://ajel.sa/sports/hgsh8etrv",
+    "meta_id": "18126532042976607",
+    "published_at": "2026-12-24T09:44:01.651991+00:00"
   },
   {
     "id": "20261224-1035-2-fb-feed",
@@ -29392,9 +29396,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261224-1035-2.png",
     "caption": "رئيس الاتحاد السعودي يشيد بنجاح كأس السوبر ويهنئ النصر\n\nشكر رئيس الاتحاد السعودي لكرة القدم ولي عهد الكويت على حضور نهائي السوبر، وأشار إلى دعم وزير الرياضة وحضوره النهائي مع رئيس الفيفا.\n\nوهنأ النصر وإدارته ولاعبيه وجماهيره بالتتويج، وتمنى التوفيق للأهلي والقادسية والخلود في المسابقات المقبلة.\n\nوأشاد بالمستوى الفني للأندية المشاركة وحضور الجماهير، ونوه بنجاح التنظيم وكرم الضيافة في الكويت.\n\nهل قدم التنظيم المشترك نسخة مميزة من كأس السوبر؟\n\n#كأس_السوبر_السعودي #النصر #الاتحاد_السعودي",
-    "status": "now",
+    "status": "published",
     "titel": "رئيس الاتحاد السعودي يشيد بنجاح كأس السوبر ويهنئ النصر",
-    "quelle_url": "https://ajel.sa/sports/ir6rp43ai"
+    "quelle_url": "https://ajel.sa/sports/ir6rp43ai",
+    "meta_id": "122121414393541897",
+    "published_at": "2026-12-24T09:44:01.651991+00:00"
   },
   {
     "id": "20261224-1035-2-ig-story",
@@ -29402,8 +29408,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261224-1035-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "رئيس الاتحاد السعودي يشيد بنجاح كأس السوبر ويهنئ النصر",
-    "quelle_url": "https://ajel.sa/sports/ir6rp43ai"
+    "quelle_url": "https://ajel.sa/sports/ir6rp43ai",
+    "meta_id": "18119227151618747",
+    "published_at": "2026-12-24T09:44:01.651991+00:00"
   }
 ]
