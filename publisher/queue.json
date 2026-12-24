@@ -29808,7 +29808,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261224-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261224-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-24T22:04:47Z",
     "titel": "مانشستر يونايتد يراقب نونيز وتوني يتصدر جوائز ديسمبر وبوشل يتحدث عن ألفية رونالدو",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D9%85%D8%AF%D9%88%D9%8A%D8%A9--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D9%95%D8%B1%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B9-%D9%86%D9%88%D9%86%D9%8A%D8%B2/blt04c00b3ef7b7e0ce",
@@ -29819,7 +29819,9 @@
       "20261224-1840-2-fb-feed",
       "20261224-2235-2-fb-feed",
       "20261224-2035-1-fb-feed"
-    ]
+    ],
+    "meta_id": "29721654584111821",
+    "published_at": "2026-12-24T22:05:21.281060+00:00"
   },
   {
     "id": "20261224-sammel-2200-ig-reel",
@@ -29828,7 +29830,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261224-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261224-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-24T22:04:47Z",
     "titel": "مانشستر يونايتد يراقب نونيز وتوني يتصدر جوائز ديسمبر وبوشل يتحدث عن ألفية رونالدو",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D9%85%D8%AF%D9%88%D9%8A%D8%A9--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D9%95%D8%B1%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B9-%D9%86%D9%88%D9%86%D9%8A%D8%B2/blt04c00b3ef7b7e0ce",
@@ -29839,6 +29841,8 @@
       "20261224-1840-2-fb-feed",
       "20261224-2235-2-fb-feed",
       "20261224-2035-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18032759954699471",
+    "published_at": "2026-12-24T22:05:21.281060+00:00"
   }
 ]
