@@ -4470,3 +4470,8 @@
 {"zeit": "24.12.2026 17:05:35", "aktion": "veröffentlicht", "beitrag": "20261224-sammel-1600-fb-reel", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 1229699692722001"}
 {"zeit": "24.12.2026 17:06:50", "aktion": "veröffentlicht", "beitrag": "20261224-sammel-1600-ig-reel", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18109657664383561"}
 {"zeit": "24.12.2026 17:06:50", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2257 Einträge geprüft"}
+{"zeit": "24.12.2026 18:40:53", "aktion": "fehlgeschlagen", "beitrag": "20261224-1840-1-fb-feed", "plattform": "facebook", "ergebnis": "fehler", "details": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AHEjhA64kMK7Eea0qK9xEX1\"}}"}
+{"zeit": "24.12.2026 18:41:31", "aktion": "veröffentlicht", "beitrag": "20261224-1840-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18113074055324792"}
+{"zeit": "24.12.2026 18:41:36", "aktion": "veröffentlicht", "beitrag": "20261224-1840-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122121493335541897"}
+{"zeit": "24.12.2026 18:42:08", "aktion": "veröffentlicht", "beitrag": "20261224-1840-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18111630002126461"}
+{"zeit": "24.12.2026 18:42:08", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2261 Einträge geprüft"}

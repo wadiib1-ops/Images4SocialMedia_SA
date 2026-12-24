@@ -29652,9 +29652,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261224-1840-1.png",
     "caption": "يونايتد يدرس ضم نونيز المعار من الهلال إلى الدرعية\n\nيدرس مانشستر يونايتد التعاقد مع المهاجم الأوروغواياني داروين نونيز في الانتقالات الشتوية.\n\nوبحسب تقارير صحفية، يبقى اللاعب مملوكًا للهلال ويلعب معارًا مع الدرعية حتى نهاية الموسم.\n\nوسجل نونيز سبعة أهداف وصنع هدفين في أربع عشرة مباراة بدوري روشن، بينها ثلاثية في شباك الخليج.\n\nوتتطلب الصفقة اتفاقًا لإنهاء الإعارة بين الهلال والدرعية والنادي الإنجليزي.\n\nهل يستحق نونيز فرصة العودة إلى الدوري الإنجليزي؟\n\n#الهلال #الدرعية #دوري_روشن",
-    "status": "now",
+    "status": "failed",
     "titel": "يونايتد يدرس ضم نونيز المعار من الهلال إلى الدرعية",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D9%85%D8%AF%D9%88%D9%8A%D8%A9--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D9%95%D8%B1%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B9-%D9%86%D9%88%D9%86%D9%8A%D8%B2/blt04c00b3ef7b7e0ce"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D9%85%D8%AF%D9%88%D9%8A%D8%A9--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D9%95%D8%B1%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B9-%D9%86%D9%88%D9%86%D9%8A%D8%B2/blt04c00b3ef7b7e0ce",
+    "error": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AHEjhA64kMK7Eea0qK9xEX1\"}}"
   },
   {
     "id": "20261224-1840-1-ig-story",
@@ -29662,9 +29663,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261224-1840-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "يونايتد يدرس ضم نونيز المعار من الهلال إلى الدرعية",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D9%85%D8%AF%D9%88%D9%8A%D8%A9--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D9%95%D8%B1%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B9-%D9%86%D9%88%D9%86%D9%8A%D8%B2/blt04c00b3ef7b7e0ce"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D9%85%D8%AF%D9%88%D9%8A%D8%A9--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D9%95%D8%B1%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B9-%D9%86%D9%88%D9%86%D9%8A%D8%B2/blt04c00b3ef7b7e0ce",
+    "meta_id": "18113074055324792",
+    "published_at": "2026-12-24T17:40:52.627596+00:00"
   },
   {
     "id": "20261224-1840-2-fb-feed",
@@ -29672,9 +29675,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261224-1840-2.png",
     "caption": "راكان الغامدي أفضل لاعب واعد في دوري روشن لشهر ديسمبر\n\nأعلنت رابطة الدوري السعودي للمحترفين فوز لاعب النصر راكان الغامدي بجائزة أفضل لاعب واعد لشهر ديسمبر.\n\nويبلغ الغامدي واحدًا وعشرين عامًا، وتألق في انتصارات النصر على القادسية والشباب والفيحاء.\n\nوافتتح التسجيل في نهائي السوبر أمام الأهلي، وسجل سابقًا أمام الغرافة آسيويًا.\n\nوكان رونالدو قد تنازل له عن جائزة رجل المباراة بعد مواجهة القادسية.\n\nهل يصبح الغامدي ركيزة أساسية في تشكيلة النصر؟\n\n#النصر #دوري_روشن #راكان_الغامدي",
-    "status": "now",
+    "status": "published",
     "titel": "راكان الغامدي أفضل لاعب واعد في دوري روشن لشهر ديسمبر",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%87%D8%A8%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%AC%D9%88%D9%8A--%D8%AC%D9%88%D9%87%D8%B1%D8%A9-%D9%86%D8%B5%D8%B1%D8%A7%D9%88%D9%8A%D8%A9-%D8%AA%D8%B3%D8%B7%D8%B9-%D9%81%D9%8A-%D8%B3%D9%85%D8%A7%D8%A1-%D8%B1%D9%88%D8%B4%D9%86/blt21049c755080db02"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%87%D8%A8%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%AC%D9%88%D9%8A--%D8%AC%D9%88%D9%87%D8%B1%D8%A9-%D9%86%D8%B5%D8%B1%D8%A7%D9%88%D9%8A%D8%A9-%D8%AA%D8%B3%D8%B7%D8%B9-%D9%81%D9%8A-%D8%B3%D9%85%D8%A7%D8%A1-%D8%B1%D9%88%D8%B4%D9%86/blt21049c755080db02",
+    "meta_id": "122121493335541897",
+    "published_at": "2026-12-24T17:40:52.627596+00:00"
   },
   {
     "id": "20261224-1840-2-ig-story",
@@ -29682,8 +29687,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261224-1840-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "راكان الغامدي أفضل لاعب واعد في دوري روشن لشهر ديسمبر",
-    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%87%D8%A8%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%AC%D9%88%D9%8A--%D8%AC%D9%88%D9%87%D8%B1%D8%A9-%D9%86%D8%B5%D8%B1%D8%A7%D9%88%D9%8A%D8%A9-%D8%AA%D8%B3%D8%B7%D8%B9-%D9%81%D9%8A-%D8%B3%D9%85%D8%A7%D8%A1-%D8%B1%D9%88%D8%B4%D9%86/blt21049c755080db02"
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%87%D8%A8%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%AC%D9%88%D9%8A--%D8%AC%D9%88%D9%87%D8%B1%D8%A9-%D9%86%D8%B5%D8%B1%D8%A7%D9%88%D9%8A%D8%A9-%D8%AA%D8%B3%D8%B7%D8%B9-%D9%81%D9%8A-%D8%B3%D9%85%D8%A7%D8%A1-%D8%B1%D9%88%D8%B4%D9%86/blt21049c755080db02",
+    "meta_id": "18111630002126461",
+    "published_at": "2026-12-24T17:40:52.627596+00:00"
   }
 ]
