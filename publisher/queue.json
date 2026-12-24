@@ -29601,5 +29601,45 @@
     "quelle_url": "https://arriyadiyah.com/907771/%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D9%85%D8%AE%D8%B1%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1%D9%8A",
     "meta_id": "18086127602459294",
     "published_at": "2026-12-24T15:40:47.375406+00:00"
+  },
+  {
+    "id": "20261224-sammel-1600-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261224-sammel-1600-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261224-sammel-1600.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-24T16:04:47Z",
+    "titel": "رونالدو إلى دبي بعد التتويج بالسوبر والرابطة توضح سبب تغيير المخرج والقادسية ينقل تدريباته",
+    "quelle_url": "https://www.sportksa.net/main/archives/509119",
+    "feed_ids": [
+      "20261224-1435-1-fb-feed",
+      "20261224-1635-2-fb-feed",
+      "20261224-1235-1-fb-feed",
+      "20261224-1235-2-fb-feed",
+      "20261224-1635-1-fb-feed",
+      "20261224-1435-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261224-sammel-1600-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261224-sammel-1600-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261224-sammel-1600.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-24T16:04:47Z",
+    "titel": "رونالدو إلى دبي بعد التتويج بالسوبر والرابطة توضح سبب تغيير المخرج والقادسية ينقل تدريباته",
+    "quelle_url": "https://www.sportksa.net/main/archives/509119",
+    "feed_ids": [
+      "20261224-1435-1-fb-feed",
+      "20261224-1635-2-fb-feed",
+      "20261224-1235-1-fb-feed",
+      "20261224-1235-2-fb-feed",
+      "20261224-1635-1-fb-feed",
+      "20261224-1435-2-fb-feed"
+    ]
   }
 ]
