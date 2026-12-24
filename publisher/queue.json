@@ -29421,7 +29421,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261224-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261224-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-24T10:03:29Z",
     "titel": "رونالدو يبلغ ثمانية وثلاثين لقبًا وتوني يتمسك بالأهلي وإنفانتينو يشيد بملعب الملك فهد",
     "quelle_url": "https://www.sportksa.net/main/archives/509101",
@@ -29432,7 +29432,9 @@
       "20261224-0635-1-fb-feed",
       "20261224-0735-2-fb-feed",
       "20261224-1035-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1197523179390878",
+    "published_at": "2026-12-24T10:03:59.058433+00:00"
   },
   {
     "id": "20261224-sammel-1000-ig-reel",
@@ -29441,7 +29443,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261224-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261224-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-24T10:03:29Z",
     "titel": "رونالدو يبلغ ثمانية وثلاثين لقبًا وتوني يتمسك بالأهلي وإنفانتينو يشيد بملعب الملك فهد",
     "quelle_url": "https://www.sportksa.net/main/archives/509101",
@@ -29452,6 +29454,8 @@
       "20261224-0635-1-fb-feed",
       "20261224-0735-2-fb-feed",
       "20261224-1035-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17975496749960961",
+    "published_at": "2026-12-24T10:03:59.058433+00:00"
   }
 ]
