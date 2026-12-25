@@ -30227,9 +30227,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261225-1835-1.png",
     "caption": "النصر بين فرحة السوبر وإرهاق الديربي\n\nيواجه النصر ضغطًا بدنيًا قبل ديربي الرياض أمام الهلال في الأول من يناير، ضمن الجولة السابعة عشرة من دوري روشن.\n\nوجاء ذلك بعد سلسلة مباريات متتالية انتهت بالتتويج بكأس السوبر السعودي.\n\nوينتظر الفريق قبل الديربي لقاء الوصل الإماراتي في دوري أبطال آسيا للنخبة يوم الأحد، ويتجه المدرب بوستيكوجلو إلى تعديلات واسعة في التشكيلة لمنح الركائز قسطًا من الراحة.\n\nويعود الفريق إلى التدريبات الجماعية يوم السبت بعد إجازة قصيرة من يومين.\n\nهل ينجح النصر في الموازنة بين لقاء الوصل والديربي؟\n\n#النصر #دوري_روشن #ديربي_الرياض",
-    "status": "now",
+    "status": "published",
     "titel": "النصر بين فرحة السوبر وإرهاق الديربي",
-    "quelle_url": "https://www.sportksa.net/main/archives/509133"
+    "quelle_url": "https://www.sportksa.net/main/archives/509133",
+    "meta_id": "122121722211541897",
+    "published_at": "2026-12-25T17:39:31.522501+00:00"
   },
   {
     "id": "20261225-1835-1-ig-story",
@@ -30237,9 +30239,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261225-1835-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "النصر بين فرحة السوبر وإرهاق الديربي",
-    "quelle_url": "https://www.sportksa.net/main/archives/509133"
+    "quelle_url": "https://www.sportksa.net/main/archives/509133",
+    "meta_id": "18086156993450140",
+    "published_at": "2026-12-25T17:39:31.522501+00:00"
   },
   {
     "id": "20261225-1835-2-fb-feed",
@@ -30247,9 +30251,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261225-1835-2.png",
     "caption": "عام على انطلاق كأس آسيا في السعودية\n\nاحتفى الاتحاد الآسيوي واللجنة المحلية المنظمة بمرور عام على انطلاق البطولة المقبلة، تحت شعار «عام على الانطلاق.. والتزامنا مستمر».\n\nوتستضيف المملكة البطولة للمرة الأولى في تاريخها عبر مدن الرياض وجدة والخبر.\n\nوتتواصل الأعمال في الملاعب ومرافق التدريب والنقل والإقامة وخدمات الزوار، كما تعمل اللجنة على منصة «أهلًا» لتسهيل رحلة المشجع وحجز التذاكر.\n\nما أبرز ما تنتظره من كأس آسيا على أرض المملكة؟\n\n#كأس_آسيا #السعودية #الاتحاد_الآسيوي",
-    "status": "now",
+    "status": "published",
     "titel": "عام على انطلاق كأس آسيا في السعودية",
-    "quelle_url": "https://www.sportksa.net/main/archives/509129"
+    "quelle_url": "https://www.sportksa.net/main/archives/509129",
+    "meta_id": "122121722385541897",
+    "published_at": "2026-12-25T17:39:31.522501+00:00"
   },
   {
     "id": "20261225-1835-2-ig-story",
@@ -30257,8 +30263,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261225-1835-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "عام على انطلاق كأس آسيا في السعودية",
-    "quelle_url": "https://www.sportksa.net/main/archives/509129"
+    "quelle_url": "https://www.sportksa.net/main/archives/509129",
+    "meta_id": "18665645968023330",
+    "published_at": "2026-12-25T17:39:31.522501+00:00"
   }
 ]
