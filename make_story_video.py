@@ -56,7 +56,8 @@ for k in range(1, n + 1):
     parts.append(f"[{3+k}:v]format=rgba,fade=t=in:st={s}:d=0.4:alpha=1,fade=t=out:st={e-0.4}:d=0.4:alpha=1[t{k}]")
     parts.append(f"[{prev}][t{k}]overlay=x=0:y='40*max(0,1-(t-{s})/0.4)':enable='between(t,{s},{e})':eval=frame[v{k+3}]")
     prev = f"v{k+3}"
-parts.append(f"[{prev}]drawbox=x=0:y=ih-16:w='iw*t/{D}':h=16:color=0xC9A227:t=fill[vbar]")
+parts.append(f"color=c=0xC9A227:s=1080x16:r=25:d={D}[gbar]")
+parts.append(f"[{prev}][gbar]overlay=x='-W+W*t/{D}':y=H-16:eval=frame[vbar]")
 # Thumbnail: Cover (W/cover.jpg, 1080x1920) in den ersten 0,12 s, damit das automatische Vorschaubild nie dunkel/leer ist
 COVER = os.path.join(W, "cover.jpg")
 if os.path.exists(COVER):
