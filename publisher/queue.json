@@ -30722,7 +30722,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261226-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261226-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-26T16:03:51Z",
     "titel": "نابولي يفكر في إنزاجي وبوستيكوجلو ينتقد موعد مباراة الوصل وجلطة سراي يتابع ميتي وإيلينيكينا",
     "quelle_url": "https://www.sportksa.net/main/archives/509162",
@@ -30733,7 +30733,9 @@
       "20261226-1635-2-fb-feed",
       "20261226-1235-2-fb-feed",
       "20261226-1435-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2164180094215224",
+    "published_at": "2026-12-26T16:04:08.405891+00:00"
   },
   {
     "id": "20261226-sammel-1600-ig-reel",
@@ -30742,7 +30744,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261226-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261226-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-26T16:03:51Z",
     "titel": "نابولي يفكر في إنزاجي وبوستيكوجلو ينتقد موعد مباراة الوصل وجلطة سراي يتابع ميتي وإيلينيكينا",
     "quelle_url": "https://www.sportksa.net/main/archives/509162",
@@ -30753,6 +30755,8 @@
       "20261226-1635-2-fb-feed",
       "20261226-1235-2-fb-feed",
       "20261226-1435-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18084130490416391",
+    "published_at": "2026-12-26T16:04:08.405891+00:00"
   }
 ]
