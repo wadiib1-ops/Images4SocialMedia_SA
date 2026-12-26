@@ -30511,9 +30511,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261226-1035-1.png",
     "caption": "غريب بين فرحة اللقب وحزن الفراق عن الأهلي\n\nقال لاعب النصر عبدالرحمن غريب إنه يعيش مشاعر مختلطة بعد التتويج بكأس السوبر السعودي.\n\nففرحة اللقب رافقها حزن، لأن التتويج جاء على حساب فريقه السابق الأهلي.\n\nوكان النصر قد تغلب على الأهلي بثلاثة أهداف مقابل هدف في نهائي الكويت.\n\nوانتقل غريب إلى النصر في صيف عام ألفين واثنين وعشرين.\n\nهل يبقى غريب من أبرز عناصر النصر في مباريات هذا الموسم؟\n\n#النصر #الأهلي #السوبر_السعودي",
-    "status": "now",
+    "status": "published",
     "titel": "غريب بين فرحة اللقب وحزن الفراق عن الأهلي",
-    "quelle_url": "https://www.sportksa.net/main/archives/509156"
+    "quelle_url": "https://www.sportksa.net/main/archives/509156",
+    "meta_id": "122121849357541897",
+    "published_at": "2026-12-26T09:40:02.029715+00:00"
   },
   {
     "id": "20261226-1035-1-ig-story",
@@ -30521,8 +30523,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261226-1035-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "غريب بين فرحة اللقب وحزن الفراق عن الأهلي",
-    "quelle_url": "https://www.sportksa.net/main/archives/509156"
+    "quelle_url": "https://www.sportksa.net/main/archives/509156",
+    "meta_id": "18153746971564446",
+    "published_at": "2026-12-26T09:40:02.029715+00:00"
   }
 ]
