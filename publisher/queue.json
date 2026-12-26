@@ -30861,9 +30861,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261226-2250-1.png",
     "caption": "إنزاجي يخضع لجراحة طارئة قبل ديربي النصر\n\nأعلن الهلال خضوع مدربه سيموني إنزاجي لعملية جراحية طارئة، وينتظر نتائج الفحوص الطبية لتحديد موعد عودته إلى الرياض.\n\nووفق تقارير إعلامية، فإن العملية لاستئصال الزائدة الدودية، ويُتوقع أن يعود المدرب قبل مواجهة النصر.\n\nوسيقود مساعده ماسيميليانو فاريس والجهاز المعاون التدريبات بعد فترة الراحة إلى حين عودته.\n\nويحل الهلال ضيفًا على النصر في الأول من يناير ضمن الجولة السابعة عشرة من دوري روشن.\n\nهل يلحق إنزاجي بقمة الهلال والنصر؟\n\n#الهلال #النصر #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "إنزاجي يخضع لجراحة طارئة قبل ديربي النصر",
-    "quelle_url": "https://www.goal.com/ar-sa/أخبار/عملية-جراحية-سيموني-إنزاجي-الهلال-بيان-موقف-مباراة-النصر-دوري-روشن-السعودي/blte8f2612eac797ad2"
+    "quelle_url": "https://www.goal.com/ar-sa/أخبار/عملية-جراحية-سيموني-إنزاجي-الهلال-بيان-موقف-مباراة-النصر-دوري-روشن-السعودي/blte8f2612eac797ad2",
+    "meta_id": "122121971349541897",
+    "published_at": "2026-12-26T21:40:16.567701+00:00"
   },
   {
     "id": "20261226-2250-1-ig-story",
@@ -30871,9 +30873,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261226-2250-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "إنزاجي يخضع لجراحة طارئة قبل ديربي النصر",
-    "quelle_url": "https://www.goal.com/ar-sa/أخبار/عملية-جراحية-سيموني-إنزاجي-الهلال-بيان-موقف-مباراة-النصر-دوري-روشن-السعودي/blte8f2612eac797ad2"
+    "quelle_url": "https://www.goal.com/ar-sa/أخبار/عملية-جراحية-سيموني-إنزاجي-الهلال-بيان-موقف-مباراة-النصر-دوري-روشن-السعودي/blte8f2612eac797ad2",
+    "meta_id": "18660515890017520",
+    "published_at": "2026-12-26T21:40:16.567701+00:00"
   },
   {
     "id": "20261226-2250-2-fb-feed",
@@ -30881,9 +30885,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261226-2250-2.png",
     "caption": "التعاون يتخلى عن صفقة إمام عاشور\n\nتفيد تقارير بأن التعاون انسحب من مفاوضات ضم لاعب الوسط المصري إمام عاشور على سبيل الإعارة.\n\nوكان التعاون قد قدم عرضًا رسميًا بقيمة مليون ومئتي ألف دولار لإعارة اللاعب ستة أشهر.\n\nلكن الأهلي المصري تمسك بمبلغ مليوني دولار، مع مكافآت مرتبطة بالتتويج والبقاء في الدوري وعدد أهداف اللاعب.\n\nهل يعود التعاون إلى السوق بخيار آخر في يناير؟\n\n#التعاون #إمام_عاشور #دوري_روشن",
-    "status": "now",
+    "status": "failed",
     "titel": "التعاون يتخلى عن صفقة إمام عاشور",
-    "quelle_url": "https://www.goal.com/ar-sa/أخبار/إمام-عاشور-الأهلي-المصري-التعاون-صفقة-دوري-روشن/blt789938e4755e2c49"
+    "quelle_url": "https://www.goal.com/ar-sa/أخبار/إمام-عاشور-الأهلي-المصري-التعاون-صفقة-دوري-روشن/blt789938e4755e2c49",
+    "error": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AmW0uum4eKaVBmZrdyRC10N\"}}"
   },
   {
     "id": "20261226-2250-2-ig-story",
@@ -30891,8 +30896,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261226-2250-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "التعاون يتخلى عن صفقة إمام عاشور",
-    "quelle_url": "https://www.goal.com/ar-sa/أخبار/إمام-عاشور-الأهلي-المصري-التعاون-صفقة-دوري-روشن/blt789938e4755e2c49"
+    "quelle_url": "https://www.goal.com/ar-sa/أخبار/إمام-عاشور-الأهلي-المصري-التعاون-صفقة-دوري-روشن/blt789938e4755e2c49",
+    "meta_id": "18134037140512936",
+    "published_at": "2026-12-26T21:40:16.567701+00:00"
   }
 ]
