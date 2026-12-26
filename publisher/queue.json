@@ -30570,5 +30570,45 @@
     ],
     "meta_id": "18077797952785473",
     "published_at": "2026-12-26T10:03:52.423051+00:00"
+  },
+  {
+    "id": "20261226-1235-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261226-1235-1.png",
+    "caption": "نابولي يضع إنزاجي ضمن خياراته المستقبلية\n\nذكرت صحيفة إيطالية أن رئيس نابولي يستكشف إمكانية التعاقد مع مدرب الهلال سيموني إنزاجي.\n\nويبقى التحرك في مرحلة الاستطلاع ولم يصل إلى مفاوضات رسمية.\n\nويرتبط إنزاجي بالهلال منذ الصيف الماضي بعقد لموسمين، ويتصدر الفريق جدول الدوري تحت قيادته الفنية.\n\nهل ترى أن إنزاجي سيكمل مشواره مع الهلال؟\n\n#الهلال #إنزاجي #دوري_روشن",
+    "status": "now",
+    "titel": "نابولي يضع إنزاجي ضمن خياراته المستقبلية",
+    "quelle_url": "https://www.sportksa.net/main/archives/509162"
+  },
+  {
+    "id": "20261226-1235-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261226-1235-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "نابولي يضع إنزاجي ضمن خياراته المستقبلية",
+    "quelle_url": "https://www.sportksa.net/main/archives/509162"
+  },
+  {
+    "id": "20261226-1235-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261226-1235-2.png",
+    "caption": "الاتحاد يتجه إلى الاستغناء عن فينالدوم في يناير\n\nأفادت تقارير بأن إدارة الاتحاد استقرت على رحيل الهولندي جورجينيو فينالدوم خلال الانتقالات الشتوية.\n\nويهدف القرار إلى إفساح مكان في قائمة الأجانب للتعاقد مع جناح أيمن جديد.\n\nوغاب اللاعب عن حسابات المدرب فيسينج في المباريات الأخيرة، ويستعد الاتحاد لمواجهة التعاون في الحادي والثلاثين من ديسمبر.\n\nمن الأنسب لشغل مركز الجناح الأيمن في الاتحاد؟\n\n#الاتحاد #فينالدوم #دوري_روشن",
+    "status": "now",
+    "titel": "الاتحاد يتجه إلى الاستغناء عن فينالدوم في يناير",
+    "quelle_url": "https://www.sportksa.net/main/archives/509159"
+  },
+  {
+    "id": "20261226-1235-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261226-1235-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الاتحاد يتجه إلى الاستغناء عن فينالدوم في يناير",
+    "quelle_url": "https://www.sportksa.net/main/archives/509159"
   }
 ]
