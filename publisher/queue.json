@@ -30536,7 +30536,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261226-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261226-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-26T10:03:33Z",
     "titel": "النصر يلوّح بملاحقة المشككين في بطولاته ومارتينيز يفكر في العودة إلى إسبانيا والشباب ينفي الاتفاق مع أونواتشو",
     "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%86%D8%B5%D8%B1-30-50-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A9-%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9/blt6ecb57da3ed38e7b",
@@ -30546,7 +30546,9 @@
       "20261226-0635-2-fb-feed",
       "20261226-1035-1-fb-feed",
       "20261226-0635-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1522705753347268",
+    "published_at": "2026-12-26T10:03:52.423051+00:00"
   },
   {
     "id": "20261226-sammel-1000-ig-reel",
@@ -30555,7 +30557,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261226-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261226-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-26T10:03:33Z",
     "titel": "النصر يلوّح بملاحقة المشككين في بطولاته ومارتينيز يفكر في العودة إلى إسبانيا والشباب ينفي الاتفاق مع أونواتشو",
     "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%86%D8%B5%D8%B1-30-50-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A9-%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9/blt6ecb57da3ed38e7b",
@@ -30565,6 +30567,8 @@
       "20261226-0635-2-fb-feed",
       "20261226-1035-1-fb-feed",
       "20261226-0635-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18077797952785473",
+    "published_at": "2026-12-26T10:03:52.423051+00:00"
   }
 ]
