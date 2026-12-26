@@ -30408,5 +30408,45 @@
     ],
     "meta_id": "17894130942622308",
     "published_at": "2026-12-25T22:04:20.565655+00:00"
+  },
+  {
+    "id": "20261226-0635-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261226-0635-1.png",
+    "caption": "نفى نادي الشباب التوصل إلى أي اتفاق للتعاقد مع المهاجم النيجيري بول أونواتشو خلال فترة الانتقالات الشتوية المقبلة.\n\nوأكد المتحدث الرسمي باسم النادي أحمد المسعود أن الأنباء المتداولة عن الاتفاق مع مهاجم أجنبي لا أساس لها من الصحة.\n\nوكانت تقارير إعلامية قد تحدثت عن اقتراب حسم الصفقة، بينما يرتبط اللاعب بعقد مع طرابزون سبور التركي حتى يونيو عام ألفين وثمانية وعشرين.\n\nهل يحتاج الشباب إلى مهاجم أجنبي جديد في الميركاتو الشتوي؟\n\n#الشباب #دوري_روشن #الميركاتو",
+    "status": "now",
+    "titel": "الشباب ينفي الاتفاق مع أونواتشو",
+    "quelle_url": "https://www.sportksa.net/main/archives/509148"
+  },
+  {
+    "id": "20261226-0635-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261226-0635-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الشباب ينفي الاتفاق مع أونواتشو",
+    "quelle_url": "https://www.sportksa.net/main/archives/509148"
+  },
+  {
+    "id": "20261226-0635-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261226-0635-2.png",
+    "caption": "بدأت إدارة نادي النصر تحركاتها لتمديد عقدي الشابين راكان الغامدي وعواد أمان، إلى جانب السعي لتجديد عقد المدافع نواف بوشل.\n\nوجاءت الخطوة بتوصية من المدرب بوستيكوجلو واللجنة الفنية الرياضية، بعد المستويات التي قدمها اللاعبون في المباريات الأخيرة.\n\nوفرض الغامدي نفسه أساسيًا في وسط الملعب، بينما شغل أمان أكثر من مركز في الخط الخلفي.\n\nهل تنجح إدارة النصر في الحفاظ على ركائزها المحلية الشابة؟\n\n#النصر #دوري_روشن #الغامدي",
+    "status": "now",
+    "titel": "النصر يتحرك لتجديد عقود الغامدي وأمان وبوشل",
+    "quelle_url": "https://www.sportksa.net/main/archives/509150"
+  },
+  {
+    "id": "20261226-0635-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261226-0635-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "النصر يتحرك لتجديد عقود الغامدي وأمان وبوشل",
+    "quelle_url": "https://www.sportksa.net/main/archives/509150"
   }
 ]
