@@ -31473,7 +31473,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261227-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261227-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-27T22:06:45Z",
     "titel": "الهلال لا ينوي تجديد عقد الدوسري وبوستيكوجلو يطالب بدعم النصر وعوار يرفض عرضي الاتحاد",
     "quelle_url": "https://www.arriyadiyah.com/907981/",
@@ -31483,7 +31483,9 @@
       "20261227-1835-2-fb-feed",
       "20261227-2235-2-fb-feed",
       "20261227-2235-1-fb-feed"
-    ]
+    ],
+    "meta_id": "2680525642394799",
+    "published_at": "2026-12-27T22:07:01.475738+00:00"
   },
   {
     "id": "20261227-sammel-2200-ig-reel",
@@ -31492,7 +31494,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261227-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261227-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-27T22:06:45Z",
     "titel": "الهلال لا ينوي تجديد عقد الدوسري وبوستيكوجلو يطالب بدعم النصر وعوار يرفض عرضي الاتحاد",
     "quelle_url": "https://www.arriyadiyah.com/907981/",
@@ -31502,6 +31504,8 @@
       "20261227-1835-2-fb-feed",
       "20261227-2235-2-fb-feed",
       "20261227-2235-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18142586491564995",
+    "published_at": "2026-12-27T22:07:01.475738+00:00"
   }
 ]
