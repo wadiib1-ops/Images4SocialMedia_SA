@@ -31278,5 +31278,45 @@
     "quelle_url": "https://arriyadiyah.com/907959",
     "meta_id": "18239516941322274",
     "published_at": "2026-12-27T15:39:55.315242+00:00"
+  },
+  {
+    "id": "20261227-sammel-1600-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261227-sammel-1600-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261227-sammel-1600.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-27T16:04:44Z",
+    "titel": "كوستا يرحب بعودة رونالدو والنصر يواجه الوصل بعد السوبر والاتحاد يبدأ العد التنازلي للمئوية",
+    "quelle_url": "https://arriyadiyah.com/907960",
+    "feed_ids": [
+      "20261227-1245-1-fb-feed",
+      "20261227-1640-2-fb-feed",
+      "20261227-1640-1-fb-feed",
+      "20261227-1245-2-fb-feed",
+      "20261227-1435-1-fb-feed",
+      "20261227-1435-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261227-sammel-1600-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261227-sammel-1600-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261227-sammel-1600.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-27T16:04:44Z",
+    "titel": "كوستا يرحب بعودة رونالدو والنصر يواجه الوصل بعد السوبر والاتحاد يبدأ العد التنازلي للمئوية",
+    "quelle_url": "https://arriyadiyah.com/907960",
+    "feed_ids": [
+      "20261227-1245-1-fb-feed",
+      "20261227-1640-2-fb-feed",
+      "20261227-1640-1-fb-feed",
+      "20261227-1245-2-fb-feed",
+      "20261227-1435-1-fb-feed",
+      "20261227-1435-2-fb-feed"
+    ]
   }
 ]
