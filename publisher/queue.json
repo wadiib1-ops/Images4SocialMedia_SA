@@ -31329,9 +31329,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261227-1835-1.png",
     "caption": "الهلال لا ينوي تجديد عقد سالم الدوسري\n\nتفيد مصادر مقربة من النادي بأن إدارة الهلال لا تنوي تمديد عقد قائد الفريق سالم الدوسري، الذي ينتهي في يونيو المقبل.\n\nويدخل اللاعب الفترة الحرة خلال يناير، وسيبلغه النادي برغبته بعد نهاية الموسم الحالي، ضمن توجه لاستثمار اللاعبين الصاعدين.\n\nويفصل الدوسري عن خمسمائة مباراة بقميص الهلال مباراتان فقط.\n\nهل ترى قرار عدم التجديد مناسبًا لقائد الهلال؟\n\n#الهلال #سالم_الدوسري #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال لا ينوي تجديد عقد سالم الدوسري",
-    "quelle_url": "https://www.arriyadiyah.com/907981/"
+    "quelle_url": "https://www.arriyadiyah.com/907981/",
+    "meta_id": "122122157823541897",
+    "published_at": "2026-12-27T17:41:01.973433+00:00"
   },
   {
     "id": "20261227-1835-1-ig-story",
@@ -31339,9 +31341,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261227-1835-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال لا ينوي تجديد عقد سالم الدوسري",
-    "quelle_url": "https://www.arriyadiyah.com/907981/"
+    "quelle_url": "https://www.arriyadiyah.com/907981/",
+    "meta_id": "17921461749518242",
+    "published_at": "2026-12-27T17:41:01.973433+00:00"
   },
   {
     "id": "20261227-1835-2-fb-feed",
@@ -31349,9 +31353,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261227-1835-2.png",
     "caption": "مواجهة الهلال والشباب تدشن ملعب الدرة\n\nأفاد مصدر خاص بأن ملعب مدينة الملك فهد الدولي في الرياض سيحتضن مباراة الهلال والشباب ضمن الجولة الثانية والعشرين من دوري روشن.\n\nوتقترح الخطة أن تكون المباراة أول اختبار بعد التطوير، مع اقتصار الحضور الجماهيري على ثلاثين في المئة من الطاقة الاستيعابية.\n\nوكانت الرابطة قد حددت ملعب المملكة أرينا للمباراة في مارس المقبل.\n\nهل تفضل إقامة المباراة في ملعب الدرة؟\n\n#الهلال #الشباب #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "مواجهة الهلال والشباب تدشن ملعب الدرة",
-    "quelle_url": "https://www.arriyadiyah.com/907985/"
+    "quelle_url": "https://www.arriyadiyah.com/907985/",
+    "meta_id": "122122157961541897",
+    "published_at": "2026-12-27T17:41:01.973433+00:00"
   },
   {
     "id": "20261227-1835-2-ig-story",
@@ -31359,8 +31365,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261227-1835-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "مواجهة الهلال والشباب تدشن ملعب الدرة",
-    "quelle_url": "https://www.arriyadiyah.com/907985/"
+    "quelle_url": "https://www.arriyadiyah.com/907985/",
+    "meta_id": "18077768720789733",
+    "published_at": "2026-12-27T17:41:01.973433+00:00"
   }
 ]
