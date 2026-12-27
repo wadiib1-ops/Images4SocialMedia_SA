@@ -31425,9 +31425,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261227-2235-1.png",
     "caption": "الاتفاق يخطط لضم أربعة لاعبين في الشتاء\n\nبحسب تقارير صحفية، يستهدف الاتفاق صفقات من أندية كبرى في الميركاتو الشتوي.\n\nالأسماء: العقيدي وبوشل من النصر، وتمبكتي من الهلال، وهمام الهمامي من الشباب.\n\nويستفيد النادي من دخولهم الفترة الحرة، وتمتد العقود المقترحة حتى صيف عام ألفين وثلاثين.\n\nويحتل الاتفاق المركز التاسع برصيد اثنتين وعشرين نقطة.\n\nهل يحقق هؤلاء اللاعبون الإضافة المطلوبة للاتفاق؟\n\n#الاتفاق #دوري_روشن #الميركاتو",
-    "status": "now",
+    "status": "failed",
     "titel": "الاتفاق يخطط لضم أربعة لاعبين في الشتاء",
-    "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B5%D9%81%D9%82%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%87%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D9%85%D8%A7%D9%85%D9%8A-%D8%AD%D8%B3%D8%A7%D9%86-%D8%AA%D9%85%D8%A8%D9%83%D8%AA%D9%8A-%D9%86%D9%88%D8%A7%D9%81-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D9%8A-%D8%A8%D9%88%D8%B4%D9%84-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86/blt464797bef346d7e7"
+    "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B5%D9%81%D9%82%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%87%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D9%85%D8%A7%D9%85%D9%8A-%D8%AD%D8%B3%D8%A7%D9%86-%D8%AA%D9%85%D8%A8%D9%83%D8%AA%D9%8A-%D9%86%D9%88%D8%A7%D9%81-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D9%8A-%D8%A8%D9%88%D8%B4%D9%84-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86/blt464797bef346d7e7",
+    "error": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AUKA4jJQIoREoFmAx07bVqm\"}}"
   },
   {
     "id": "20261227-2235-1-ig-story",
@@ -31435,9 +31436,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261227-2235-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الاتفاق يخطط لضم أربعة لاعبين في الشتاء",
-    "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B5%D9%81%D9%82%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%87%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D9%85%D8%A7%D9%85%D9%8A-%D8%AD%D8%B3%D8%A7%D9%86-%D8%AA%D9%85%D8%A8%D9%83%D8%AA%D9%8A-%D9%86%D9%88%D8%A7%D9%81-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D9%8A-%D8%A8%D9%88%D8%B4%D9%84-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86/blt464797bef346d7e7"
+    "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B5%D9%81%D9%82%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%87%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D9%85%D8%A7%D9%85%D9%8A-%D8%AD%D8%B3%D8%A7%D9%86-%D8%AA%D9%85%D8%A8%D9%83%D8%AA%D9%8A-%D9%86%D9%88%D8%A7%D9%81-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D9%8A-%D8%A8%D9%88%D8%B4%D9%84-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86/blt464797bef346d7e7",
+    "meta_id": "18347718145259300",
+    "published_at": "2026-12-27T21:41:15.500235+00:00"
   },
   {
     "id": "20261227-2235-2-fb-feed",
@@ -31445,9 +31448,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261227-2235-2.png",
     "caption": "تقارير: عوار يرفض عرضين من الاتحاد\n\nبحسب تقارير صحفية، يدرس الاتحاد الاستغناء عن الجزائري حسام عوار في الشتاء.\n\nوعقد اللاعب يمتد حتى نهاية يونيو عام ألفين وثمانية وعشرين.\n\nالعرض الأول: قيده آسيويًا فقط ورفع اسمه من القائمة المحلية في يناير.\n\nوالعرض الثاني: الرحيل في صفقة تبادلية مع أحد الأندية.\n\nوتحدثت تقارير عن عادل بولبينة جناح الدرعية كطرف في الصفقة.\n\nوبحسب التقارير، رفض اللاعب العرضين.\n\nهل يستمر عوار مع الاتحاد حتى نهاية الموسم؟\n\n#الاتحاد #دوري_روشن #عوار",
-    "status": "now",
+    "status": "published",
     "titel": "تقارير: عوار يرفض عرضين من الاتحاد",
-    "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D8%B3%D8%A7%D9%85-%D8%B9%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A8%D9%88%D9%84%D8%A8%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9/blt1915d3ef10d7c879"
+    "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D8%B3%D8%A7%D9%85-%D8%B9%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A8%D9%88%D9%84%D8%A8%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9/blt1915d3ef10d7c879",
+    "meta_id": "122122189521541897",
+    "published_at": "2026-12-27T21:41:15.500235+00:00"
   },
   {
     "id": "20261227-2235-2-ig-story",
@@ -31455,8 +31460,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261227-2235-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "تقارير: عوار يرفض عرضين من الاتحاد",
-    "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D8%B3%D8%A7%D9%85-%D8%B9%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A8%D9%88%D9%84%D8%A8%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9/blt1915d3ef10d7c879"
+    "quelle_url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D8%B3%D8%A7%D9%85-%D8%B9%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A8%D9%88%D9%84%D8%A8%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9/blt1915d3ef10d7c879",
+    "meta_id": "18461356702130140",
+    "published_at": "2026-12-27T21:41:15.500235+00:00"
   }
 ]

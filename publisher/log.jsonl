@@ -4688,3 +4688,8 @@
 {"zeit": "27.12.2026 20:44:27", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2390 Einträge geprüft"}
 {"zeit": "27.12.2026 20:44:45", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2390 Einträge geprüft"}
 {"zeit": "27.12.2026 21:09:55", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2390 Einträge geprüft"}
+{"zeit": "27.12.2026 22:41:15", "aktion": "fehlgeschlagen", "beitrag": "20261227-2235-1-fb-feed", "plattform": "facebook", "ergebnis": "fehler", "details": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AUKA4jJQIoREoFmAx07bVqm\"}}"}
+{"zeit": "27.12.2026 22:41:52", "aktion": "veröffentlicht", "beitrag": "20261227-2235-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18347718145259300"}
+{"zeit": "27.12.2026 22:41:57", "aktion": "veröffentlicht", "beitrag": "20261227-2235-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122122189521541897"}
+{"zeit": "27.12.2026 22:42:45", "aktion": "veröffentlicht", "beitrag": "20261227-2235-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18461356702130140"}
+{"zeit": "27.12.2026 22:42:45", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2394 Einträge geprüft"}
