@@ -31237,9 +31237,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261227-1640-1.png",
     "caption": "ثلاثة لاعبين في النصر قد يواجهون مدربهم السابق فيتوريا\n\nيلتقي النصر مع الوصل الإماراتي يوم الأحد على ملعب الأول بارك في الرياض، في مباراة مؤجلة من الجولة الثالثة لمجموعة الغرب في دوري أبطال آسيا للنخبة.\n\nوأشرف البرتغالي روي فيتوريا على تدريب النصر من يناير ألفين وتسعة عشر حتى ديسمبر ألفين وعشرين.\n\nويضم الفريق ستة لاعبين عملوا معه، منهم الخيبري والنجعي وأيمن يحيى، بينما يغيب العمري والغنام والعقيدي بسبب الإصابة.\n\nهل يكون لهؤلاء اللاعبين دور في مواجهة مدربهم السابق؟\n\n#النصر #دوري_أبطال_آسيا_للنخبة #الوصل",
-    "status": "now",
+    "status": "published",
     "titel": "ثلاثة لاعبين في النصر قد يواجهون مدربهم السابق فيتوريا",
-    "quelle_url": "https://arriyadiyah.com/907958"
+    "quelle_url": "https://arriyadiyah.com/907958",
+    "meta_id": "122122135929541897",
+    "published_at": "2026-12-27T15:39:55.315242+00:00"
   },
   {
     "id": "20261227-1640-1-ig-story",
@@ -31247,9 +31249,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261227-1640-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ثلاثة لاعبين في النصر قد يواجهون مدربهم السابق فيتوريا",
-    "quelle_url": "https://arriyadiyah.com/907958"
+    "quelle_url": "https://arriyadiyah.com/907958",
+    "meta_id": "18201409606397642",
+    "published_at": "2026-12-27T15:39:55.315242+00:00"
   },
   {
     "id": "20261227-1640-2-fb-feed",
@@ -31257,9 +31261,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261227-1640-2.png",
     "caption": "الوصل أول اختبار قاري للنصر بعد التتويج بالسوبر\n\nيلاقي النصر الوصل الإماراتي يوم الأحد في الرياض، بعد أربعة أيام من تتويجه بكأس السوبر السعودي في الكويت.\n\nوكان النصر قد فاز على الأهلي في النهائي بثلاثة أهداف مقابل هدف.\n\nوفي مرتين سابقتين توج فيهما بالسوبر، لم يخسر في أول مباراة محلية بعد اللقب.\n\nأما مواجهة الوصل فهي أول مباراة قارية يخوضها مباشرة بعد التتويج.\n\nهل يواصل النصر تفادي الخسارة بعد التتويج بالسوبر؟\n\n#النصر #السوبر_السعودي #الوصل",
-    "status": "now",
+    "status": "published",
     "titel": "الوصل أول اختبار قاري للنصر بعد التتويج بالسوبر",
-    "quelle_url": "https://arriyadiyah.com/907959"
+    "quelle_url": "https://arriyadiyah.com/907959",
+    "meta_id": "122122136163541897",
+    "published_at": "2026-12-27T15:39:55.315242+00:00"
   },
   {
     "id": "20261227-1640-2-ig-story",
@@ -31267,8 +31273,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261227-1640-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الوصل أول اختبار قاري للنصر بعد التتويج بالسوبر",
-    "quelle_url": "https://arriyadiyah.com/907959"
+    "quelle_url": "https://arriyadiyah.com/907959",
+    "meta_id": "18239516941322274",
+    "published_at": "2026-12-27T15:39:55.315242+00:00"
   }
 ]
