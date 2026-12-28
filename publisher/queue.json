@@ -31610,9 +31610,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-1040-1.png",
     "caption": "كاراسكو يدخل قائمة أبرز هدافي الشباب تاريخيًا\n\nوصل البلجيكي يانيك كاراسكو إلى هدفه السادس والثلاثين في الدوري.\n\nسجل هذه الأهداف خلال اثنتين وثمانين مباراة مع الشباب، وانفرد بذلك بالمركز الثالث بين هدافي النادي تاريخيًا.\n\nيتقدم عليه ناصر الشمراني بواحد وثمانين هدفًا وجوانكا بثلاثة وخمسين.\n\nسجل تسعة أهداف هذا الموسم، بعد ثمانية عشر هدفًا في الموسم الماضي.\n\nهل ينجح كاراسكو في بلوغ رقم جوانكا خلال المواسم المقبلة؟\n\n#الشباب #كاراسكو #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "كاراسكو ثالث هدافي الشباب تاريخيًا",
-    "quelle_url": "https://www.spl.com.sa/ar/news/carrasco-boosts-scoring-record-and-joins-al-shabab-all-time-top-scorers"
+    "quelle_url": "https://www.spl.com.sa/ar/news/carrasco-boosts-scoring-record-and-joins-al-shabab-all-time-top-scorers",
+    "meta_id": "122122284417541897",
+    "published_at": "2026-12-28T09:43:07.422235+00:00"
   },
   {
     "id": "20261228-1040-1-ig-story",
@@ -31620,9 +31622,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-1040-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "كاراسكو ثالث هدافي الشباب تاريخيًا",
-    "quelle_url": "https://www.spl.com.sa/ar/news/carrasco-boosts-scoring-record-and-joins-al-shabab-all-time-top-scorers"
+    "quelle_url": "https://www.spl.com.sa/ar/news/carrasco-boosts-scoring-record-and-joins-al-shabab-all-time-top-scorers",
+    "meta_id": "18659751160022511",
+    "published_at": "2026-12-28T09:43:07.422235+00:00"
   },
   {
     "id": "20261228-1040-2-fb-feed",
@@ -31630,9 +31634,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-1040-2.png",
     "caption": "حسابات معقدة تنتظر الاتحاد في نخبة آسيا\n\nيحتل الاتحاد المركز العاشر برصيد سبع نقاط في دوري أبطال آسيا للنخبة.\n\nويحتاج إلى الفوز على الغرافة والسد ليصل إلى ثلاث عشرة نقطة، كما ينتظر تعثر الفرق التي تتقدم عليه في الترتيب.\n\nالوصل والنصر يملكان اثنتي عشرة نقطة، والأهلي والاستقلال أحد عشر نقطة.\n\nوقد يكون فارق الأهداف حاسمًا عند التساوي في النقاط.\n\nهل ينجح الاتحاد في حصد النقاط الست المتبقية؟\n\n#الاتحاد #نخبة_آسيا #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "حسابات معقدة تنتظر الاتحاد في نخبة آسيا",
-    "quelle_url": "https://m.dongqiudi.com/ar/article/100108405"
+    "quelle_url": "https://m.dongqiudi.com/ar/article/100108405",
+    "meta_id": "122122284717541897",
+    "published_at": "2026-12-28T09:43:07.422235+00:00"
   },
   {
     "id": "20261228-1040-2-ig-story",
@@ -31640,8 +31646,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-1040-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "حسابات معقدة تنتظر الاتحاد في نخبة آسيا",
-    "quelle_url": "https://m.dongqiudi.com/ar/article/100108405"
+    "quelle_url": "https://m.dongqiudi.com/ar/article/100108405",
+    "meta_id": "17964785880280536",
+    "published_at": "2026-12-28T09:43:07.422235+00:00"
   }
 ]
