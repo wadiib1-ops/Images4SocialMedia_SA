@@ -32033,7 +32033,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261228-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261228-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-28T22:05:08Z",
     "titel": "النصر يتمسك بسيماكان وفيليكس الأفضل في الشرق الأوسط وإنفانتينو يزور ملعب أرامكو",
     "quelle_url": "https://www.sportksa.net/main/archives/509241",
@@ -32044,7 +32044,9 @@
       "20261228-1835-2-fb-feed",
       "20261228-1835-1-fb-feed",
       "20261228-2235-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2497738957700335",
+    "published_at": "2026-12-28T22:05:33.963139+00:00"
   },
   {
     "id": "20261228-sammel-2200-ig-reel",
@@ -32053,7 +32055,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261228-sammel-2200-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261228-sammel-2200.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-28T22:05:08Z",
     "titel": "النصر يتمسك بسيماكان وفيليكس الأفضل في الشرق الأوسط وإنفانتينو يزور ملعب أرامكو",
     "quelle_url": "https://www.sportksa.net/main/archives/509241",
@@ -32064,6 +32066,8 @@
       "20261228-1835-2-fb-feed",
       "20261228-1835-1-fb-feed",
       "20261228-2235-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17919139584480721",
+    "published_at": "2026-12-28T22:05:33.963139+00:00"
   }
 ]
