@@ -31743,5 +31743,45 @@
     "quelle_url": "https://www.kooora.com/كرة-قدم/أخبار/إعلامي-سعودي-الاتحاد-الآسيوي-ضعيف-وتحامل-على-النصر/blt60b6e2a251068375",
     "meta_id": "17921071539558001",
     "published_at": "2026-12-28T11:42:20.851625+00:00"
+  },
+  {
+    "id": "20261228-1430-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-1430-1.png",
+    "caption": "الهلال يتحرك لضم باكولا من ساسولو\n\nدخل الهلال على خط التفاوض لضم الفرنسي داريل باكولا، لاعب وسط ساسولو الإيطالي.\n\nويأتي التحرك بطلب من المدرب سيموني إنزاجي، الذي جعل تعزيز الوسط بعنصر شاب أولوية في الميركاتو الشتوي.\n\nوبحسب تقارير إيطالية، يجهز الهلال عرضًا بخمسة وعشرين مليون يورو مع حوافز إضافية، إضافة إلى راتب مجزٍ للاعب.\n\nويبلغ اللاعب تسعة عشر عامًا، وانضم إلى ساسولو الصيف الماضي قادمًا من مارسيليا، وتتابعه أندية إنجليزية ولم يُحسم موقفه حتى الآن.\n\nهل يمثل باكولا الحل المناسب لوسط الهلال؟\n\n#الهلال #باكولا #الانتقالات_الشتوية",
+    "status": "now",
+    "titel": "الهلال يتحرك لضم باكولا من ساسولو",
+    "quelle_url": "https://www.sportksa.net/main/archives/509225"
+  },
+  {
+    "id": "20261228-1430-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-1430-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الهلال يتحرك لضم باكولا من ساسولو",
+    "quelle_url": "https://www.sportksa.net/main/archives/509225"
+  },
+  {
+    "id": "20261228-1430-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-1430-2.png",
+    "caption": "الهلال يعيد فتح ملف حكيمي\n\nعاد الهلال إلى ملف التعاقد مع المغربي أشرف حكيمي، ظهير باريس سان جيرمان الأيمن.\n\nوتشير التقارير إلى استعداد الإدارة لعرض شتوي يتجاوز مئة وعشرين مليون يورو.\n\nوكان باريس قد رفض عرضًا بالقيمة نفسها قبل نهاية الميركاتو الصيفي، ويمتد عقد اللاعب مع النادي الفرنسي حتى صيف ألفين وتسعة وعشرين.\n\nولم يُبدِ اللاعب رغبة في الرحيل حتى الآن.\n\nهل ينجح الهلال في إقناع باريس هذه المرة؟\n\n#الهلال #حكيمي #الانتقالات_الشتوية",
+    "status": "now",
+    "titel": "الهلال يعيد فتح ملف حكيمي",
+    "quelle_url": "https://www.sportksa.net/main/archives/509233"
+  },
+  {
+    "id": "20261228-1430-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-1430-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الهلال يعيد فتح ملف حكيمي",
+    "quelle_url": "https://www.sportksa.net/main/archives/509233"
   }
 ]
