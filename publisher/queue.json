@@ -31750,9 +31750,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-1430-1.png",
     "caption": "الهلال يتحرك لضم باكولا من ساسولو\n\nدخل الهلال على خط التفاوض لضم الفرنسي داريل باكولا، لاعب وسط ساسولو الإيطالي.\n\nويأتي التحرك بطلب من المدرب سيموني إنزاجي، الذي جعل تعزيز الوسط بعنصر شاب أولوية في الميركاتو الشتوي.\n\nوبحسب تقارير إيطالية، يجهز الهلال عرضًا بخمسة وعشرين مليون يورو مع حوافز إضافية، إضافة إلى راتب مجزٍ للاعب.\n\nويبلغ اللاعب تسعة عشر عامًا، وانضم إلى ساسولو الصيف الماضي قادمًا من مارسيليا، وتتابعه أندية إنجليزية ولم يُحسم موقفه حتى الآن.\n\nهل يمثل باكولا الحل المناسب لوسط الهلال؟\n\n#الهلال #باكولا #الانتقالات_الشتوية",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال يتحرك لضم باكولا من ساسولو",
-    "quelle_url": "https://www.sportksa.net/main/archives/509225"
+    "quelle_url": "https://www.sportksa.net/main/archives/509225",
+    "meta_id": "122122334391541897",
+    "published_at": "2026-12-28T13:43:26.711349+00:00"
   },
   {
     "id": "20261228-1430-1-ig-story",
@@ -31760,9 +31762,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-1430-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال يتحرك لضم باكولا من ساسولو",
-    "quelle_url": "https://www.sportksa.net/main/archives/509225"
+    "quelle_url": "https://www.sportksa.net/main/archives/509225",
+    "meta_id": "17924158119520804",
+    "published_at": "2026-12-28T13:43:26.711349+00:00"
   },
   {
     "id": "20261228-1430-2-fb-feed",
@@ -31770,9 +31774,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-1430-2.png",
     "caption": "الهلال يعيد فتح ملف حكيمي\n\nعاد الهلال إلى ملف التعاقد مع المغربي أشرف حكيمي، ظهير باريس سان جيرمان الأيمن.\n\nوتشير التقارير إلى استعداد الإدارة لعرض شتوي يتجاوز مئة وعشرين مليون يورو.\n\nوكان باريس قد رفض عرضًا بالقيمة نفسها قبل نهاية الميركاتو الصيفي، ويمتد عقد اللاعب مع النادي الفرنسي حتى صيف ألفين وتسعة وعشرين.\n\nولم يُبدِ اللاعب رغبة في الرحيل حتى الآن.\n\nهل ينجح الهلال في إقناع باريس هذه المرة؟\n\n#الهلال #حكيمي #الانتقالات_الشتوية",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال يعيد فتح ملف حكيمي",
-    "quelle_url": "https://www.sportksa.net/main/archives/509233"
+    "quelle_url": "https://www.sportksa.net/main/archives/509233",
+    "meta_id": "122122334721541897",
+    "published_at": "2026-12-28T13:43:26.711349+00:00"
   },
   {
     "id": "20261228-1430-2-ig-story",
@@ -31780,8 +31786,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-1430-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال يعيد فتح ملف حكيمي",
-    "quelle_url": "https://www.sportksa.net/main/archives/509233"
+    "quelle_url": "https://www.sportksa.net/main/archives/509233",
+    "meta_id": "18107665526430362",
+    "published_at": "2026-12-28T13:43:26.711349+00:00"
   }
 ]
