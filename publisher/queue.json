@@ -31562,9 +31562,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-0735-1.png",
     "caption": "كادش يعود إلى تدريبات الاتحاد بعد غياب طويل\n\nشارك مدافع الاتحاد حسن كادش في التدريبات الجماعية يوم الأحد، للمرة الأولى بعد تعافيه من الإصابة.\n\nجاء ذلك بعد إصابة في العضلة المستقيمة للفخذ، غاب بسببها نحو إحدى وتسعين يومًا، وخضع لعملية جراحية وبرنامج تأهيلي.\n\nويجهّز الجهاز الفني اللاعب للعودة أمام الخلود في الجولة الثامنة عشرة، بينما يستعد الاتحاد لمواجهة التعاون يوم الخميس.\n\nهل تمنح عودة كادش الدفاع الاتحادي الاستقرار المطلوب؟\n\n#الاتحاد #دوري_روشن #كادش",
-    "status": "now",
+    "status": "published",
     "titel": "كادش يعود إلى تدريبات الاتحاد بعد غياب طويل",
-    "quelle_url": "https://arriyadiyah.com/908014/"
+    "quelle_url": "https://arriyadiyah.com/908014/",
+    "meta_id": "122122265181541897",
+    "published_at": "2026-12-28T07:42:26.133266+00:00"
   },
   {
     "id": "20261228-0735-1-ig-story",
@@ -31572,9 +31574,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-0735-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "كادش يعود إلى تدريبات الاتحاد بعد غياب طويل",
-    "quelle_url": "https://arriyadiyah.com/908014/"
+    "quelle_url": "https://arriyadiyah.com/908014/",
+    "meta_id": "17921495238471767",
+    "published_at": "2026-12-28T07:42:26.133266+00:00"
   },
   {
     "id": "20261228-0735-2-fb-feed",
@@ -31582,9 +31586,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-0735-2.png",
     "caption": "الشباب: يدفاي يبدأ برنامج التأهيل\n\nبدأ الكرواتي تين يدفاي، مدافع الشباب، المرحلة الأولى من برنامجه التأهيلي في مقر النادي يوم الأحد.\n\nجاء ذلك بعد عملية في الرباط الصليبي للركبة أجراها في بلاده، إثر إصابة تعرض لها أمام الأهلي في الجولة الثانية عشرة.\n\nويخضع اللاعب البالغ ثلاثين عامًا لبرنامج متدرج بإشراف الجهاز الطبي، بينما يستعد الفريق لمواجهة الدرعية يوم السبت.\n\nهل يفتقد دفاع الشباب خبرة يدفاي في الفترة المقبلة؟\n\n#الشباب #دوري_روشن #يدفاي",
-    "status": "now",
+    "status": "published",
     "titel": "الشباب: يدفاي يبدأ برنامج التأهيل",
-    "quelle_url": "https://arriyadiyah.com/908015/"
+    "quelle_url": "https://arriyadiyah.com/908015/",
+    "meta_id": "122122265409541897",
+    "published_at": "2026-12-28T07:42:26.133266+00:00"
   },
   {
     "id": "20261228-0735-2-ig-story",
@@ -31592,8 +31598,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-0735-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الشباب: يدفاي يبدأ برنامج التأهيل",
-    "quelle_url": "https://arriyadiyah.com/908015/"
+    "quelle_url": "https://arriyadiyah.com/908015/",
+    "meta_id": "18135074069488533",
+    "published_at": "2026-12-28T07:42:26.133266+00:00"
   }
 ]
