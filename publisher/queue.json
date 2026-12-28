@@ -31651,5 +31651,45 @@
     "quelle_url": "https://m.dongqiudi.com/ar/article/100108405",
     "meta_id": "17964785880280536",
     "published_at": "2026-12-28T09:43:07.422235+00:00"
+  },
+  {
+    "id": "20261228-sammel-1000-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261228-sammel-1000-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261228-sammel-1000.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-28T10:03:58Z",
+    "titel": "كوفاكس مرشح لإدارة ديربي الرياض وحسابات معقدة للاتحاد آسيويًا وكادش يعود إلى التدريبات",
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D8%AA%D8%AD%D9%83%D9%8A%D9%85%D9%8A%D8%A9-%D9%83%D8%A8%D8%B1%D9%89-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D8%B1/blt81c20a745f8f21a3",
+    "feed_ids": [
+      "20261228-0635-1-fb-feed",
+      "20261228-1040-2-fb-feed",
+      "20261228-0735-1-fb-feed",
+      "20261228-1040-1-fb-feed",
+      "20261228-0635-2-fb-feed",
+      "20261228-0735-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261228-sammel-1000-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261228-sammel-1000-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261228-sammel-1000.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-28T10:03:58Z",
+    "titel": "كوفاكس مرشح لإدارة ديربي الرياض وحسابات معقدة للاتحاد آسيويًا وكادش يعود إلى التدريبات",
+    "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D8%AA%D8%AD%D9%83%D9%8A%D9%85%D9%8A%D8%A9-%D9%83%D8%A8%D8%B1%D9%89-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D8%B1/blt81c20a745f8f21a3",
+    "feed_ids": [
+      "20261228-0635-1-fb-feed",
+      "20261228-1040-2-fb-feed",
+      "20261228-0735-1-fb-feed",
+      "20261228-1040-1-fb-feed",
+      "20261228-0635-2-fb-feed",
+      "20261228-0735-2-fb-feed"
+    ]
   }
 ]
