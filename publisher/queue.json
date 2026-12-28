@@ -31984,9 +31984,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-2235-1.png",
     "caption": "اطّلع وزير الرياضة الأمير عبد العزيز بن تركي الفيصل ورئيس الفيفا جياني إنفانتينو على ملعب أرامكو في مدينة الخبر.\n\nالملعب مرشح لاستضافة مباريات كأس العالم 2034 ويمر الآن بمراحل التجربة والتشغيل الأولى.\n\nواستقبلهما رئيس أرامكو أمين الناصر في جولة على مرافق الملعب وتجهيزاته، وأبدى إنفانتينو إعجابه بأحدث ملاعب المملكة.\n\nما الذي تتوقعه من ملاعب المملكة في المونديال؟\n\n#كأس_العالم_2034 #السعودية #الفيفا",
-    "status": "now",
+    "status": "published",
     "titel": "إنفانتينو يزور ملعب أرامكو في الخبر",
-    "quelle_url": "https://ajel.sa/sports/xc78yzpjr"
+    "quelle_url": "https://ajel.sa/sports/xc78yzpjr",
+    "meta_id": "122122410003541897",
+    "published_at": "2026-12-28T21:42:19.106088+00:00"
   },
   {
     "id": "20261228-2235-1-ig-story",
@@ -31994,9 +31996,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-2235-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "إنفانتينو يزور ملعب أرامكو في الخبر",
-    "quelle_url": "https://ajel.sa/sports/xc78yzpjr"
+    "quelle_url": "https://ajel.sa/sports/xc78yzpjr",
+    "meta_id": "18019903457987606",
+    "published_at": "2026-12-28T21:42:19.106088+00:00"
   },
   {
     "id": "20261228-2235-2-fb-feed",
@@ -32004,9 +32008,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-2235-2.png",
     "caption": "تعادل الجيل مع مضيفه الطائي بهدفين لمثلهما في حائل ضمن الجولة السابعة عشرة من دوري يلو.\n\nتقدم الطائي بهدفين من ركلتي جزاء في الشوط الأول سجلهما إدواردو هنريكي وأندير لوبيز.\n\nوقلّص ثائر العتيبي الفارق في الدقيقة 51، ثم أدرك أمادو مبينغي التعادل مع بداية الوقت بدل الضائع.\n\nهل يبني الجيل على هذه النقطة في الجولات المقبلة؟\n\n#دوري_يلو #الجيل #الطائي",
-    "status": "now",
+    "status": "published",
     "titel": "الجيل يخطف التعادل من الطائي بهدفين لمثلهما",
-    "quelle_url": "https://ajel.sa/sports/c4rfsf23d"
+    "quelle_url": "https://ajel.sa/sports/c4rfsf23d",
+    "meta_id": "122122410237541897",
+    "published_at": "2026-12-28T21:42:19.106088+00:00"
   },
   {
     "id": "20261228-2235-2-ig-story",
@@ -32014,8 +32020,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-2235-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الجيل يخطف التعادل من الطائي بهدفين لمثلهما",
-    "quelle_url": "https://ajel.sa/sports/c4rfsf23d"
+    "quelle_url": "https://ajel.sa/sports/c4rfsf23d",
+    "meta_id": "18117400234883781",
+    "published_at": "2026-12-28T21:42:19.106088+00:00"
   }
 ]
