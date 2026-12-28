@@ -31890,9 +31890,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-1835-1.png",
     "caption": "الأنوار يتغلب على الرائد بهدفين مقابل هدف في دوري يلو\n\nحسم الأنوار مواجهته أمام الرائد في الجولة السابعة عشرة من دوري يلو.\n\nوأنهى الأنوار الشوط الأول متقدمًا بهدفين. سجّل الأول عبدالقادر دراجي في الدقيقة الثانية والثلاثين. وأضاف رضا بن سايح الثاني من ركلة جزاء في الدقيقة الأربعين.\n\nوقلّص جورج كلود النتيجة للرائد في الدقيقة الثانية والثمانين. لكن الهدف جاء متأخرًا وانتهى اللقاء بخسارة الرائد الأولى في آخر خمس جولات.\n\nهل ينجح الأنوار في مواصلة نتائجه الإيجابية في الجولات المقبلة؟\n\n#دوري_يلو #الأنوار #الرائد",
-    "status": "now",
+    "status": "failed",
     "titel": "الأنوار يتغلب على الرائد بهدفين مقابل هدف في دوري يلو",
-    "quelle_url": "https://ajel.sa/sports/zd4e64nnp"
+    "quelle_url": "https://ajel.sa/sports/zd4e64nnp",
+    "error": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AEdBWH8viLB7LTT3hc1-ARM\"}}"
   },
   {
     "id": "20261228-1835-1-ig-story",
@@ -31900,9 +31901,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-1835-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الأنوار يتغلب على الرائد بهدفين مقابل هدف في دوري يلو",
-    "quelle_url": "https://ajel.sa/sports/zd4e64nnp"
+    "quelle_url": "https://ajel.sa/sports/zd4e64nnp",
+    "meta_id": "18026283761959987",
+    "published_at": "2026-12-28T17:43:12.715662+00:00"
   },
   {
     "id": "20261228-1835-2-fb-feed",
@@ -31910,9 +31913,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-1835-2.png",
     "caption": "العلا يهزم الجندل ويواصل التصدر رغم النقص العددي\n\nفاز العلا على مضيفه الجندل بهدف دون رد في الجولة السابعة عشرة من دوري يلو.\n\nوسجّل سيدو سو هدف الفوز في الدقيقة الثانية والأربعين بتمريرة من عبدالمجيد الصليهم.\n\nوأكمل العلا اللقاء بعشرة لاعبين بعد طرد سميحان النابت في الدقيقة الثانية والثلاثين. ثم طُرد جواو سيلفا من الجندل في الدقيقة الرابعة والستين.\n\nورفع العلا رصيده إلى ست وأربعين نقطة في الصدارة بخامس فوز متتالٍ. بينما بقي الجندل عند إحدى عشرة نقطة في المركز السادس عشر.\n\nهل يحافظ العلا على صدارة دوري يلو حتى نهاية الموسم؟\n\n#دوري_يلو #العلا #الجندل",
-    "status": "now",
+    "status": "failed",
     "titel": "العلا يهزم الجندل ويواصل التصدر رغم النقص العددي",
-    "quelle_url": "https://ajel.sa/sports/fi540sega"
+    "quelle_url": "https://ajel.sa/sports/fi540sega",
+    "error": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AsU4b_SQLtK856WKwbr2fjJ\"}}"
   },
   {
     "id": "20261228-1835-2-ig-story",
@@ -31920,8 +31924,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-1835-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "العلا يهزم الجندل ويواصل التصدر رغم النقص العددي",
-    "quelle_url": "https://ajel.sa/sports/fi540sega"
+    "quelle_url": "https://ajel.sa/sports/fi540sega",
+    "meta_id": "18043958060903782",
+    "published_at": "2026-12-28T17:43:12.715662+00:00"
   }
 ]
