@@ -31977,5 +31977,45 @@
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%8A%D8%B3-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A7%D9%94%D9%88-%D8%A8%D9%88%D9%86%D9%88--%D8%AC%D9%84%D9%88%D8%A8-%D8%B3%D9%88%D9%83%D8%B1-%D8%AA%D8%AE%D8%AA%D8%A7%D8%B1-%D8%A7%D9%94%D9%81%D8%B6%D9%84-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A7%D9%94%D9%88%D8%B3%D8%B7-2026/blt42a3c080455aed1b",
     "meta_id": "18123265847006348",
     "published_at": "2026-12-28T19:41:22.006878+00:00"
+  },
+  {
+    "id": "20261228-2235-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-2235-1.png",
+    "caption": "اطّلع وزير الرياضة الأمير عبد العزيز بن تركي الفيصل ورئيس الفيفا جياني إنفانتينو على ملعب أرامكو في مدينة الخبر.\n\nالملعب مرشح لاستضافة مباريات كأس العالم 2034 ويمر الآن بمراحل التجربة والتشغيل الأولى.\n\nواستقبلهما رئيس أرامكو أمين الناصر في جولة على مرافق الملعب وتجهيزاته، وأبدى إنفانتينو إعجابه بأحدث ملاعب المملكة.\n\nما الذي تتوقعه من ملاعب المملكة في المونديال؟\n\n#كأس_العالم_2034 #السعودية #الفيفا",
+    "status": "now",
+    "titel": "إنفانتينو يزور ملعب أرامكو في الخبر",
+    "quelle_url": "https://ajel.sa/sports/xc78yzpjr"
+  },
+  {
+    "id": "20261228-2235-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-2235-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "إنفانتينو يزور ملعب أرامكو في الخبر",
+    "quelle_url": "https://ajel.sa/sports/xc78yzpjr"
+  },
+  {
+    "id": "20261228-2235-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-2235-2.png",
+    "caption": "تعادل الجيل مع مضيفه الطائي بهدفين لمثلهما في حائل ضمن الجولة السابعة عشرة من دوري يلو.\n\nتقدم الطائي بهدفين من ركلتي جزاء في الشوط الأول سجلهما إدواردو هنريكي وأندير لوبيز.\n\nوقلّص ثائر العتيبي الفارق في الدقيقة 51، ثم أدرك أمادو مبينغي التعادل مع بداية الوقت بدل الضائع.\n\nهل يبني الجيل على هذه النقطة في الجولات المقبلة؟\n\n#دوري_يلو #الجيل #الطائي",
+    "status": "now",
+    "titel": "الجيل يخطف التعادل من الطائي بهدفين لمثلهما",
+    "quelle_url": "https://ajel.sa/sports/c4rfsf23d"
+  },
+  {
+    "id": "20261228-2235-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-2235-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الجيل يخطف التعادل من الطائي بهدفين لمثلهما",
+    "quelle_url": "https://ajel.sa/sports/c4rfsf23d"
   }
 ]
