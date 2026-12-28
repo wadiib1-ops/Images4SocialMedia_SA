@@ -31847,7 +31847,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261228-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261228-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-28T16:06:43Z",
     "titel": "الهلال يعود إلى ملف حكيمي وينافس النصر على الهمامي وثلاثة مصابين في النصر قبل الديربي",
     "quelle_url": "https://www.sportksa.net/main/archives/509233",
@@ -31858,7 +31858,9 @@
       "20261228-1430-1-fb-feed",
       "20261228-1240-2-fb-feed",
       "20261228-1240-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1089902034138971",
+    "published_at": "2026-12-28T16:07:02.588834+00:00"
   },
   {
     "id": "20261228-sammel-1600-ig-reel",
@@ -31867,7 +31869,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261228-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261228-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-28T16:06:43Z",
     "titel": "الهلال يعود إلى ملف حكيمي وينافس النصر على الهمامي وثلاثة مصابين في النصر قبل الديربي",
     "quelle_url": "https://www.sportksa.net/main/archives/509233",
@@ -31878,6 +31880,8 @@
       "20261228-1430-1-fb-feed",
       "20261228-1240-2-fb-feed",
       "20261228-1240-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18095482802707817",
+    "published_at": "2026-12-28T16:07:02.588834+00:00"
   }
 ]
