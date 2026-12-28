@@ -31798,9 +31798,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-1635-1.png",
     "caption": "الهلال ينافس النصر على همام الهمامي\n\nدخل الهلال على خط المفاوضات مع الشباب لضم الجناح الدولي همام الهمامي، وكان النصر قد بدأ التفاوض مع النادي على ضم اللاعب.\n\nويرحب الشباب ببيع عقد اللاعب هذا الشتاء، بعد أن توقفت محادثات التجديد بسبب المطالب المالية.\n\nينتهي عقد الهمامي بنهاية الموسم، ويحق له التفاوض مع أي نادٍ من يناير، ويتوقع أن يقدم الهلال عرضًا رسميًا خلال الأيام المقبلة.\n\nأي الناديين أقرب لضم الهمامي في رأيك؟\n\n#الهلال #النصر #الشباب",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال ينافس النصر على همام الهمامي",
-    "quelle_url": "https://www.sportksa.net/main/archives/509238"
+    "quelle_url": "https://www.sportksa.net/main/archives/509238",
+    "meta_id": "122122356111541897",
+    "published_at": "2026-12-28T15:40:28.761069+00:00"
   },
   {
     "id": "20261228-1635-1-ig-story",
@@ -31808,9 +31810,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-1635-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال ينافس النصر على همام الهمامي",
-    "quelle_url": "https://www.sportksa.net/main/archives/509238"
+    "quelle_url": "https://www.sportksa.net/main/archives/509238",
+    "meta_id": "17923770921508809",
+    "published_at": "2026-12-28T15:40:28.761069+00:00"
   },
   {
     "id": "20261228-1635-2-fb-feed",
@@ -31818,9 +31822,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261228-1635-2.png",
     "caption": "ثلاثة مصابين في النصر قبل ديربي الهلال\n\nيستعد النصر لمواجهة الهلال الجمعة على ملعب الأول بارك، في ختام الدور الأول من دوري روشن.\n\nويدرس المدرب بوستيكوجلو حالة العمري وبوشل والبرازيلي أنجلو جابرييل، وأجرى الثلاثي جلسات علاجية يوم الاثنين.\n\nوتبدو حظوظ بوشل الأقرب للعودة بسبب إصابة العضلة الخلفية، وتستأنف التدريبات الثلاثاء بعد خسارة الفريق أمام الوصل.\n\nمن تتوقع أن يلحق بالديربي من المصابين؟\n\n#النصر #الهلال #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "ثلاثة مصابين في النصر قبل ديربي الهلال",
-    "quelle_url": "https://arriyadiyah.com/908055"
+    "quelle_url": "https://arriyadiyah.com/908055",
+    "meta_id": "122122356423541897",
+    "published_at": "2026-12-28T15:40:28.761069+00:00"
   },
   {
     "id": "20261228-1635-2-ig-story",
@@ -31828,8 +31834,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261228-1635-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "ثلاثة مصابين في النصر قبل ديربي الهلال",
-    "quelle_url": "https://arriyadiyah.com/908055"
+    "quelle_url": "https://arriyadiyah.com/908055",
+    "meta_id": "18123095861327558",
+    "published_at": "2026-12-28T15:40:28.761069+00:00"
   }
 ]
