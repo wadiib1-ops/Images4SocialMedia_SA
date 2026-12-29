@@ -32264,9 +32264,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261229-1240-1.png",
     "caption": "سيميدو: جائزة أفضل رئيس تنفيذي تعكس عمل النصر\n\nتوّج البرتغالي جوزيه سيميدو، الرئيس التنفيذي لنادي النصر، بجائزة أفضل رئيس تنفيذي في الشرق الأوسط خلال حفل جلوب سوكر في دبي.\n\nوقال إنه لم يتوقع الوقوف على المسرح، وإن الجائزة انعكاس لعمل النادي كله. وشكر المنظمين وكريستيانو رونالدو وجواو فيليكس، وأشاد بالمدير الرياضي سيماو كوتينيو.\n\nهل تعكس هذه الجائزة نجاح الإدارة في النصر؟\n\n#النصر #سيميدو #جلوب_سوكر",
-    "status": "now",
+    "status": "published",
     "titel": "سيميدو: جائزة أفضل رئيس تنفيذي تعكس عمل النصر",
-    "quelle_url": "https://arriyadiyah.com/908080/"
+    "quelle_url": "https://arriyadiyah.com/908080/",
+    "meta_id": "122122539507541897",
+    "published_at": "2026-12-29T11:39:52.071849+00:00"
   },
   {
     "id": "20261229-1240-1-ig-story",
@@ -32274,9 +32276,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261229-1240-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "سيميدو: جائزة أفضل رئيس تنفيذي تعكس عمل النصر",
-    "quelle_url": "https://arriyadiyah.com/908080/"
+    "quelle_url": "https://arriyadiyah.com/908080/",
+    "meta_id": "18099758165182351",
+    "published_at": "2026-12-29T11:39:52.071849+00:00"
   },
   {
     "id": "20261229-1240-2-fb-feed",
@@ -32284,9 +32288,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261229-1240-2.png",
     "caption": "وفد آسيوي يزور الشرقية في يناير قبل حسم نهائيات النخبة\n\nيزور وفد من الاتحاد الآسيوي لكرة القدم المنطقة الشرقية في التاسع عشر من يناير للوقوف على جاهزية المنشآت المقترحة لاستضافة الأدوار النهائية من دوري أبطال آسيا للنخبة.\n\nتشمل الزيارة ملعب أرامكو في الخبر وملعب نادي الاتفاق في الدمام، إضافة إلى تسعة ملاعب للتدريب وفنادق مرشحة لإقامة الفرق والوفود. وسيحسم الاتحاد القاري بعدها هوية المدينة المستضيفة.\n\nهل ينجح ملعب أرامكو في كسب ثقة الاتحاد الآسيوي؟\n\n#دوري_أبطال_آسيا_للنخبة #ملعب_أرامكو #الشرقية",
-    "status": "now",
+    "status": "published",
     "titel": "وفد آسيوي يزور الشرقية في يناير قبل حسم نهائيات النخبة",
-    "quelle_url": "https://arriyadiyah.com/908077/"
+    "quelle_url": "https://arriyadiyah.com/908077/",
+    "meta_id": "122122539849541897",
+    "published_at": "2026-12-29T11:39:52.071849+00:00"
   },
   {
     "id": "20261229-1240-2-ig-story",
@@ -32294,8 +32300,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261229-1240-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "وفد آسيوي يزور الشرقية في يناير قبل حسم نهائيات النخبة",
-    "quelle_url": "https://arriyadiyah.com/908077/"
+    "quelle_url": "https://arriyadiyah.com/908077/",
+    "meta_id": "18138288739874924",
+    "published_at": "2026-12-29T11:39:52.071849+00:00"
   }
 ]
