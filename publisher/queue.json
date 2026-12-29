@@ -32213,5 +32213,45 @@
     "quelle_url": "https://arriyadiyah.com/908098/",
     "meta_id": "17966770881324436",
     "published_at": "2026-12-29T09:41:34.123636+00:00"
+  },
+  {
+    "id": "20261229-sammel-1000-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261229-sammel-1000-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261229-sammel-1000.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-29T10:05:43Z",
+    "titel": "رونالدو الأعظم في جلوب سوكر وإنزاجي يجتاز الفحوصات قبل قمة الهلال والنصر",
+    "quelle_url": "https://ajel.sa/sports/5alfeuk0w",
+    "feed_ids": [
+      "20261229-0835-1-fb-feed",
+      "20261229-1035-2-fb-feed",
+      "20261229-0640-2-fb-feed",
+      "20261229-0835-2-fb-feed",
+      "20261229-0640-1-fb-feed",
+      "20261229-1035-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261229-sammel-1000-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261229-sammel-1000-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261229-sammel-1000.jpg",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-29T10:05:43Z",
+    "titel": "رونالدو الأعظم في جلوب سوكر وإنزاجي يجتاز الفحوصات قبل قمة الهلال والنصر",
+    "quelle_url": "https://ajel.sa/sports/5alfeuk0w",
+    "feed_ids": [
+      "20261229-0835-1-fb-feed",
+      "20261229-1035-2-fb-feed",
+      "20261229-0640-2-fb-feed",
+      "20261229-0835-2-fb-feed",
+      "20261229-0640-1-fb-feed",
+      "20261229-1035-1-fb-feed"
+    ]
   }
 ]
