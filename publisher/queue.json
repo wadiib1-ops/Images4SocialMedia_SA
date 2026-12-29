@@ -32409,7 +32409,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261229-sammel-1559-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261229-sammel-1559.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-29T16:04:41Z",
     "titel": "الاتحاد يؤجل ملف بيرجوين وينافس الأهلي على ضاري العنزي",
     "quelle_url": "https://www.sportksa.net/main/archives/509230",
@@ -32420,7 +32420,9 @@
       "20261229-1240-2-fb-feed",
       "20261229-1435-1-fb-feed",
       "20261229-1640-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1256505623381145",
+    "published_at": "2026-12-29T16:04:59.975167+00:00"
   },
   {
     "id": "20261229-sammel-1559-ig-reel",
@@ -32429,7 +32431,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261229-sammel-1559-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261229-sammel-1559.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-29T16:04:41Z",
     "titel": "الاتحاد يؤجل ملف بيرجوين وينافس الأهلي على ضاري العنزي",
     "quelle_url": "https://www.sportksa.net/main/archives/509230",
@@ -32440,6 +32442,8 @@
       "20261229-1240-2-fb-feed",
       "20261229-1435-1-fb-feed",
       "20261229-1640-1-fb-feed"
-    ]
+    ],
+    "meta_id": "17925411405246186",
+    "published_at": "2026-12-29T16:04:59.975167+00:00"
   }
 ]
