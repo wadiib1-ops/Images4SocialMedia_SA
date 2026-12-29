@@ -32452,9 +32452,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261229-1833-1.png",
     "caption": "النجمة يقلب تأخره أمام البكيرية ويحقق فوزًا مثيرًا\n\nتأخر النجمة بهدفين أمام مضيفه البكيرية في دوري يلو، ثم عاد في الدقائق الأخيرة وفاز بثلاثة أهداف مقابل هدفين.\n\nسجل ياسين زاكير وريان شراحيلي هدفي البكيرية، ثم رد عبدالإله الشمري ومحمد صهلولي، وأنهى ماركوس أندريه المباراة بهدف الفوز في الوقت بدل الضائع.\n\nهل يستطيع النجمة البناء على هذا الفوز في الجولات المقبلة؟\n\n#دوري_يلو #النجمة #البكيرية",
-    "status": "now",
+    "status": "published",
     "titel": "النجمة يقلب تأخره أمام البكيرية ويحقق فوزًا مثيرًا",
-    "quelle_url": "https://ajel.sa/sports/gd63xojpk"
+    "quelle_url": "https://ajel.sa/sports/gd63xojpk",
+    "meta_id": "122122613895541897",
+    "published_at": "2026-12-29T17:42:22.329256+00:00"
   },
   {
     "id": "20261229-1833-1-ig-story",
@@ -32462,9 +32464,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261229-1833-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "النجمة يقلب تأخره أمام البكيرية ويحقق فوزًا مثيرًا",
-    "quelle_url": "https://ajel.sa/sports/gd63xojpk"
+    "quelle_url": "https://ajel.sa/sports/gd63xojpk",
+    "meta_id": "17886033204548101",
+    "published_at": "2026-12-29T17:42:22.329256+00:00"
   },
   {
     "id": "20261229-1833-2-fb-feed",
@@ -32472,9 +32476,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261229-1833-2.png",
     "caption": "بوسيتش يعيد ترتيب أوراق الأهلي قبل مواجهة نيوم\n\nيستأنف الأهلي تدريباته في جدة بعد راحة استمرت خمسة أيام، جاءت عقب خسارة نهائي السوبر أمام النصر بثلاثة أهداف مقابل هدف.\n\nيستعد الفريق لمواجهة نيوم يوم الجمعة في تبوك ضمن الجولة السابعة عشرة، ويخضع الحارس إدوارد ميندي لفحوصات طبية بعد إصابة عضلية في الفخذ.\n\nما الذي يحتاجه الأهلي ليعود إلى طريق الانتصارات؟\n\n#الأهلي #دوري_روشن #نيوم",
-    "status": "now",
+    "status": "published",
     "titel": "بوسيتش يعيد ترتيب أوراق الأهلي قبل مواجهة نيوم",
-    "quelle_url": "https://www.sportksa.net/main/archives/509268"
+    "quelle_url": "https://www.sportksa.net/main/archives/509268",
+    "meta_id": "122122614135541897",
+    "published_at": "2026-12-29T17:42:22.329256+00:00"
   },
   {
     "id": "20261229-1833-2-ig-story",
@@ -32482,8 +32488,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261229-1833-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بوسيتش يعيد ترتيب أوراق الأهلي قبل مواجهة نيوم",
-    "quelle_url": "https://www.sportksa.net/main/archives/509268"
+    "quelle_url": "https://www.sportksa.net/main/archives/509268",
+    "meta_id": "18122669951112033",
+    "published_at": "2026-12-29T17:42:22.329256+00:00"
   }
 ]
