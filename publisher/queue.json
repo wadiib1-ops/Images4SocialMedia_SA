@@ -32172,9 +32172,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261229-1035-1.png",
     "caption": "الخلود يطلب أحد عشر مليون ريال مقابل رحيل صولان\n\nيشترط الخلود أحد عشر مليون ريال لبيع عقد الظهير رمزي صولان. ويحظى اللاعب باهتمام ناديين من دوري روشن.\n\nويمتد عقده حتى صيف ألفين وثمانية وعشرين. ولا يمانع النادي رحيله إذا وصل العرض المناسب. واصطدم التعاون بهذا الشرط واتجه إلى مد الله العليان. كما طُرح اسم صولان على طاولة الاتحاد.\n\nهل يستحق صولان هذا المبلغ؟\n\n#الخلود #صولان #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الخلود يطلب أحد عشر مليون ريال مقابل رحيل صولان",
-    "quelle_url": "https://arriyadiyah.com/908066/"
+    "quelle_url": "https://arriyadiyah.com/908066/",
+    "meta_id": "122122517883541897",
+    "published_at": "2026-12-29T09:41:34.123636+00:00"
   },
   {
     "id": "20261229-1035-1-ig-story",
@@ -32182,9 +32184,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261229-1035-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الخلود يطلب أحد عشر مليون ريال مقابل رحيل صولان",
-    "quelle_url": "https://arriyadiyah.com/908066/"
+    "quelle_url": "https://arriyadiyah.com/908066/",
+    "meta_id": "18245824462321633",
+    "published_at": "2026-12-29T09:41:34.123636+00:00"
   },
   {
     "id": "20261229-1035-2-fb-feed",
@@ -32192,9 +32196,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261229-1035-2.png",
     "caption": "إنزاجي يجتاز الفحوصات قبل ديربي النصر\n\nأظهرت الفحوصات سلامة مدرب الهلال سيموني إنزاجي بعد عمليته الطارئة. ما يعزز فرص قيادته الفريق أمام النصر يوم الجمعة.\n\nويرجح أن يشرف على التدريب الأخير يوم الخميس. وتجري إدارة الهلال ترتيبات عودته إلى الرياض. ويتصدر الهلال الدوري برصيد ثلاث وأربعين نقطة بفارق ثلاث نقاط عن النصر أقرب ملاحقيه.\n\nهل يصنع إنزاجي الفارق في قمة الجمعة؟\n\n#الهلال #إنزاجي #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "إنزاجي يجتاز الفحوصات قبل ديربي النصر",
-    "quelle_url": "https://arriyadiyah.com/908098/"
+    "quelle_url": "https://arriyadiyah.com/908098/",
+    "meta_id": "122122518267541897",
+    "published_at": "2026-12-29T09:41:34.123636+00:00"
   },
   {
     "id": "20261229-1035-2-ig-story",
@@ -32202,8 +32208,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261229-1035-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "إنزاجي يجتاز الفحوصات قبل ديربي النصر",
-    "quelle_url": "https://arriyadiyah.com/908098/"
+    "quelle_url": "https://arriyadiyah.com/908098/",
+    "meta_id": "17966770881324436",
+    "published_at": "2026-12-29T09:41:34.123636+00:00"
   }
 ]
