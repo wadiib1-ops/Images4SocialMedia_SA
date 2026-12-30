@@ -32924,9 +32924,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261230-1640-1.png",
     "caption": "الصقر يقلب تأخره أمام هجر ويفوز بهدفين مقابل هدف\n\nحسم الصقر مواجهته أمام هجر في الجولة السابعة عشرة من دوري يلو.\n\nافتتح حسن الحربي التسجيل لهجر في الدقيقة الثامنة والثلاثين. وعادل ديفيد سيسوغ النتيجة من ركلة جزاء قبل نهاية الشوط الأول. وسجل موسى كباتاي هدف الفوز في الدقيقة الثالثة والستين.\n\nورفع الفوز رصيد الصقر إلى سبع عشرة نقطة في المركز الثاني عشر، بينما بقي هجر في المركز السابع عشر برصيد إحدى عشرة نقطة.\n\nهل يواصل الصقر نتائجه الإيجابية في الجولات المقبلة؟\n\n#دوري_يلو #الصقر #هجر",
-    "status": "now",
+    "status": "published",
     "titel": "الصقر يقلب تأخره أمام هجر ويفوز بهدفين مقابل هدف",
-    "quelle_url": "https://ajel.sa/sports/312t626xe"
+    "quelle_url": "https://ajel.sa/sports/312t626xe",
+    "meta_id": "122122814073541897",
+    "published_at": "2026-12-30T15:42:08.747951+00:00"
   },
   {
     "id": "20261230-1640-1-ig-story",
@@ -32934,9 +32936,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261230-1640-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الصقر يقلب تأخره أمام هجر ويفوز بهدفين مقابل هدف",
-    "quelle_url": "https://ajel.sa/sports/312t626xe"
+    "quelle_url": "https://ajel.sa/sports/312t626xe",
+    "meta_id": "18205645411389406",
+    "published_at": "2026-12-30T15:42:08.747951+00:00"
   },
   {
     "id": "20261230-1640-2-fb-feed",
@@ -32944,9 +32948,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261230-1640-2.png",
     "caption": "الوحدة يتغلب على جدة بهدفين دون رد في دوري يلو\n\nفاز الوحدة على أرضه ضمن الجولة السابعة عشرة من دوري يلو.\n\nأهدر داروين غونزاليس ركلة جزاء في الدقيقة الثانية عشرة. ثم سجل موراليا هدف التقدم في الدقيقة الحادية والأربعين، وأضاف غونزاليس الهدف الثاني في الدقيقة التاسعة والخمسين.\n\nورفع الوحدة رصيده إلى سبع وعشرين نقطة في المركز الخامس، بينما بقي جدة في المركز الخامس عشر برصيد أربع عشرة نقطة.\n\nهل ينجح الوحدة في مواصلة الانتصارات في الجولات المقبلة؟\n\n#دوري_يلو #الوحدة #نادي_جدة",
-    "status": "now",
+    "status": "published",
     "titel": "الوحدة يتغلب على جدة بهدفين دون رد في دوري يلو",
-    "quelle_url": "https://ajel.sa/sports/apz9j2vbw"
+    "quelle_url": "https://ajel.sa/sports/apz9j2vbw",
+    "meta_id": "122122814457541897",
+    "published_at": "2026-12-30T15:42:08.747951+00:00"
   },
   {
     "id": "20261230-1640-2-ig-story",
@@ -32954,8 +32960,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261230-1640-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الوحدة يتغلب على جدة بهدفين دون رد في دوري يلو",
-    "quelle_url": "https://ajel.sa/sports/apz9j2vbw"
+    "quelle_url": "https://ajel.sa/sports/apz9j2vbw",
+    "meta_id": "18118142798336089",
+    "published_at": "2026-12-30T15:42:08.747951+00:00"
   }
 ]
