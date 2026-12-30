@@ -32785,7 +32785,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261230-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261230-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-30T10:04:13Z",
     "titel": "الاتحاد يستضيف التعاون في جدة والغنام يؤجل سفره إلى الدوحة والخلود يواجه عقدة الحزم",
     "quelle_url": "https://ajel.sa/sports/loo6cfe9d",
@@ -32796,7 +32796,9 @@
       "20261230-0835-1-fb-feed",
       "20261230-0640-1-fb-feed",
       "20261230-0640-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2186176495386516",
+    "published_at": "2026-12-30T10:04:29.707090+00:00"
   },
   {
     "id": "20261230-sammel-1000-ig-reel",
@@ -32805,7 +32807,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261230-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261230-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-30T10:04:13Z",
     "titel": "الاتحاد يستضيف التعاون في جدة والغنام يؤجل سفره إلى الدوحة والخلود يواجه عقدة الحزم",
     "quelle_url": "https://ajel.sa/sports/loo6cfe9d",
@@ -32816,6 +32818,8 @@
       "20261230-0835-1-fb-feed",
       "20261230-0640-1-fb-feed",
       "20261230-0640-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18219201691368448",
+    "published_at": "2026-12-30T10:04:29.707090+00:00"
   }
 ]
