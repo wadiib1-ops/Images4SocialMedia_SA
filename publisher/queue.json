@@ -32973,7 +32973,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261230-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261230-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-30T16:04:26Z",
     "titel": "النصر يفقد أنجيلو وبوشل قبل الديربي وروما ينافس الاتحاد على غارناتشو والوحدة يتغلب على جدة",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B6%D8%B1%D8%A8%D8%AA%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%AC%D8%A8%D9%87%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%81%D9%8A-%D9%88%D8%B1%D8%B7%D8%A9-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D9%82%D8%B9%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/bltcf8a3c4027686111",
@@ -32984,7 +32984,9 @@
       "20261230-1240-2-fb-feed",
       "20261230-1640-2-fb-feed",
       "20261230-1640-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1040643901839916",
+    "published_at": "2026-12-30T16:04:43.763809+00:00"
   },
   {
     "id": "20261230-sammel-1600-ig-reel",
@@ -32993,7 +32995,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261230-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261230-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-30T16:04:26Z",
     "titel": "النصر يفقد أنجيلو وبوشل قبل الديربي وروما ينافس الاتحاد على غارناتشو والوحدة يتغلب على جدة",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B6%D8%B1%D8%A8%D8%AA%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%AC%D8%A8%D9%87%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%81%D9%8A-%D9%88%D8%B1%D8%B7%D8%A9-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D9%82%D8%B9%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/bltcf8a3c4027686111",
@@ -33004,6 +33006,8 @@
       "20261230-1240-2-fb-feed",
       "20261230-1640-2-fb-feed",
       "20261230-1640-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18121079687038589",
+    "published_at": "2026-12-30T16:04:43.763809+00:00"
   }
 ]
