@@ -32729,5 +32729,45 @@
     "quelle_url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1%D9%8A-%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D9%85%D9%88%D8%B9%D8%AF-%D8%B3%D9%81%D8%B1-%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%AD%D8%A9-780542",
     "meta_id": "18353973361287315",
     "published_at": "2026-12-30T07:43:12.292603+00:00"
+  },
+  {
+    "id": "20261230-1035-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261230-1035-1.png",
+    "caption": "الاتحاد يستضيف التعاون الخميس في جدة بحثًا عن قفزة في الترتيب\n\nيلتقي الاتحاد الخامس بالتعاون السادس عشر مساء الخميس في الجولة السابعة عشرة من دوري روشن.\n\nتقام المباراة في الثامنة مساءً على ملعب مدينة الأمير عبدالله الفيصل الرياضية.\n\nيتصدر يوسف النصيري هدافي العميد بثلاثة عشر هدفًا، بينما يصل التعاون بسلسلة أربع مباريات دون خسارة.\n\nوفاز الاتحاد في خمس من آخر ثماني مواجهات مباشرة بين الفريقين.\n\nمن يحسم لقاء الاتحاد والتعاون برأيك؟\n\n#الاتحاد #التعاون #دوري_روشن",
+    "status": "now",
+    "titel": "الاتحاد يستضيف التعاون الخميس في جدة بحثًا عن قفزة في الترتيب",
+    "quelle_url": "https://ajel.sa/sports/loo6cfe9d"
+  },
+  {
+    "id": "20261230-1035-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261230-1035-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الاتحاد يستضيف التعاون الخميس في جدة بحثًا عن قفزة في الترتيب",
+    "quelle_url": "https://ajel.sa/sports/loo6cfe9d"
+  },
+  {
+    "id": "20261230-1035-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261230-1035-2.png",
+    "caption": "الخلود الصاعد يواجه عقدة الحزم الخميس في جولة روشن\n\nيحل الخلود ضيفًا على الحزم مساء الخميس في الجولة السابعة عشرة من دوري روشن.\n\nتنطلق المباراة في السادسة وعشر دقائق مساءً على ملعب الحزم في الرس.\n\nيدخل الخلود الثامن بثلاث وعشرين نقطة وبلا خسارة في آخر خمس مباريات، بينما يحتل الحزم المركز الرابع عشر بثلاث عشرة نقطة.\n\nوفاز الحزم في أربع من آخر خمس مواجهات مباشرة بين الفريقين.\n\nهل ينجح الخلود في كسر عقدة الحزم؟\n\n#الخلود #الحزم #دوري_روشن",
+    "status": "now",
+    "titel": "الخلود الصاعد يواجه عقدة الحزم الخميس في جولة روشن",
+    "quelle_url": "https://ajel.sa/sports/1euuh4acr"
+  },
+  {
+    "id": "20261230-1035-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261230-1035-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "الخلود الصاعد يواجه عقدة الحزم الخميس في جولة روشن",
+    "quelle_url": "https://ajel.sa/sports/1euuh4acr"
   }
 ]
