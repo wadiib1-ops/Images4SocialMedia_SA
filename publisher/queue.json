@@ -32736,9 +32736,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261230-1035-1.png",
     "caption": "الاتحاد يستضيف التعاون الخميس في جدة بحثًا عن قفزة في الترتيب\n\nيلتقي الاتحاد الخامس بالتعاون السادس عشر مساء الخميس في الجولة السابعة عشرة من دوري روشن.\n\nتقام المباراة في الثامنة مساءً على ملعب مدينة الأمير عبدالله الفيصل الرياضية.\n\nيتصدر يوسف النصيري هدافي العميد بثلاثة عشر هدفًا، بينما يصل التعاون بسلسلة أربع مباريات دون خسارة.\n\nوفاز الاتحاد في خمس من آخر ثماني مواجهات مباشرة بين الفريقين.\n\nمن يحسم لقاء الاتحاد والتعاون برأيك؟\n\n#الاتحاد #التعاون #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الاتحاد يستضيف التعاون الخميس في جدة بحثًا عن قفزة في الترتيب",
-    "quelle_url": "https://ajel.sa/sports/loo6cfe9d"
+    "quelle_url": "https://ajel.sa/sports/loo6cfe9d",
+    "meta_id": "122122746033541897",
+    "published_at": "2026-12-30T09:40:35.003977+00:00"
   },
   {
     "id": "20261230-1035-1-ig-story",
@@ -32746,9 +32748,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261230-1035-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الاتحاد يستضيف التعاون الخميس في جدة بحثًا عن قفزة في الترتيب",
-    "quelle_url": "https://ajel.sa/sports/loo6cfe9d"
+    "quelle_url": "https://ajel.sa/sports/loo6cfe9d",
+    "meta_id": "18188861707379184",
+    "published_at": "2026-12-30T09:40:35.003977+00:00"
   },
   {
     "id": "20261230-1035-2-fb-feed",
@@ -32756,9 +32760,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261230-1035-2.png",
     "caption": "الخلود الصاعد يواجه عقدة الحزم الخميس في جولة روشن\n\nيحل الخلود ضيفًا على الحزم مساء الخميس في الجولة السابعة عشرة من دوري روشن.\n\nتنطلق المباراة في السادسة وعشر دقائق مساءً على ملعب الحزم في الرس.\n\nيدخل الخلود الثامن بثلاث وعشرين نقطة وبلا خسارة في آخر خمس مباريات، بينما يحتل الحزم المركز الرابع عشر بثلاث عشرة نقطة.\n\nوفاز الحزم في أربع من آخر خمس مواجهات مباشرة بين الفريقين.\n\nهل ينجح الخلود في كسر عقدة الحزم؟\n\n#الخلود #الحزم #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الخلود الصاعد يواجه عقدة الحزم الخميس في جولة روشن",
-    "quelle_url": "https://ajel.sa/sports/1euuh4acr"
+    "quelle_url": "https://ajel.sa/sports/1euuh4acr",
+    "meta_id": "122122746297541897",
+    "published_at": "2026-12-30T09:40:35.003977+00:00"
   },
   {
     "id": "20261230-1035-2-ig-story",
@@ -32766,8 +32772,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261230-1035-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الخلود الصاعد يواجه عقدة الحزم الخميس في جولة روشن",
-    "quelle_url": "https://ajel.sa/sports/1euuh4acr"
+    "quelle_url": "https://ajel.sa/sports/1euuh4acr",
+    "meta_id": "18123324574806819",
+    "published_at": "2026-12-30T09:40:35.003977+00:00"
   }
 ]
