@@ -33628,9 +33628,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261231-2035-1.png",
     "caption": "أصبح المغربي عبدالرزاق حمدالله الهداف التاريخي لدوري روشن برصيد مئة واثنين وستين هدفًا، متجاوزًا السوري عمر السومة صاحب الرقم السابق.\n\nسجّل مهاجم التعاون هدف التعادل في شباك الاتحاد في الدقيقة السابعة والخمسين ضمن الجولة السابعة عشرة.\n\nوأحرز حمدالله مع النصر سبعة وسبعين هدفًا، ومع الاتحاد اثنين وخمسين، ومع الشباب سبعة وعشرين.\n\nهل يواصل حمدالله رفع رقمه القياسي حتى نهاية الموسم؟\n\n#حمدالله #التعاون #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "حمدالله هداف دوري روشن التاريخي",
-    "quelle_url": "https://www.sportksa.net/main/archives/509308"
+    "quelle_url": "https://www.sportksa.net/main/archives/509308",
+    "meta_id": "122123077299541897",
+    "published_at": "2026-12-31T19:39:17.046348+00:00"
   },
   {
     "id": "20261231-2035-1-ig-story",
@@ -33638,9 +33640,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261231-2035-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "حمدالله هداف دوري روشن التاريخي",
-    "quelle_url": "https://www.sportksa.net/main/archives/509308"
+    "quelle_url": "https://www.sportksa.net/main/archives/509308",
+    "meta_id": "18087109541442593",
+    "published_at": "2026-12-31T19:39:17.046348+00:00"
   },
   {
     "id": "20261231-2035-2-fb-feed",
@@ -33648,9 +33652,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20261231-2035-2.png",
     "caption": "انتهت مواجهة الاتحاد والتعاون بالتعادل هدفين لمثلهما ضمن الجولة السابعة عشرة من دوري روشن.\n\nتقدم الاتحاد عبر يوسف النصيري في الدقيقة التاسعة والعشرين، وعادل عبدالرزاق حمدالله للتعاون في الدقيقة السابعة والخمسين.\n\nوأعاد أحمد شراحيلي التقدم للاتحاد في الدقيقة الثامنة والثمانين، قبل أن يدرك محمد العقل التعادل في الوقت بدل الضائع.\n\nورفع الاتحاد رصيده إلى أربع وثلاثين نقطة في المركز الخامس، وبلغ التعاون ثلاث عشرة نقطة.\n\nهل يملك الاتحاد فرصة اللحاق بالمتصدر بعد هذا التعادل؟\n\n#الاتحاد #التعاون #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "التعاون يخطف التعادل من الاتحاد في الوقت القاتل",
-    "quelle_url": "https://www.sportksa.net/main/archives/509311"
+    "quelle_url": "https://www.sportksa.net/main/archives/509311",
+    "meta_id": "122123077641541897",
+    "published_at": "2026-12-31T19:39:17.046348+00:00"
   },
   {
     "id": "20261231-2035-2-ig-story",
@@ -33658,8 +33664,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20261231-2035-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "التعاون يخطف التعادل من الاتحاد في الوقت القاتل",
-    "quelle_url": "https://www.sportksa.net/main/archives/509311"
+    "quelle_url": "https://www.sportksa.net/main/archives/509311",
+    "meta_id": "18118866008617705",
+    "published_at": "2026-12-31T19:39:17.046348+00:00"
   }
 ]
