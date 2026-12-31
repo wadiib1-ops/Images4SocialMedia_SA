@@ -33537,7 +33537,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261231-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261231-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-31T16:05:30Z",
     "titel": "الهلال يطارد رقم الأهلي القياسي والدوري السعودي الحادي عشر عالميًا ووكيل إنزاجي ينفي الانتقال إلى أتلتيكو",
     "quelle_url": "https://www.sportksa.net/main/archives/509284",
@@ -33548,7 +33548,9 @@
       "20261231-1435-2-fb-feed",
       "20261231-1635-2-fb-feed",
       "20261231-1235-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1709582047274881",
+    "published_at": "2026-12-31T16:05:45.160844+00:00"
   },
   {
     "id": "20261231-sammel-1600-ig-reel",
@@ -33557,7 +33559,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20261231-sammel-1600-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20261231-sammel-1600.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-31T16:05:30Z",
     "titel": "الهلال يطارد رقم الأهلي القياسي والدوري السعودي الحادي عشر عالميًا ووكيل إنزاجي ينفي الانتقال إلى أتلتيكو",
     "quelle_url": "https://www.sportksa.net/main/archives/509284",
@@ -33568,6 +33570,8 @@
       "20261231-1435-2-fb-feed",
       "20261231-1635-2-fb-feed",
       "20261231-1235-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18366720679301947",
+    "published_at": "2026-12-31T16:05:45.160844+00:00"
   }
 ]
