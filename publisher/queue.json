@@ -34240,9 +34240,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20270101-2235-1.png",
     "caption": "بونو: المهم أن يواصل الهلال تصاعده\n\nقال حارس الهلال ياسين بونو إن الأولوية في هذه المرحلة هي مواصلة التحسن الفني تدريجيًا.\n\nوأوضح أن بلوغ الفريق ذروة مستواه في منتصف الموسم قد يصعّب الحفاظ عليها حتى النهاية.\n\nجاء حديثه عقب فوز الهلال على النصر بهدف دون رد في الجولة السابعة عشرة من دوري روشن، ليتسع الفارق في الصدارة إلى ست نقاط.\n\nبرأيك، هل يحافظ الهلال على هذا النسق حتى نهاية الموسم؟\n\n#الهلال #دوري_روشن #بونو",
-    "status": "now",
+    "status": "published",
     "titel": "بونو: المهم أن يواصل الهلال تصاعده",
-    "quelle_url": "https://aawsat.com/node/5359327"
+    "quelle_url": "https://aawsat.com/node/5359327",
+    "meta_id": "122123307171541897",
+    "published_at": "2027-01-01T21:39:47.501709+00:00"
   },
   {
     "id": "20270101-2235-1-ig-story",
@@ -34250,9 +34252,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20270101-2235-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بونو: المهم أن يواصل الهلال تصاعده",
-    "quelle_url": "https://aawsat.com/node/5359327"
+    "quelle_url": "https://aawsat.com/node/5359327",
+    "meta_id": "17927702475524719",
+    "published_at": "2027-01-01T21:39:47.501709+00:00"
   },
   {
     "id": "20270101-2235-2-fb-feed",
@@ -34260,9 +34264,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20270101-2235-2.png",
     "caption": "بوستيكوغلو يتحمل مسؤولية خسارة الديربي\n\nقال مدرب النصر أنج بوستيكوغلو إنه يتحمل المسؤولية كاملة عن الخسارة أمام الهلال.\n\nوأشاد بلاعبيه رغم الغيابات الكثيرة، مؤكدًا أن فريقه كان يستحق التسجيل في المباراة.\n\nوأضاف أن الموسم ما زال في منتصفه، وأن النصر سيواصل المنافسة على البطولات المتبقية. ويحتل الفريق المركز الثاني بأربعين نقطة، خلف الهلال بست نقاط.\n\nهل ينجح النصر في تعويض الغيابات والعودة إلى المنافسة؟\n\n#النصر #دوري_روشن #بوستيكوغلو",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوغلو يتحمل مسؤولية خسارة الديربي",
-    "quelle_url": "https://aawsat.com/node/5359321"
+    "quelle_url": "https://aawsat.com/node/5359321",
+    "meta_id": "122123307339541897",
+    "published_at": "2027-01-01T21:39:47.501709+00:00"
   },
   {
     "id": "20270101-2235-2-ig-story",
@@ -34270,8 +34276,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20270101-2235-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بوستيكوغلو يتحمل مسؤولية خسارة الديربي",
-    "quelle_url": "https://aawsat.com/node/5359321"
+    "quelle_url": "https://aawsat.com/node/5359321",
+    "meta_id": "18130911259906669",
+    "published_at": "2027-01-01T21:39:47.501709+00:00"
   }
 ]
