@@ -34233,5 +34233,45 @@
     "quelle_url": "https://www.sportksa.net/main/archives/509349",
     "meta_id": "18366940966222527",
     "published_at": "2027-01-01T19:39:50.822976+00:00"
+  },
+  {
+    "id": "20270101-2235-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20270101-2235-1.png",
+    "caption": "بونو: المهم أن يواصل الهلال تصاعده\n\nقال حارس الهلال ياسين بونو إن الأولوية في هذه المرحلة هي مواصلة التحسن الفني تدريجيًا.\n\nوأوضح أن بلوغ الفريق ذروة مستواه في منتصف الموسم قد يصعّب الحفاظ عليها حتى النهاية.\n\nجاء حديثه عقب فوز الهلال على النصر بهدف دون رد في الجولة السابعة عشرة من دوري روشن، ليتسع الفارق في الصدارة إلى ست نقاط.\n\nبرأيك، هل يحافظ الهلال على هذا النسق حتى نهاية الموسم؟\n\n#الهلال #دوري_روشن #بونو",
+    "status": "now",
+    "titel": "بونو: المهم أن يواصل الهلال تصاعده",
+    "quelle_url": "https://aawsat.com/node/5359327"
+  },
+  {
+    "id": "20270101-2235-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20270101-2235-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "بونو: المهم أن يواصل الهلال تصاعده",
+    "quelle_url": "https://aawsat.com/node/5359327"
+  },
+  {
+    "id": "20270101-2235-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20270101-2235-2.png",
+    "caption": "بوستيكوغلو يتحمل مسؤولية خسارة الديربي\n\nقال مدرب النصر أنج بوستيكوغلو إنه يتحمل المسؤولية كاملة عن الخسارة أمام الهلال.\n\nوأشاد بلاعبيه رغم الغيابات الكثيرة، مؤكدًا أن فريقه كان يستحق التسجيل في المباراة.\n\nوأضاف أن الموسم ما زال في منتصفه، وأن النصر سيواصل المنافسة على البطولات المتبقية. ويحتل الفريق المركز الثاني بأربعين نقطة، خلف الهلال بست نقاط.\n\nهل ينجح النصر في تعويض الغيابات والعودة إلى المنافسة؟\n\n#النصر #دوري_روشن #بوستيكوغلو",
+    "status": "now",
+    "titel": "بوستيكوغلو يتحمل مسؤولية خسارة الديربي",
+    "quelle_url": "https://aawsat.com/node/5359321"
+  },
+  {
+    "id": "20270101-2235-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20270101-2235-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "بوستيكوغلو يتحمل مسؤولية خسارة الديربي",
+    "quelle_url": "https://aawsat.com/node/5359321"
   }
 ]
