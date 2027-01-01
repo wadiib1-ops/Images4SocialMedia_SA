@@ -34192,9 +34192,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20270101-2040-1.png",
     "caption": "الهلال يتغلب على النصر ويوسع الفارق في الصدارة\n\nفاز الهلال على مضيفه النصر بهدف دون رد في ديربي الرياض.\n\nسجل سلطان مندش الهدف في الدقيقة التاسعة والعشرين بعد عرضية من سامرفيل.\n\nورفع الهلال رصيده إلى ست وأربعين نقطة في صدارة دوري روشن، وبقي النصر عند أربعين نقطة في المركز الثاني.\n\nوبذلك اتسع الفارق بين الفريقين إلى ست نقاط.\n\nهل يحافظ الهلال على هذا الفارق حتى نهاية الموسم؟\n\n#الهلال #النصر #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال يتغلب على النصر ويوسع الفارق في الصدارة",
-    "quelle_url": "https://www.sportksa.net/main/archives/509342"
+    "quelle_url": "https://www.sportksa.net/main/archives/509342",
+    "meta_id": "122123289069541897",
+    "published_at": "2027-01-01T19:39:50.822976+00:00"
   },
   {
     "id": "20270101-2040-1-ig-story",
@@ -34202,9 +34204,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20270101-2040-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الهلال يتغلب على النصر ويوسع الفارق في الصدارة",
-    "quelle_url": "https://www.sportksa.net/main/archives/509342"
+    "quelle_url": "https://www.sportksa.net/main/archives/509342",
+    "meta_id": "18423312409089124",
+    "published_at": "2027-01-01T19:39:50.822976+00:00"
   },
   {
     "id": "20270101-2040-2-fb-feed",
@@ -34212,9 +34216,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20270101-2040-2.png",
     "caption": "فيليكس يغيب عن النصر أمام الفتح\n\nيغيب البرتغالي جواو فيليكس عن مباراة الفتح بعد إيقافه مباراة واحدة.\n\nالسبب تراكم البطاقات الصفراء، إذ نال الإنذار الرابع في ديربي الهلال.\n\nويتصدر فيليكس صناع الأهداف في الدوري بعشر تمريرات حاسمة.\n\nتقام المباراة يوم الخميس في الأحساء ضمن الجولة الثامنة عشرة، ويعود اللاعب في الجولة التالية.\n\nمن يعوض غياب فيليكس في وسط النصر؟\n\n#النصر #الفتح #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "فيليكس يغيب عن النصر أمام الفتح",
-    "quelle_url": "https://www.sportksa.net/main/archives/509349"
+    "quelle_url": "https://www.sportksa.net/main/archives/509349",
+    "meta_id": "122123289285541897",
+    "published_at": "2027-01-01T19:39:50.822976+00:00"
   },
   {
     "id": "20270101-2040-2-ig-story",
@@ -34222,8 +34228,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20270101-2040-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "فيليكس يغيب عن النصر أمام الفتح",
-    "quelle_url": "https://www.sportksa.net/main/archives/509349"
+    "quelle_url": "https://www.sportksa.net/main/archives/509349",
+    "meta_id": "18366940966222527",
+    "published_at": "2027-01-01T19:39:50.822976+00:00"
   }
 ]
