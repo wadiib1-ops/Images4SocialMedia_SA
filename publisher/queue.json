@@ -34477,7 +34477,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20270102-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20270102-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2027-01-02T10:08:56Z",
     "titel": "الهلال يوقف سلسلة النصر القياسية ويطلب إبعاد الحكم كوفاتش والاتحاد يهدي الرقم واحد لجماهيره",
     "quelle_url": "https://arriyadiyah.com/908409/فوز-الهلال-يوقف-رقم-النصر-القياسي",
@@ -34488,7 +34488,9 @@
       "20270102-0631-1-fb-feed",
       "20270102-1035-2-fb-feed",
       "20270102-0631-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2239114320147950",
+    "published_at": "2027-01-02T10:09:21.143678+00:00"
   },
   {
     "id": "20270102-sammel-1000-ig-reel",
@@ -34497,7 +34499,7 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/20270102-sammel-1000-reel.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/cover-20270102-sammel-1000.jpg",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2027-01-02T10:08:56Z",
     "titel": "الهلال يوقف سلسلة النصر القياسية ويطلب إبعاد الحكم كوفاتش والاتحاد يهدي الرقم واحد لجماهيره",
     "quelle_url": "https://arriyadiyah.com/908409/فوز-الهلال-يوقف-رقم-النصر-القياسي",
@@ -34508,6 +34510,8 @@
       "20270102-0631-1-fb-feed",
       "20270102-1035-2-fb-feed",
       "20270102-0631-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18162716170552660",
+    "published_at": "2027-01-02T10:09:21.143678+00:00"
   }
 ]
