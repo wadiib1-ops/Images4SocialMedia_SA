@@ -34332,9 +34332,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20270102-0631-1.png",
     "caption": "غياب البليهي وعدلي عن الشباب أمام الدرعية\n\nتأكد غياب المدافع علي البليهي ولاعب الوسط الفرنسي ياسين عدلي عن مواجهة الدرعية، السبت، على ملعب الأول بارك ضمن الجولة السابعة عشرة من دوري روشن.\n\nيعاني عدلي من إصابة في عضلة الفخذ الخلفية، فيما أصيب البليهي بالإنفلونزا خلال الأيام الأخيرة.\n\nيحتل الشباب المركز السابع برصيد 24 نقطة، بينما يملك الدرعية 20 نقطة في المركز العاشر.\n\nمن يسد مكان البليهي وعدلي في تشكيلة الشباب؟\n\n#الشباب #دوري_روشن #الدرعية",
-    "status": "now",
+    "status": "published",
     "titel": "الشباب يفقد البليهي وعدلي أمام الدرعية",
-    "quelle_url": "https://arriyadiyah.com/908420"
+    "quelle_url": "https://arriyadiyah.com/908420",
+    "meta_id": "122123370873541897",
+    "published_at": "2027-01-02T05:39:50.256806+00:00"
   },
   {
     "id": "20270102-0631-1-ig-story",
@@ -34342,9 +34344,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20270102-0631-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الشباب يفقد البليهي وعدلي أمام الدرعية",
-    "quelle_url": "https://arriyadiyah.com/908420"
+    "quelle_url": "https://arriyadiyah.com/908420",
+    "meta_id": "18141957613783999",
+    "published_at": "2027-01-02T05:39:50.256806+00:00"
   },
   {
     "id": "20270102-0631-2-fb-feed",
@@ -34352,9 +34356,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/main/images/feed-20270102-0631-2.png",
     "caption": "بينتو يفشل في إبقاء شباكه نظيفة أمام الهلال\n\nاستقبلت شباك حارس النصر البرازيلي بينتو ماتيوس هدف سلطان مندش في الدقيقة 29 من ديربي الرياض.\n\nومنذ انضمامه إلى النصر في صيف 2024، خاض بينتو خمس مباريات أمام الهلال، واهتزت شباكه في جميعها.\n\nوفي المقابل، حقق ياسين بونو، حارس الهلال، شباكًا نظيفة جديدة في الديربي، هي الأولى أمام النصر في الدوري منذ ديسمبر 2023.\n\nهل يستطيع النصر إنهاء هذه السلسلة في اللقاء المقبل؟\n\n#النصر #الهلال #دوري_روشن",
-    "status": "now",
+    "status": "published",
     "titel": "بينتو يواصل رقمه السلبي.. وبونو ثاني «كلين شيت»",
-    "quelle_url": "https://arriyadiyah.com/908412"
+    "quelle_url": "https://arriyadiyah.com/908412",
+    "meta_id": "122123371041541897",
+    "published_at": "2027-01-02T05:39:50.256806+00:00"
   },
   {
     "id": "20270102-0631-2-ig-story",
@@ -34362,8 +34368,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia_SA/video-out/musik-20270102-0631-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "بينتو يواصل رقمه السلبي.. وبونو ثاني «كلين شيت»",
-    "quelle_url": "https://arriyadiyah.com/908412"
+    "quelle_url": "https://arriyadiyah.com/908412",
+    "meta_id": "17926184892516723",
+    "published_at": "2027-01-02T05:39:50.256806+00:00"
   }
 ]
